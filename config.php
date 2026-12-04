@@ -1230,7 +1230,7 @@ return [
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',
-        'changes' => '2026-11-26',
+        'changes' => '2026-12-04',
         'signIn' => '2026-11-24',
     ],
 
