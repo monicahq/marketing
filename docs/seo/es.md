@@ -1,6 +1,6 @@
 # Monica SEO sheets for es
 
-These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1619,6 +1619,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/es.php; retain the existing H1. |
 
+## /es/guias/
+
+| Field | Content |
+| --- | --- |
+| Slug | /es/guias/ |
+| Canonical | https://www.monicahq.com/es/guias/ |
+| Search intent | Browse editorial articles |
+| SEO title | Guías de Monica: consejos prácticos para las personas de tu vida |
+| Meta description | Guías prácticas para mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y no perder de vista lo que importa a las personas que quieres. |
+| H1 | Guías |
+| OG title | Guías prácticas de Monica |
+| OG description | Mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y otras formas prácticas de cuidar a las personas de tu vida. |
+| OG image | https://www.monicahq.com/og/guides-es.jpg?v=0cba6225 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | guías de Monica |
+| Secondary keywords | guías prácticas sobre relaciones, recordar cumpleaños |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/es.php; retain the existing H1. |
+
 ## /es/guias/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1634,6 +1653,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-es.jpg?v=bd2f1f8c (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Cómo mantener el contacto con tus amigos siendo adulto |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /es/guias/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /es/guias/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/es/guias/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Cómo recordar cumpleaños y aniversarios — una guía de Monica |
+| Meta description | Crea un sistema sencillo para recordar cumpleaños, aniversarios y otras fechas importantes, con recordatorios prácticos, mensajes personales y menos sorpresas de última hora. |
+| H1 | Cómo recordar cumpleaños y aniversarios |
+| OG title | Cómo recordar cumpleaños y aniversarios |
+| OG description | Crea un sistema sencillo para recordar cumpleaños, aniversarios y otras fechas importantes, con recordatorios prácticos, mensajes personales y menos sorpresas de última hora. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-es.jpg?v=ed240144 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Cómo recordar cumpleaños y aniversarios |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |

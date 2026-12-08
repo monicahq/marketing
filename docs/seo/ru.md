@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1068,6 +1068,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/gaydy/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/ |
+| Search intent | Browse editorial articles |
+| SEO title | Гайды Monica: практичные советы о людях в вашей жизни |
+| Meta description | Практичные гайды о том, как поддерживать связь с друзьями, помнить о днях рождения и годовщинах и не упускать важное о близких людях. |
+| H1 | Гайды |
+| OG title | Практичные гайды Monica |
+| OG description | Как поддерживать связь с друзьями, помнить о днях рождения и годовщинах и другие практичные способы заботиться о людях в вашей жизни. |
+| OG image | https://www.monicahq.com/og/guides-ru.jpg?v=9a73b3c4 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | гайды Monica |
+| Secondary keywords | практические гайды об отношениях, как не забывать дни рождения |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
+
 ## /ru/gaydy/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1083,6 +1102,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-ru.jpg?v=3d4e1834 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Как поддерживать связь с друзьями во взрослой жизни |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как не забывать о днях рождения и годовщинах — гайд Monica |
+| Meta description | Создайте простую систему, чтобы помнить о днях рождения, годовщинах и других важных датах: с практичными напоминаниями, личными сообщениями и меньшим количеством сюрпризов в последний момент. |
+| H1 | Как не забывать о днях рождения и годовщинах |
+| OG title | Как не забывать о днях рождения и годовщинах |
+| OG description | Создайте простую систему, чтобы помнить о днях рождения, годовщинах и других важных датах: с практичными напоминаниями, личными сообщениями и меньшим количеством сюрпризов в последний момент. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-ru.jpg?v=46d11824 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как не забывать о днях рождения и годовщинах |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |

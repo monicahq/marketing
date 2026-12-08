@@ -1,6 +1,6 @@
 # Monica SEO sheets for de
 
-These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -2949,6 +2949,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
 
+## /de/ratgeber/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/ratgeber/ |
+| Canonical | https://www.monicahq.com/de/ratgeber/ |
+| Search intent | Browse editorial articles |
+| SEO title | Monica-Ratgeber: Praxistipps für die Menschen in Ihrem Leben |
+| Meta description | Praktische Ratgeber, um mit Freunden in Kontakt zu bleiben, Geburtstage und Jahrestage nicht zu vergessen und im Blick zu behalten, was Ihnen wichtig ist. |
+| H1 | Ratgeber |
+| OG title | Praktische Ratgeber von Monica |
+| OG description | Mit Freunden in Kontakt bleiben, Geburtstage und Jahrestage nicht vergessen und weitere praktische Wege, sich um die Menschen in Ihrem Leben zu kümmern. |
+| OG image | https://www.monicahq.com/og/guides-de.jpg?v=43970b69 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica Ratgeber |
+| Secondary keywords | praktische Ratgeber für Beziehungen, an Geburtstage denken |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
 ## /de/ratgeber/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -2964,6 +2983,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-de.jpg?v=cb8289c4 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | So bleiben Sie als Erwachsener mit Freunden in Kontakt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /de/ratgeber/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/ratgeber/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/de/ratgeber/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | So vergessen Sie keine Geburtstage und Jahrestage mehr — ein Monica-Ratgeber |
+| Meta description | Bauen Sie ein einfaches System, um sich an Geburtstage, Jahrestage und andere wichtige Daten zu erinnern, mit praktischen Erinnerungen, persönlichen Nachrichten und weniger Überraschungen in letzter Minute. |
+| H1 | So vergessen Sie keine Geburtstage und Jahrestage mehr |
+| OG title | So vergessen Sie keine Geburtstage und Jahrestage mehr |
+| OG description | Bauen Sie ein einfaches System, um sich an Geburtstage, Jahrestage und andere wichtige Daten zu erinnern, mit praktischen Erinnerungen, persönlichen Nachrichten und weniger Überraschungen in letzter Minute. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-de.jpg?v=f147c893 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | So vergessen Sie keine Geburtstage und Jahrestage mehr |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |

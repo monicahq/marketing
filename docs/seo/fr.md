@@ -1,6 +1,6 @@
 # Monica SEO sheets for fr
 
-These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1657,6 +1657,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/fr.php; retain the existing H1. |
 
+## /fr/guides/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/guides/ |
+| Canonical | https://www.monicahq.com/fr/guides/ |
+| Search intent | Browse editorial articles |
+| SEO title | Guides Monica : conseils pratiques pour les gens de votre vie |
+| Meta description | Des guides pratiques pour garder le contact avec vos amis, ne plus oublier les anniversaires et les dates importantes, et suivre ce qui compte pour vos proches. |
+| H1 | Guides |
+| OG title | Les guides pratiques de Monica |
+| OG description | Garder le contact avec ses amis, ne plus oublier les anniversaires et d’autres façons pratiques de prendre soin des gens de votre vie. |
+| OG image | https://www.monicahq.com/og/guides-fr.jpg?v=79b20466 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | guides Monica |
+| Secondary keywords | guides pratiques sur les relations, se souvenir des anniversaires |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/fr.php; retain the existing H1. |
+
 ## /fr/guides/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1672,6 +1691,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-fr.jpg?v=984ace32 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Comment garder le contact avec ses amis à l’âge adulte |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /fr/guides/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/guides/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/fr/guides/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Comment ne plus oublier les anniversaires et les dates importantes — un guide Monica |
+| Meta description | Construisez un système simple pour vous souvenir des anniversaires, des anniversaires de mariage et des autres dates importantes, avec des rappels concrets, des messages personnels et moins de surprises de dernière minute. |
+| H1 | Comment ne plus oublier les anniversaires et les dates importantes |
+| OG title | Comment ne plus oublier les anniversaires et les dates importantes |
+| OG description | Construisez un système simple pour vous souvenir des anniversaires, des anniversaires de mariage et des autres dates importantes, avec des rappels concrets, des messages personnels et moins de surprises de dernière minute. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-fr.jpg?v=46c63b9d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Comment ne plus oublier les anniversaires et les dates importantes |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
