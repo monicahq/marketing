@@ -287,3 +287,4 @@ Monica 只会在当天通知你，绝不会提前。这对 Daniel 来说正合�
 ## 相关指南
 
 - [成年之后，如何和朋友保持联系](/zh/guides/how-to-keep-in-touch-with-friends/)
+- [如何整理你的个人联系人](/zh/guides/how-to-organize-your-personal-contacts/)

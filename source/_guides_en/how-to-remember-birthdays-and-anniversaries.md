@@ -287,3 +287,4 @@ If you would like to keep important dates together with the other details you re
 ## Related guides
 
 - [How to keep in touch with friends as an adult](/en/guides/how-to-keep-in-touch-with-friends/)
+- [How to organize your personal contacts](/en/guides/how-to-organize-your-personal-contacts/)

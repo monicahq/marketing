@@ -287,3 +287,4 @@ Si vous voulez garder les dates importantes avec les autres détails dont vous v
 ## Guides liés
 
 - [Comment garder le contact avec ses amis à l’âge adulte](/fr/guides/how-to-keep-in-touch-with-friends/)
+- [Comment organiser vos contacts personnels](/fr/guides/how-to-organize-your-personal-contacts/)

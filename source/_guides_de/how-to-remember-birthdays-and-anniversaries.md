@@ -287,3 +287,4 @@ Wenn Sie wichtige Daten zusammen mit den anderen Details aufbewahren möchten, a
 ## Verwandte Ratgeber
 
 - [So bleiben Sie als Erwachsener mit Freunden in Kontakt](/de/ratgeber/how-to-keep-in-touch-with-friends/)
+- [So organisieren Sie Ihre persönlichen Kontakte](/de/ratgeber/how-to-organize-your-personal-contacts/)

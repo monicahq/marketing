@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-08 23:17', 'summary' => 'Published the third guide, How to organize your personal contacts, in every language, listed it on the guides page and linked it from the birthdays guide.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:28', 'summary' => 'Added a guides page listing every guide by topic, linked from Guides and Browse all guides in the Resources menu.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:13', 'summary' => 'Published the second guide, How to remember birthdays and anniversaries, in every language.', 'pages' => ['all']],
     ['at' => '2026-12-08 20:41', 'summary' => 'Published the first guide, How to keep in touch with friends as an adult, in every language, and linked it from Guides in the Resources menu.', 'pages' => ['all']],

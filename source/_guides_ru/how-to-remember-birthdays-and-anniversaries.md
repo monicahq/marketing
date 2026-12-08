@@ -287,3 +287,4 @@ Monica сообщает вам в тот самый день, но никогд�
 ## Связанные руководства
 
 - [Как поддерживать связь с друзьями во взрослой жизни](/ru/gaydy/how-to-keep-in-touch-with-friends/)
+- [Как упорядочить личные контакты](/ru/gaydy/how-to-organize-your-personal-contacts/)

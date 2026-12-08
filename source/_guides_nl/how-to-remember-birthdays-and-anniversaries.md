@@ -287,3 +287,4 @@ Als je belangrijke data wilt bewaren samen met de andere details die je over men
 ## Gerelateerde gidsen
 
 - [Hoe je als volwassene contact houdt met vrienden](/nl/gidsen/how-to-keep-in-touch-with-friends/)
+- [Hoe je je persoonlijke contacten ordent](/nl/gidsen/how-to-organize-your-personal-contacts/)

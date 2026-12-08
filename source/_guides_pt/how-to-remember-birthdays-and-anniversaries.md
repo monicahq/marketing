@@ -287,3 +287,4 @@ Se você quer guardar as datas importantes junto com os outros detalhes de que s
 ## Guias relacionados
 
 - [Como manter contato com os amigos na vida adulta](/pt/guias/how-to-keep-in-touch-with-friends/)
+- [Como organizar seus contatos pessoais](/pt/guias/how-to-organize-your-personal-contacts/)
