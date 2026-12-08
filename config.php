@@ -1251,7 +1251,7 @@ return [
         'signIn' => 'https://my.monicahq.com/login',
         'signInClassic' => 'https://app.monicahq.com/login',
         'getStarted' => 'https://my.monicahq.com/register',
-        'selfHostingGuide' => '#',
+        'selfHostingGuide' => 'https://my.monicahq.com/docs/en/run-your-own-instance',
         'docs' => 'https://my.monicahq.com/docs',
         // The guide's first page, which the docs menu's "Getting started" opens.
         'docsGuide' => 'https://my.monicahq.com/docs/en',

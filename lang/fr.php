@@ -1374,7 +1374,7 @@ return [
                 "Vos données ne quittent jamais votre matériel",
                 "Les mises à jour quand vous décidez de les récupérer",
             ],
-            'cta' => "Lire le guide d’auto-hébergement",
+            'cta' => "Lire le guide d’installation",
             'terminal' => [
                 'comment' => "# On récupère, on lance, c’est fini.",
                 'pulling' => "Récupération de monica:latest…",
