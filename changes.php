@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-08 23:30', 'summary' => 'Published the fourth guide, How to create a home inventory, in every language, the first under Home and possessions, which the Resources menu and the guides page now list.', 'pages' => ['all']],
     ['at' => '2026-12-08 23:17', 'summary' => 'Published the third guide, How to organize your personal contacts, in every language, listed it on the guides page and linked it from the birthdays guide.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:28', 'summary' => 'Added a guides page listing every guide by topic, linked from Guides and Browse all guides in the Resources menu.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:13', 'summary' => 'Published the second guide, How to remember birthdays and anniversaries, in every language.', 'pages' => ['all']],
