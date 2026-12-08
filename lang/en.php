@@ -811,6 +811,34 @@ return [
                 'cta' => "Read the install guide",
             ],
         ],
+        'resourcesMenu' => [
+            'label' => "Resources",
+            'guides' => [
+                'icon' => 'journal',
+                'title' => "Guides",
+                'body' => "Practical ways to organize your life, relationships and memories.",
+                'explore' => "Explore our guides",
+                'topics' => [
+                    ['icon' => 'people', 'title' => "Relationships & people"],
+                    ['icon' => 'place', 'title' => "Home & possessions"],
+                    ['icon' => 'text-lines', 'title' => "Personal knowledge"],
+                    ['icon' => 'memory', 'title' => "AI & personal memory"],
+                    ['icon' => 'lock', 'title' => "Privacy & data ownership"],
+                ],
+                'all' => "Browse all guides",
+            ],
+            'blog' => [
+                'icon' => 'note',
+                'title' => "Blog",
+                'body' => "Notes on building Monica and what we learn along the way.",
+                'latest' => "Latest posts",
+            ],
+            'comparisons' => [
+                'icon' => 'layers',
+                'title' => "Comparisons",
+                'body' => "Find the right software for your needs.",
+            ],
+        ],
     ],
 
     /** The /v3 teaser page. */

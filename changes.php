@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-08 19:53', 'summary' => 'Added a Resources menu to the header, between Pricing and Docs, holding the blog with its three latest posts, the comparisons, and the guides to come, in place of the Blog link.', 'pages' => ['all']],
     ['at' => '2026-12-08 16:34', 'summary' => 'Published the post about Keep in touch, which suggests when to reconnect with someone.', 'pages' => ['blog']],
     ['at' => '2026-12-04 18:20', 'summary' => 'Published the post with news from the public beta.', 'pages' => ['blog']],
     ['at' => '2026-11-26 16:23', 'summary' => 'Redirected the old blog, API and download addresses, which had no language prefix, to the blog in English, the API reference and the homepage.', 'pages' => ['blog', 'api']],

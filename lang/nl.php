@@ -780,6 +780,34 @@ return [
                 'cta' => "Lees de installatiehandleiding",
             ],
         ],
+        'resourcesMenu' => [
+            'label' => "Bronnen",
+            'guides' => [
+                'icon' => 'journal',
+                'title' => "Gidsen",
+                'body' => "Praktische manieren om je leven, je relaties en je herinneringen te ordenen.",
+                'explore' => "Ontdek onze gidsen",
+                'topics' => [
+                    ['icon' => 'people', 'title' => "Relaties en mensen"],
+                    ['icon' => 'place', 'title' => "Huis en bezittingen"],
+                    ['icon' => 'text-lines', 'title' => "Persoonlijke kennis"],
+                    ['icon' => 'memory', 'title' => "AI en persoonlijk geheugen"],
+                    ['icon' => 'lock', 'title' => "Privacy en eigendom van gegevens"],
+                ],
+                'all' => "Bekijk alle gidsen",
+            ],
+            'blog' => [
+                'icon' => 'note',
+                'title' => "Blog",
+                'body' => "Notities over het bouwen van Monica en wat we onderweg leren.",
+                'latest' => "Nieuwste berichten",
+            ],
+            'comparisons' => [
+                'icon' => 'layers',
+                'title' => "Vergelijkingen",
+                'body' => "Vind de software die past bij wat je nodig hebt.",
+            ],
+        ],
     ],
 
     /** De /v3-pagina. `v3` hierboven is de sectie op de startpagina die ernaar linkt. */

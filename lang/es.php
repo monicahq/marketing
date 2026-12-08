@@ -785,6 +785,34 @@ return [
                 'cta' => "Leer la guía de instalación",
             ],
         ],
+        'resourcesMenu' => [
+            'label' => "Recursos",
+            'guides' => [
+                'icon' => 'journal',
+                'title' => "Guías",
+                'body' => "Formas prácticas de organizar tu vida, tus relaciones y tus recuerdos.",
+                'explore' => "Explora nuestras guías",
+                'topics' => [
+                    ['icon' => 'people', 'title' => "Relaciones y personas"],
+                    ['icon' => 'place', 'title' => "Hogar y pertenencias"],
+                    ['icon' => 'text-lines', 'title' => "Conocimiento personal"],
+                    ['icon' => 'memory', 'title' => "IA y memoria personal"],
+                    ['icon' => 'lock', 'title' => "Privacidad y propiedad de los datos"],
+                ],
+                'all' => "Ver todas las guías",
+            ],
+            'blog' => [
+                'icon' => 'note',
+                'title' => "Blog",
+                'body' => "Notas sobre cómo construimos Monica y lo que aprendemos por el camino.",
+                'latest' => "Últimas entradas",
+            ],
+            'comparisons' => [
+                'icon' => 'layers',
+                'title' => "Comparativas",
+                'body' => "Encuentra el software que se ajusta a lo que necesitas.",
+            ],
+        ],
     ],
 
     /** La página /v3. La clave `v3` de arriba es la sección de la portada. */
