@@ -11,7 +11,8 @@
  * A handbook article has a card too, keyed `handbook-<slug>`, built from its
  * own front matter: its section's name as the eyebrow, its title and its
  * description. A blog post is the same, keyed `blog-<slug>`, with the blog
- * card's eyebrow and the year it was published as its own. A `card` map in the front matter overrides any of those
+ * card's eyebrow and the year it was published as its own. A guide is keyed
+ * `guide-<slug>`, with "Guide" as its eyebrow. A `card` map in the front matter overrides any of those
  * fields, for an article whose title or description is too long for a card.
  * The description may be dropped by the template if it still does not fit
  * (`optionalDescription`), since the title alone says what the article is.
@@ -79,6 +80,19 @@ foreach (glob($root . '/lang/*.php') as $file) {
         ], fn ($value) => $value !== null);
 
         $cards[$locale]['handbook-' . $front['slug']] = $card;
+    }
+
+    // A guide's card says "Guide" above its title and description.
+    foreach (glob($root . "/source/_guides_{$locale}/*.md") as $guide) {
+        $front = $frontMatter($guide);
+
+        $cards[$locale]['guide-' . $front['slug']] = array_filter([
+            'eyebrow' => $dictionary['guide']['eyebrow'],
+            'title' => $front['title'] ?? null,
+            'description' => $front['description'] ?? null,
+            'optionalDescription' => true,
+            ...($front['card'] ?? []),
+        ], fn ($value) => $value !== null);
     }
 
     foreach (glob($root . "/source/_posts_{$locale}/*.md") as $post) {

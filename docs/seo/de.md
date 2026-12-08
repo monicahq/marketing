@@ -1,6 +1,6 @@
 # Monica SEO sheets for de
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -304,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-de.jpg?v=4c3db52f (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Favoriten für Notizen sind da |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /de/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/de/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Du kannst jetzt festlegen, wie oft du mit jemandem in Kontakt bleiben möchtest — der Monica-Blog |
+| Meta description | Sag Monica, wie oft du jemanden sehen möchtest, und Monica schlägt anhand der Lebensereignisse, die du ohnehin festhältst, vor, wann es Zeit sein könnte, sich wieder zu melden. Ein sanfter Anstoß, nie eine Bewertung. |
+| H1 | Du kannst jetzt festlegen, wie oft du mit jemandem in Kontakt bleiben möchtest |
+| OG title | Du kannst jetzt festlegen, wie oft du mit jemandem in Kontakt bleiben möchtest |
+| OG description | Sag Monica, wie oft du jemanden sehen möchtest, und Monica schlägt anhand der Lebensereignisse, die du ohnehin festhältst, vor, wann es Zeit sein könnte, sich wieder zu melden. Ein sanfter Anstoß, nie eine Bewertung. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-de.jpg?v=250bf992 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Du kannst jetzt festlegen, wie oft du mit jemandem in Kontakt bleiben möchtest |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -665,6 +684,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-de.jpg?v=2afb96bb (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Über Produktgestaltung |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /de/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/de/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Neuigkeiten aus der öffentlichen Beta — der Monica-Blog |
+| Meta description | Hunderte Nutzer eingeladen, 31 neue Funktionen, ein offizielles Docker-Image fast fertig und bald ein Launch für alle. |
+| H1 | Neuigkeiten aus der öffentlichen Beta |
+| OG title | Neuigkeiten aus der öffentlichen Beta |
+| OG description | Hunderte Nutzer eingeladen, 31 neue Funktionen, ein offizielles Docker-Image fast fertig und bald ein Launch für alle. |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-de.jpg?v=47471195 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Neuigkeiten aus der öffentlichen Beta |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -2910,6 +2948,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | kostenloses selbst gehostetes CRM, Monica Hosting |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
+## /de/ratgeber/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/ratgeber/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/de/ratgeber/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | So bleiben Sie als Erwachsener mit Freunden in Kontakt — ein Monica-Ratgeber |
+| Meta description | Praktische Wege, mit Freunden in Kontakt zu bleiben, sich an wichtige Momente zu erinnern und bedeutsame Freundschaften zu pflegen, ohne sie zu einer weiteren Verpflichtung zu machen. |
+| H1 | So bleiben Sie als Erwachsener mit Freunden in Kontakt |
+| OG title | So bleiben Sie als Erwachsener mit Freunden in Kontakt |
+| OG description | Praktische Wege, mit Freunden in Kontakt zu bleiben, sich an wichtige Momente zu erinnern und bedeutsame Freundschaften zu pflegen, ohne sie zu einer weiteren Verpflichtung zu machen. |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-de.jpg?v=cb8289c4 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | So bleiben Sie als Erwachsener mit Freunden in Kontakt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
 ## /de/support/
 

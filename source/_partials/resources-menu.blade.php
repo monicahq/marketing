@@ -8,11 +8,14 @@
     `nav.resourcesMenu` in lang/; the destinations are listed here, because a
     URL is not copy.
 
-    The guides are not written yet. The owner wants the menu to show them
-    already, so they are drawn as they will look, arrows included, but as
-    plain text: no link, nothing to focus, no hover, and nothing for the dead
-    link checker to find. Giving them a page means turning those elements
-    into links, not redrawing the menu.
+    The guides are only starting, and there is no guides index yet. The
+    heading leads to the newest guide of the page's language, and each topic
+    to the newest guide filed under it (`topic` in a guide's front matter,
+    `guideTopics` in config.php, in the order of the topics in lang/). A
+    topic with no guide yet, and "Browse all guides", are drawn as they will
+    look, arrows included, but as plain text: no link, nothing to focus, no
+    hover, and nothing for the dead link checker to find. Both follow the
+    collection, so a new guide reaches the menu with nothing to edit here.
 
     The comparisons have no index page, so their heading is text too, and the
     three comparison pages are listed under it as the posts are under the
@@ -28,6 +31,12 @@
 
     $comparisons = ['compareDex', 'compareFolk', 'compareMesh'];
 
+    // The newest guide overall, and the newest per topic. The collection is
+    // sorted newest first, so the first match is the one.
+    $guides = ${'guides_' . $page->lang()};
+    $newestGuide = $guides->first();
+    $topicGuides = collect($page->guideTopics)->map(fn ($topic) => $guides->first(fn ($guide) => $guide->topic === $topic));
+
     // One identity colour per section and per topic, as the design draws
     // them. Literal class strings, so Tailwind's scanner finds them; topic
     // `i` takes tone `i`.
@@ -39,7 +48,7 @@
     // The pages this menu leads to, so its button reads as the current
     // section on any of them, as a plain nav link does. A post is a blog
     // page too.
-    $resourcesCurrent = in_array($page->page, ['blog', 'post', ...$comparisons], true);
+    $resourcesCurrent = in_array($page->page, ['blog', 'post', 'guide', ...$comparisons], true);
 
     $label = 'text-caption font-semibold tracking-[0.08em] text-text-muted uppercase';
     $itemLink = 'flex flex-col gap-0.5 rounded-md px-2 py-1.5 -mx-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline';
@@ -57,7 +66,11 @@
     <div class="absolute inset-x-4 top-full z-50 pt-2 sm:inset-x-7">
         <div class="flex max-h-[calc(100dvh-140px)] origin-top-left flex-wrap overflow-y-auto rounded-lg border border-border bg-canvas shadow-pop transition-[opacity,scale] duration-300 ease-pop starting:scale-90 starting:opacity-0 motion-reduce:transition-none">
             <section class="flex min-w-0 flex-[3_1_600px] flex-col px-6 pt-7 pb-6 sm:px-10 sm:pt-8">
-                <div class="flex items-center gap-3">
+                @if ($newestGuide)
+                    <a href="{{ $page->guidePath($newestGuide->slug) }}" class="-m-2 flex items-center gap-3 rounded-md p-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline">
+                @else
+                    <div class="flex items-center gap-3">
+                @endif
                     <span class="grid size-10 flex-none place-items-center rounded-md {{ $guidesTile }}">
                         @include('_partials.icon', ['name' => $resourcesMenu['guides']['icon'], 'size' => 18])
                     </span>
@@ -65,17 +78,23 @@
                     <span class="ml-auto text-text-muted">
                         @include('_partials.icon', ['name' => 'arrow-right', 'size' => 16])
                     </span>
-                </div>
+                {!! $newestGuide ? '</a>' : '</div>' !!}
                 <p class="mt-3 text-base leading-relaxed text-pretty text-text-secondary">{{ $resourcesMenu['guides']['body'] }}</p>
                 <div class="my-6 h-px bg-border-subtle"></div>
                 <span class="{{ $label }}">{{ $resourcesMenu['guides']['explore'] }}</span>
                 <ul class="mt-3 mb-5 grid list-none gap-x-6 gap-y-1 p-0 sm:grid-cols-2">
                     @foreach ($resourcesMenu['guides']['topics'] as $t => $topic)
-                        <li class="flex min-h-11 items-center gap-3 text-base font-medium text-text">
-                            <span class="flex-none {{ $topicTones[$t] }}">
-                                @include('_partials.icon', ['name' => $topic['icon'], 'size' => 18])
-                            </span>
-                            {{ $topic['title'] }}
+                        <li class="flex min-h-11 items-center text-base font-medium text-text">
+                            @if ($topicGuides[$t])
+                                <a href="{{ $page->guidePath($topicGuides[$t]->slug) }}" class="-mx-2 flex min-h-11 flex-1 items-center gap-3 rounded-md px-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline">
+                            @else
+                                <span class="flex items-center gap-3">
+                            @endif
+                                <span class="flex-none {{ $topicTones[$t] }}">
+                                    @include('_partials.icon', ['name' => $topic['icon'], 'size' => 18])
+                                </span>
+                                {{ $topic['title'] }}
+                            {!! $topicGuides[$t] ? '</a>' : '</span>' !!}
                         </li>
                     @endforeach
                 </ul>

@@ -1,6 +1,6 @@
 # Monica SEO sheets for en
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -304,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-en.jpg?v=aab070bf (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Introducing favorites for notes |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /en/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/en/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | You can now choose how often to keep in touch with someone — the Monica blog |
+| Meta description | Tell Monica how often you would like to see a person, and it suggests when it may be time to reconnect, from the life events you already record. A gentle nudge, never a score. |
+| H1 | You can now choose how often to keep in touch with someone |
+| OG title | You can now choose how often to keep in touch with someone |
+| OG description | Tell Monica how often you would like to see a person, and it suggests when it may be time to reconnect, from the life events you already record. A gentle nudge, never a score. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-en.jpg?v=42739d22 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | You can now choose how often to keep in touch with someone |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -665,6 +684,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-en.jpg?v=4bc10ecc (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | On product design |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /en/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/en/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | News from the public beta — the Monica blog |
+| Meta description | Hundreds of users invited, 31 new features, an official Docker image almost ready, and a launch for everyone soon. |
+| H1 | News from the public beta |
+| OG title | News from the public beta |
+| OG description | Hundreds of users invited, 31 new features, an official Docker image almost ready, and a launch for everyone soon. |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-en.jpg?v=d7171b54 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | News from the public beta |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1542,6 +1580,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | organize personal and work contacts, separate contact lists |
 | Supporting keywords | personal CRM vaults, contact organization |
 | Copy decision | Use the localized search and sharing copy in lang/en.php; retain the existing H1. |
+
+## /en/guides/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/guides/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/en/guides/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | How to keep in touch with friends as an adult — a Monica guide |
+| Meta description | Practical ways to stay in touch with friends, remember important moments, and maintain meaningful friendships without turning them into another obligation. |
+| H1 | How to keep in touch with friends as an adult |
+| OG title | How to keep in touch with friends as an adult |
+| OG description | Practical ways to stay in touch with friends, remember important moments, and maintain meaningful friendships without turning them into another obligation. |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-en.jpg?v=d90b1b6c (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | How to keep in touch with friends as an adult |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
 ## /en/handbook/
 

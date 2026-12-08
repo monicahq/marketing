@@ -471,6 +471,88 @@ $handbookSettings = [
     },
 ];
 
+/**
+ * The guides' prefix in each locale: /en/guides/<slug>/, /de/ratgeber/<slug>/.
+ * Every locale has the guides, so this is the whole list. Translated like any
+ * other slug, transliterated for Russian, English for Chinese. Nothing is
+ * served at the prefix itself: there is no guides index yet (see `pageless`).
+ */
+$guideSlugs = [
+    'en' => 'guides',
+    'fr' => 'guides',
+    'de' => 'ratgeber',
+    'es' => 'guias',
+    'pt' => 'guias',
+    'nl' => 'gidsen',
+    'zh' => 'guides',
+    'ru' => 'gaydy',
+];
+
+/**
+ * Everything a guides collection is, apart from its locale and its path.
+ *
+ * A guide is a long practical article ("How to keep in touch with friends as
+ * an adult"), one Markdown file per locale in source/_guides_<locale>/, with
+ * the same slug in every language, as a post has. It borrows the blog's
+ * helpers rather than repeating them: a guide is dated, signed and read like
+ * a post, it only lives somewhere else and is not part of the blog's archive.
+ *
+ * Front matter: `title`, `slug`, `description`, `topic` (a key of
+ * `guideTopics`), `author` (spelled as `authorAvatar()` knows it), `date`,
+ * and optionally `updated` and `card` (see `ogImage()`).
+ */
+$guideSettings = [
+    'extends' => '_layouts.guide',
+
+    /** Newest first, which is what the Resources menu reads. */
+    'sort' => '-date',
+
+    /** Names the SEO shape in _partials/seo.blade.php, as `page` does elsewhere. */
+    'page' => 'guide',
+
+    /**
+     * Written a second time as plain Markdown next to its page, as a post is:
+     * /en/guides/how-to-keep-in-touch-with-friends.md.
+     */
+    'output_markdown' => ['table_of_contents' => false],
+
+    'readingMinutes' => $postSettings['readingMinutes'],
+    'isoDate' => $postSettings['isoDate'],
+    'lastmodDate' => $postSettings['lastmodDate'],
+    'authorAvatar' => $postSettings['authorAvatar'],
+    'authorInitials' => $postSettings['authorInitials'],
+
+    /**
+     * The rendered body as the page shows it: every image given its size and
+     * lazy loading, then turned into a captioned figure that opens full
+     * screen, as a feature post's screenshots are (see $screenshotFigures).
+     */
+    'bodyHtml' => function ($guide) use ($imageAttributes, $screenshotFigures) {
+        return $screenshotFigures($imageAttributes($guide->getContent()), $guide->t('blog.feature.viewFullScreen'));
+    },
+
+    /**
+     * Fails the build on a guide missing what its page, its card and the
+     * Resources menu need, naming the file, rather than rendering half a page.
+     * The layout calls it first.
+     */
+    'checkFrontMatter' => function ($guide) {
+        $where = "guide '{$guide->slug}' ({$guide->locale})";
+
+        foreach (['title', 'slug', 'description', 'topic', 'author', 'date'] as $key) {
+            if (! $guide->{$key}) {
+                throw new RuntimeException("The {$where} needs '{$key}' in its front matter.");
+            }
+        }
+
+        if (! in_array($guide->topic, $guide->guideTopics->toArray(), true)) {
+            throw new RuntimeException("Unknown topic '{$guide->topic}' on {$where}. The topics are listed in 'guideTopics' in config.php.");
+        }
+
+        return true;
+    },
+];
+
 return [
     'baseUrl' => '',
     'production' => false,
@@ -518,7 +600,24 @@ return [
                 'path' => "{$locale}/{$slug}/{slug}",
             ],
         ]),
+    )->merge(
+        // One guides collection per locale, read from source/_guides_<locale>/
+        // and written under that locale's `guides` slug, which has no page of
+        // its own (see `pageless`).
+        collect($guideSlugs)->mapWithKeys(fn ($slug, $locale) => [
+            "guides_{$locale}" => $guideSettings + [
+                'locale' => $locale,
+                'path' => "{$locale}/{$slug}/{slug}",
+            ],
+        ]),
     )->all(),
+
+    /**
+     * The topics a guide belongs to, in the order the Resources menu lists
+     * them (`nav.resourcesMenu.guides.topics` in lang/ holds their names, one
+     * per key, in the same order). A guide names one in its front matter.
+     */
+    'guideTopics' => ['relationships', 'home', 'knowledge', 'ai', 'privacy'],
 
     /**
      * The handbook's sections, in the order the table of contents lists them.
@@ -1135,13 +1234,18 @@ return [
         // through routeLocale(), which lands on the default locale's copy for
         // a language that has none.
         'handbook' => $handbookSlugs,
+
+        // The prefix every guide sits under. No page of its own until there
+        // are enough guides for an index, so it is `pageless`, as `features`
+        // is. Built from $guideSlugs above.
+        'guides' => $guideSlugs,
     ],
 
     /**
      * Route keys with no page behind them. The sitemap skips them, because a
      * sitemap entry is a promise that the URL answers.
      */
-    'pageless' => ['features'],
+    'pageless' => ['features', 'guides'],
 
     // ------------------------------------------------------------------ llms
 
@@ -1421,6 +1525,11 @@ return [
         return $page->localePath('handbook', $locale ?: $page->lang()) . "{$slug}/";
     },
 
+    /** A guide: /en/guides/how-to-keep-in-touch-with-friends/. */
+    'guidePath' => function ($page, string $slug, ?string $locale = null) {
+        return $page->localePath('guides', $locale ?: $page->lang()) . "{$slug}/";
+    },
+
     /** Absolute URL. Crawlers and scrapers do not resolve relative ones. */
     'absolute' => function ($page, string $path) {
         return rtrim($page->baseUrl, '/') . '/' . ltrim($path, '/');
@@ -1543,6 +1652,10 @@ return [
             return $page->handbookPath($page->slug, $locale);
         }
 
+        if ($page->page === 'guide') {
+            return $page->guidePath($page->slug, $locale);
+        }
+
         return $page->localePath($page->page, $locale);
     },
 
@@ -1590,6 +1703,9 @@ return [
         } elseif ($page->page === 'handbookArticle') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.handbook'), 'path' => $page->localePath('handbook')];
             $trail[] = ['name' => $page->title, 'path' => $page->handbookPath($page->slug)];
+        } elseif ($page->page === 'guide') {
+            // Straight off the homepage: there is no guides page to name.
+            $trail[] = ['name' => $page->title, 'path' => $page->guidePath($page->slug)];
         } elseif ($page->page === 'blog') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.blog'), 'path' => $page->blogPath()];
 
@@ -1651,8 +1767,9 @@ return [
      * any other missing key rather than quietly falling back. The dead-link
      * check fails a build whose card was never generated.
      *
-     * Handbook articles and posts have a card each, from their front matter:
-     * `handbook-<slug>-<locale>.jpg` and `blog-<slug>-<locale>.jpg`. The
+     * Handbook articles, posts and guides have a card each, from their front
+     * matter: `handbook-<slug>-<locale>.jpg`, `blog-<slug>-<locale>.jpg` and
+     * `guide-<slug>-<locale>.jpg`. The
      * later pages of the blog share the first page's card.
      *
      * `alt` is optional in a card: without one, the image is described by
@@ -1680,12 +1797,13 @@ return [
         // A handbook article's or a post's card is drawn from its own front
         // matter (see scripts/og/cards.php), and a `card` map there can
         // override it.
-        if ($key === 'handbookArticle' || $key === 'post') {
+        if (in_array($key, ['handbookArticle', 'post', 'guide'], true)) {
             $card = $page->card ?? [];
             $card = $card instanceof \TightenCo\Jigsaw\IterableObject ? $card->toArray() : (array) $card;
+            $prefix = ['post' => 'blog', 'handbookArticle' => 'handbook', 'guide' => 'guide'][$key];
 
             return [
-                'path' => $versioned('/og/' . ($key === 'post' ? 'blog' : 'handbook') . "-{$page->slug}-{$page->locale}.jpg"),
+                'path' => $versioned("/og/{$prefix}-{$page->slug}-{$page->locale}.jpg"),
                 'type' => 'image/jpeg',
                 'alt' => $card['alt'] ?? implode(' ', array_filter([
                     'Monica.',
@@ -1725,12 +1843,13 @@ return [
     'alternates' => function ($page, ?string $key = null, int $number = 1) {
         $routeKey = $key;
 
-        if ($routeKey === null && ! in_array($page->page, ['blog', 'post', 'handbookArticle'], true)) {
+        if ($routeKey === null && ! in_array($page->page, ['blog', 'post', 'handbookArticle', 'guide'], true)) {
             $routeKey = $page->page;
         }
 
-        // An article exists in the locales the handbook does, and no others.
-        $localesFrom = $routeKey ?? ($page->page === 'handbookArticle' ? 'handbook' : null);
+        // An article exists in the locales the handbook does, and no others;
+        // a guide in the locales its prefix has.
+        $localesFrom = $routeKey ?? (['handbookArticle' => 'handbook', 'guide' => 'guides'][$page->page] ?? null);
 
         $locales = $localesFrom
             ? collect($page->routes[$localesFrom])->keys()->all()

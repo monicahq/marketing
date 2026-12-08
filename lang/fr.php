@@ -298,6 +298,10 @@ return [
             'title' => ":title — le manuel de Monica",
         ],
 
+        'guide' => [
+            'title' => ":title — un guide Monica",
+        ],
+
         // La page 2 d'une liste n'est pas la liste. Sans cela, quatre pages du
         // blog se disputent un même résultat sous un même titre.
         'paginated' => ":title (page :page sur :total)",
@@ -6895,5 +6899,15 @@ return [
             "Le mot 'robot' vient du mot tchèque 'robota', qui signifie 'travail forcé' ou 'corvée'.",
             "Le symbole '@' s’appelle 'escargot' en italien et 'queue de singe' en néerlandais.",
         ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Guide",
+        'tryMonica' => "Monica est un endroit privé pour vous souvenir des gens de votre vie, de ce qu’ils vous confient et des moments qui comptent. Hébergez-le vous-même, ou laissez-nous le faire.",
     ],
 ];

@@ -1,6 +1,6 @@
 # Monica SEO sheets for zh
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -304,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-zh.jpg?v=fb4c7a8d (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 笔记收藏功能 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/zh/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 现在你可以设定多久和某个人联系一次了：Monica 博客 |
+| Meta description | 告诉 Monica 你想多久见一次某个人，Monica 会根据你已经记录的生活事件，建议你什么时候该重新联系。这是一次温和的提醒，绝不是评分。 |
+| H1 | 现在你可以设定多久和某个人联系一次了 |
+| OG title | 现在你可以设定多久和某个人联系一次了 |
+| OG description | 告诉 Monica 你想多久见一次某个人，Monica 会根据你已经记录的生活事件，建议你什么时候该重新联系。这是一次温和的提醒，绝不是评分。 |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-zh.jpg?v=ad8643d4 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 现在你可以设定多久和某个人联系一次了 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -665,6 +684,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-zh.jpg?v=6c2f46ff (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 谈谈产品设计 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/zh/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 公开测试版的最新消息：Monica 博客 |
+| Meta description | 已邀请数百位用户，新增 31 项功能，官方 Docker 镜像即将就绪，很快将向所有人开放。 |
+| H1 | 公开测试版的最新消息 |
+| OG title | 公开测试版的最新消息 |
+| OG description | 已邀请数百位用户，新增 31 项功能，官方 Docker 镜像即将就绪，很快将向所有人开放。 |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-zh.jpg?v=5808780f (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 公开测试版的最新消息 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1542,6 +1580,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | 区分私人和工作联系人, 联系人整理 |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/guides/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 成年之后，如何和朋友保持联系：Monica 指南 |
+| Meta description | 实用的方法，帮你和朋友保持联系、记住重要的时刻，维系有意义的友谊，又不让它变成另一份负担。 |
+| H1 | 成年之后，如何和朋友保持联系 |
+| OG title | 成年之后，如何和朋友保持联系 |
+| OG description | 实用的方法，帮你和朋友保持联系、记住重要的时刻，维系有意义的友谊，又不让它变成另一份负担。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-zh.jpg?v=79dcf700 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 成年之后，如何和朋友保持联系 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
 ## /zh/handbook/
 

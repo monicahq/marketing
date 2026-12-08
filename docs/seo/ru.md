@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 164 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -266,6 +266,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-ru.jpg?v=66689887 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Избранные заметки |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/ru/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Теперь вы можете выбрать, как часто поддерживать связь с человеком — блог Monica |
+| Meta description | Скажите Monica, как часто вы хотели бы видеться с человеком, и она подскажет, когда пора восстановить связь, по жизненным событиям, которые вы и так записываете. Мягкое напоминание, а не оценка. |
+| H1 | Теперь вы можете выбрать, как часто поддерживать связь с человеком |
+| OG title | Теперь вы можете выбрать, как часто поддерживать связь с человеком |
+| OG description | Скажите Monica, как часто вы хотели бы видеться с человеком, и она подскажет, когда пора восстановить связь, по жизненным событиям, которые вы и так записываете. Мягкое напоминание, а не оценка. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-ru.jpg?v=cad90577 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Теперь вы можете выбрать, как часто поддерживать связь с человеком |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -627,6 +646,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-ru.jpg?v=1f7bc18a (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | О дизайне продукта |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/ru/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Новости публичной беты — блог Monica |
+| Meta description | Приглашены сотни пользователей, добавлена 31 новая функция, официальный образ Docker почти готов, а скоро будет запуск для всех. |
+| H1 | Новости публичной беты |
+| OG title | Новости публичной беты |
+| OG description | Приглашены сотни пользователей, добавлена 31 новая функция, официальный образ Docker почти готов, а скоро будет запуск для всех. |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-ru.jpg?v=422d8545 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Новости публичной беты |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1026,6 +1064,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-why-open-source-ru.jpg?v=86cf7f36 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Почему открытый исходный код? Вы с ума сошли? |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как поддерживать связь с друзьями во взрослой жизни — гайд Monica |
+| Meta description | Практические способы поддерживать связь с друзьями, помнить важные моменты и сохранять настоящую дружбу, не превращая её в ещё одну обязанность. |
+| H1 | Как поддерживать связь с друзьями во взрослой жизни |
+| OG title | Как поддерживать связь с друзьями во взрослой жизни |
+| OG description | Практические способы поддерживать связь с друзьями, помнить важные моменты и сохранять настоящую дружбу, не превращая её в ещё одну обязанность. |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-ru.jpg?v=3d4e1834 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как поддерживать связь с друзьями во взрослой жизни |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |

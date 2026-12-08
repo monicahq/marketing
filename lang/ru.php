@@ -322,6 +322,10 @@ return [
             'title' => ":title — руководство Monica",
         ],
 
+        'guide' => [
+            'title' => ":title — гайд Monica",
+        ],
+
         // Page 2 of a list is not the list. Without this, four pages of the
         // blog compete for one result under one title.
         'paginated' => ":title (страница :page из :total)",
@@ -6917,5 +6921,15 @@ return [
             "Слово «робот» происходит от чешского «robota», что значит «принудительный труд» или «тяжёлая работа».",
             "Символ «@» по-итальянски называют «улиткой», а по-нидерландски «обезьяньим хвостиком».",
         ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Гайд",
+        'tryMonica' => "Monica помогает помнить о людях в вашей жизни, о том, что они вам рассказывают, и о важных моментах. Разместите её у себя или доверьте это нам.",
     ],
 ];

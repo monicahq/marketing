@@ -297,6 +297,10 @@ return [
             'title' => ":title — het Monica-handboek",
         ],
 
+        'guide' => [
+            'title' => ":title — een gids van Monica",
+        ],
+
         'paginated' => ":title (pagina :page van :total)",
         'paginatedDescription' => "Bekijk pagina :page van :total van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen.",
 
@@ -6896,5 +6900,15 @@ return [
             "Het woord 'robot' komt van het Tsjechische woord 'robota', dat 'dwangarbeid' of 'zwoegen' betekent.",
             "Het '@'-teken heet in het Italiaans 'slak' en in het Nederlands 'apenstaartje'.",
         ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Gids",
+        'tryMonica' => "Monica is een privéplek om de mensen in je leven te onthouden, wat ze je vertellen en de momenten die ertoe doen. Host het zelf, of laat ons het doen.",
     ],
 ];

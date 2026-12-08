@@ -20,13 +20,15 @@ $routes = [];
 // not routes, so they are recognised by the route they nest under.
 $collections = [];
 foreach ($config['routes'] as $key => $locales) {
-    if (in_array($key, $config['pageless'], true)) {
+    // A pageless key has no page of its own, but `guides` is still the prefix
+    // its collection is written under.
+    if (in_array($key, $config['pageless'], true) && $key !== 'guides') {
         continue;
     }
     foreach ($locales as $locale => $slug) {
         $routePath = '/' . $locale . '/' . ($slug === '' ? '' : $slug . '/');
         $routes[$routePath] = $key;
-        if (in_array($key, ['blog', 'handbook'], true)) {
+        if (in_array($key, ['blog', 'handbook', 'guides'], true)) {
             $collections[$routePath] = $key;
         }
     }
@@ -41,6 +43,9 @@ $routeFor = function (string $path) use ($routes, $collections): ?string {
         }
         if ($key === 'handbook') {
             return 'handbookArticle';
+        }
+        if ($key === 'guides') {
+            return 'guide';
         }
         // `page` is the pagination prefix in `$postSettings` in config.php.
         return preg_match('~^' . preg_quote($root, '~') . 'page/\d+/$~', $path) ? 'blog' : 'post';
@@ -127,7 +132,7 @@ foreach ($iterator as $file) {
     $required = ['Organization', 'WebSite'];
     if ($route === 'post') {
         $required[] = 'BlogPosting';
-    } elseif ($route === 'handbookArticle') {
+    } elseif ($route === 'handbookArticle' || $route === 'guide') {
         $required[] = 'Article';
     }
     if (in_array($route, ['home', 'pricing', 'people', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'personalData', 'aiMemory', 'mcpServer'], true)) {
@@ -141,11 +146,11 @@ foreach ($iterator as $file) {
             $fail("Missing $type schema.");
         }
     }
-    if ($value('og:type') !== (in_array($route, ['post', 'handbookArticle'], true) ? 'article' : 'website')) {
+    if ($value('og:type') !== (in_array($route, ['post', 'handbookArticle', 'guide'], true) ? 'article' : 'website')) {
         $fail('Open Graph type does not match the page family.');
     }
     $locale = explode('/', trim($path, '/'))[0];
-    if (!isset($topics[$locale][$route]) && !in_array($route, ['post', 'handbookArticle'], true)) {
+    if (!isset($topics[$locale][$route]) && !in_array($route, ['post', 'handbookArticle', 'guide'], true)) {
         $fail("Missing editorial search targets for $locale/$route.");
     }
     // Editorial articles keep their own topic rather than targeting the same
@@ -157,7 +162,7 @@ foreach ($iterator as $file) {
         'personalCrm' => 'Understand personal CRM and decide whether it is useful',
         'support' => 'Find help or documentation',
         'terms', 'privacy' => 'Read service terms or data handling information',
-        'post', 'handbookArticle' => 'Read about the specific subject of this article',
+        'post', 'handbookArticle', 'guide' => 'Read about the specific subject of this article',
         'blog', 'handbook' => 'Browse editorial articles',
         'contribute' => 'Find practical ways to contribute',
         'v3' => 'Understand the planned rebuild',
@@ -177,7 +182,7 @@ foreach ($iterator as $file) {
         'Primary keyword' => $primary,
         'Secondary keywords' => implode(', ', $secondary) ?: 'No additional target',
         'Supporting keywords' => implode(', ', $supporting) ?: 'No additional target',
-        'Copy decision' => in_array($route, ['post', 'handbookArticle'], true) ? 'Retain the article title and summary; social previews use the editorial title.' : 'Use the localized search and sharing copy in lang/' . $locale . '.php; retain the existing H1.',
+        'Copy decision' => in_array($route, ['post', 'handbookArticle', 'guide'], true) ? 'Retain the article title and summary; social previews use the editorial title.' : 'Use the localized search and sharing copy in lang/' . $locale . '.php; retain the existing H1.',
     ];
     $pages[] = $canonical;
 }

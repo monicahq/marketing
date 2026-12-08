@@ -319,6 +319,10 @@ return [
             'title' => ":title：Monica 手册",
         ],
 
+        'guide' => [
+            'title' => ":title：Monica 指南",
+        ],
+
         // Page 2 of a list is not the list. Without this, four pages of the
         // blog compete for one result under one title.
         'paginated' => ":title（第 :page 页，共 :total 页）",
@@ -6921,5 +6925,15 @@ return [
             "“robot”（机器人）一词来自捷克语“robota”，意思是“强制劳动”或“苦差事”。",
             "“@”符号在意大利语里叫“蜗牛”，在荷兰语里叫“猴尾巴”。",
         ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "指南",
+        'tryMonica' => "Monica 是一个私密的地方，帮你记住生活中的人、他们告诉你的事，以及那些重要的时刻。你可以自己托管，也可以交给我们来运行。",
     ],
 ];

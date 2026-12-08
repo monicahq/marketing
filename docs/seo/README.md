@@ -5,14 +5,14 @@ These sheets are generated from the rendered build, not from the live website, s
 <!-- sheets:start -->
 | Language | Sheets |
 | --- | --- |
-| English | [161 pages](en.md) |
-| French | [161 pages](fr.md) |
-| German | [161 pages](de.md) |
-| Spanish | [161 pages](es.md) |
-| Portuguese | [161 pages](pt.md) |
-| Dutch | [161 pages](nl.md) |
-| Simplified Chinese | [161 pages](zh.md) |
-| Russian | [161 pages](ru.md) |
+| English | [164 pages](en.md) |
+| French | [164 pages](fr.md) |
+| German | [164 pages](de.md) |
+| Spanish | [164 pages](es.md) |
+| Portuguese | [164 pages](pt.md) |
+| Dutch | [164 pages](nl.md) |
+| Simplified Chinese | [164 pages](zh.md) |
+| Russian | [164 pages](ru.md) |
 <!-- sheets:end -->
 
 ## Search and sharing copy
