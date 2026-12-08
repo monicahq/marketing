@@ -504,8 +504,12 @@ $guideSlugs = [
 $guideSettings = [
     'extends' => '_layouts.guide',
 
-    /** Newest first, which is what the Resources menu reads. */
-    'sort' => '-date',
+    /**
+     * Newest first, which is what the Resources menu reads. Dates are days, so
+     * two guides published the same day are ordered by file name, rather than
+     * by whatever order the file system lists them in.
+     */
+    'sort' => ['-date', 'filename'],
 
     /** Names the SEO shape in _partials/seo.blade.php, as `page` does elsewhere. */
     'page' => 'guide',
