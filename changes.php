@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-08 21:28', 'summary' => 'Added a guides page listing every guide by topic, linked from Guides and Browse all guides in the Resources menu.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:13', 'summary' => 'Published the second guide, How to remember birthdays and anniversaries, in every language.', 'pages' => ['all']],
     ['at' => '2026-12-08 20:41', 'summary' => 'Published the first guide, How to keep in touch with friends as an adult, in every language, and linked it from Guides in the Resources menu.', 'pages' => ['all']],
     ['at' => '2026-12-08 19:53', 'summary' => 'Added a Resources menu to the header, between Pricing and Docs, holding the blog with its three latest posts, the comparisons, and the guides to come, in place of the Blog link.', 'pages' => ['all']],

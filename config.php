@@ -474,8 +474,8 @@ $handbookSettings = [
 /**
  * The guides' prefix in each locale: /en/guides/<slug>/, /de/ratgeber/<slug>/.
  * Every locale has the guides, so this is the whole list. Translated like any
- * other slug, transliterated for Russian, English for Chinese. Nothing is
- * served at the prefix itself: there is no guides index yet (see `pageless`).
+ * other slug, transliterated for Russian, English for Chinese. The prefix
+ * itself is the guides index, source/<locale>/<slug>.blade.php.
  */
 $guideSlugs = [
     'en' => 'guides',
@@ -606,8 +606,8 @@ return [
         ]),
     )->merge(
         // One guides collection per locale, read from source/_guides_<locale>/
-        // and written under that locale's `guides` slug, which has no page of
-        // its own (see `pageless`).
+        // and written under that locale's `guides` slug, whose own page is
+        // the guides index.
         collect($guideSlugs)->mapWithKeys(fn ($slug, $locale) => [
             "guides_{$locale}" => $guideSettings + [
                 'locale' => $locale,
@@ -1239,9 +1239,8 @@ return [
         // a language that has none.
         'handbook' => $handbookSlugs,
 
-        // The prefix every guide sits under. No page of its own until there
-        // are enough guides for an index, so it is `pageless`, as `features`
-        // is. Built from $guideSlugs above.
+        // The guides index, and the prefix every guide sits under. Built from
+        // $guideSlugs above.
         'guides' => $guideSlugs,
     ],
 
@@ -1249,7 +1248,7 @@ return [
      * Route keys with no page behind them. The sitemap skips them, because a
      * sitemap entry is a promise that the URL answers.
      */
-    'pageless' => ['features', 'guides'],
+    'pageless' => ['features'],
 
     // ------------------------------------------------------------------ llms
 
@@ -1273,6 +1272,7 @@ return [
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
         'Handbook' => ['handbook'],
+        'Guides' => ['guides'],
         'Blog' => ['blog'],
         'Legal' => ['terms', 'privacy'],
     ],
@@ -1333,6 +1333,7 @@ return [
         'personalData' => '2026-11-20',
         'mcpServer' => '2026-11-20',
         'handbook' => '2026-11-18',
+        'guides' => '2026-12-08',
         'support' => '2026-11-20',
         'sales' => '2026-11-24',
         'compareDex' => '2026-11-25',
@@ -1708,7 +1709,7 @@ return [
             $trail[] = ['name' => $page->t('meta.breadcrumb.handbook'), 'path' => $page->localePath('handbook')];
             $trail[] = ['name' => $page->title, 'path' => $page->handbookPath($page->slug)];
         } elseif ($page->page === 'guide') {
-            // Straight off the homepage: there is no guides page to name.
+            $trail[] = ['name' => $page->t('meta.breadcrumb.guides'), 'path' => $page->localePath('guides')];
             $trail[] = ['name' => $page->title, 'path' => $page->guidePath($page->slug)];
         } elseif ($page->page === 'blog') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.blog'), 'path' => $page->blogPath()];

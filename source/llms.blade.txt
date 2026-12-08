@@ -12,9 +12,8 @@ locale: en
 
     Built from `routes` the way the sitemap is, so a new page cannot be left
     out: a route key placed in no section of `llms` fails the build below.
-    Handbook articles and blog posts are listed under their index, as their
-    Markdown files, which read better to a model. Guides have no index, so
-    they get a section of their own after the others listed in `llms`.
+    Handbook articles, blog posts and guides are listed under their index, as
+    their Markdown files, which read better to a model.
 
     Named .blade.txt so Jigsaw writes llms.txt.
 --}}
@@ -56,6 +55,13 @@ locale: en
                 }
             }
 
+            // Newest first, as the collection is sorted.
+            if ($key === 'guides') {
+                foreach ($guides_en as $guide) {
+                    $lines[] = $line($guide->title, $page->absolute(rtrim($page->guidePath($guide->slug, $page->defaultLocale), '/') . '.md'), $guide->description);
+                }
+            }
+
             if ($key === 'blog') {
                 foreach ($posts_en as $post) {
                     $lines[] = $line($post->title, $page->absolute($page->postMarkdownPath($post->slug, $page->defaultLocale)), $post->description);
@@ -66,11 +72,6 @@ locale: en
         $sections[$section] = $lines;
     }
 
-    // Newest first, as the collection is sorted.
-    $sections['Guides'] = $guides_en
-        ->map(fn ($guide) => $line($guide->title, $page->absolute(rtrim($page->guidePath($guide->slug, $page->defaultLocale), '/') . '.md'), $guide->description))
-        ->values()
-        ->all();
 @endphp
 # Monica
 

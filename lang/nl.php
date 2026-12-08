@@ -53,6 +53,7 @@ return [
             'personalData' => "Beheer van persoonlijke gegevens",
             'mcpServer' => "MCP-server",
             'handbook' => "Handboek",
+            'guides' => "Gidsen",
             'contribute' => "Bijdragen",
             'page' => "Pagina :number",
             'label' => "Kruimelpad",
@@ -299,6 +300,20 @@ return [
 
         'guide' => [
             'title' => ":title — een gids van Monica",
+        ],
+
+        'guides' => [
+            'title' => "Monica-gidsen: praktisch advies voor de mensen in je leven",
+            'description' => "Praktische gidsen over contact houden met vrienden, verjaardagen en jubilea onthouden en bijhouden wat telt voor de mensen om wie je geeft.",
+            'ogTitle' => "Praktische gidsen van Monica",
+            'ogDescription' => "Contact houden met vrienden, verjaardagen en jubilea onthouden en andere praktische manieren om voor de mensen in je leven te zorgen.",
+
+            'ogImage' => [
+                'eyebrow' => "Gidsen",
+                'title' => "Praktische gidsen",
+                'accent' => "voor de mensen in je leven.",
+                'description' => "Contact houden, belangrijke data onthouden en meer op komst.",
+            ],
         ],
 
         'paginated' => ":title (pagina :page van :total)",
@@ -6909,6 +6924,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Gids",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Gidsen",
+            'lede' => "Praktische manieren om je leven, je relaties en je herinneringen te ordenen. Elke gids werkt met elk hulpmiddel en laat ook zien hoe je het in Monica doet.",
+        ],
+
         'tryMonica' => "Monica is een privéplek om de mensen in je leven te onthouden, wat ze je vertellen en de momenten die ertoe doen. Host het zelf, of laat ons het doen.",
     ],
 ];

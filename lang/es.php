@@ -50,6 +50,7 @@ return [
             'personalData' => "Gestión de datos personales",
             'mcpServer' => "Servidor MCP",
             'handbook' => "Manual",
+            'guides' => "Guías",
             'contribute' => "Colaborar",
             'page' => "Página :number",
             'label' => "Ruta de navegación",
@@ -298,6 +299,20 @@ return [
 
         'guide' => [
             'title' => ":title — una guía de Monica",
+        ],
+
+        'guides' => [
+            'title' => "Guías de Monica: consejos prácticos para las personas de tu vida",
+            'description' => "Guías prácticas para mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y no perder de vista lo que importa a las personas que quieres.",
+            'ogTitle' => "Guías prácticas de Monica",
+            'ogDescription' => "Mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y otras formas prácticas de cuidar a las personas de tu vida.",
+
+            'ogImage' => [
+                'eyebrow' => "Guías",
+                'title' => "Guías prácticas",
+                'accent' => "para las personas de tu vida.",
+                'description' => "Mantener el contacto, recordar fechas importantes y más por venir.",
+            ],
         ],
 
         // La página 2 de una lista no es la lista. Sin esto, cuatro páginas del
@@ -6911,6 +6926,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Guía",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guías",
+            'lede' => "Formas prácticas de organizar tu vida, tus relaciones y tus recuerdos. Cada guía funciona con cualquier herramienta y te enseña también cómo hacerlo en Monica.",
+        ],
+
         'tryMonica' => "Monica es un lugar privado para recordar a las personas de tu vida, lo que te cuentan y los momentos que importan. Alójalo tú mismo o deja que lo hagamos nosotros.",
     ],
 ];

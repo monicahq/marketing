@@ -54,6 +54,7 @@ return [
             'personalData' => "Gestão de dados pessoais",
             'mcpServer' => "Servidor MCP",
             'handbook' => "Manual",
+            'guides' => "Guias",
             'contribute' => "Contribuir",
             'page' => "Página :number",
             'label' => "Trilha de navegação",
@@ -303,6 +304,20 @@ return [
 
         'guide' => [
             'title' => ":title — um guia da Monica",
+        ],
+
+        'guides' => [
+            'title' => "Guias da Monica: dicas práticas para as pessoas da sua vida",
+            'description' => "Guias práticos para manter contato com os amigos, lembrar aniversários e datas importantes e acompanhar o que importa para as pessoas de quem você gosta.",
+            'ogTitle' => "Guias práticos da Monica",
+            'ogDescription' => "Manter contato com os amigos, lembrar aniversários e datas importantes e outras formas práticas de cuidar das pessoas da sua vida.",
+
+            'ogImage' => [
+                'eyebrow' => "Guias",
+                'title' => "Guias práticos",
+                'accent' => "para as pessoas da sua vida.",
+                'description' => "Manter contato, lembrar datas importantes e mais por vir.",
+            ],
         ],
 
         // A página 2 de uma lista não é a lista. Sem isso, quatro páginas do
@@ -6934,6 +6949,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Guia",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guias",
+            'lede' => "Formas práticas de organizar sua vida, suas relações e suas memórias. Cada guia funciona com qualquer ferramenta e mostra também como fazer na Monica.",
+        ],
+
         'tryMonica' => "A Monica é um lugar privado para lembrar as pessoas da sua vida, o que elas contam e os momentos que importam. Hospede você mesmo ou deixe que a gente cuide disso.",
     ],
 ];

@@ -69,6 +69,7 @@ return [
             'personalData' => "Personal data management",
             'mcpServer' => "MCP server",
             'handbook' => "Handbook",
+            'guides' => "Guides",
             'contribute' => "Contribute",
             'page' => "Page :number",
             'label' => "Breadcrumb",
@@ -328,6 +329,20 @@ return [
 
         'guide' => [
             'title' => ":title — a Monica guide",
+        ],
+
+        'guides' => [
+            'title' => "Monica guides: practical advice for the people in your life",
+            'description' => "Practical guides to keeping in touch with friends, remembering birthdays and anniversaries, and keeping track of what matters to the people you care about.",
+            'ogTitle' => "Practical guides from Monica",
+            'ogDescription' => "Keeping in touch with friends, remembering birthdays and anniversaries, and other practical ways to look after the people in your life.",
+
+            'ogImage' => [
+                'eyebrow' => "Guides",
+                'title' => "Practical guides",
+                'accent' => "for the people in your life.",
+                'description' => "Keeping in touch, remembering important dates, and more to come.",
+            ],
         ],
 
         // Page 2 of a list is not the list. Without this, four pages of the
@@ -6953,6 +6968,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Guide",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guides",
+            'lede' => "Practical ways to organize your life, relationships and memories. Each guide works with any tool, and shows how to do it in Monica too.",
+        ],
+
         'tryMonica' => "Monica is a private place to remember the people in your life, what they tell you and the moments that matter. Self-host it, or let us run it.",
     ],
 ];

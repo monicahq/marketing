@@ -50,6 +50,7 @@ return [
             'personalData' => "Persönliche Datenverwaltung",
             'mcpServer' => "MCP-Server",
             'handbook' => "Handbuch",
+            'guides' => "Ratgeber",
             'contribute' => "Mitmachen",
             'page' => "Seite :number",
             'label' => "Navigationspfad",
@@ -298,6 +299,20 @@ return [
 
         'guide' => [
             'title' => ":title — ein Monica-Ratgeber",
+        ],
+
+        'guides' => [
+            'title' => "Monica-Ratgeber: Praxistipps für die Menschen in Ihrem Leben",
+            'description' => "Praktische Ratgeber, um mit Freunden in Kontakt zu bleiben, Geburtstage und Jahrestage nicht zu vergessen und im Blick zu behalten, was Ihnen wichtig ist.",
+            'ogTitle' => "Praktische Ratgeber von Monica",
+            'ogDescription' => "Mit Freunden in Kontakt bleiben, Geburtstage und Jahrestage nicht vergessen und weitere praktische Wege, sich um die Menschen in Ihrem Leben zu kümmern.",
+
+            'ogImage' => [
+                'eyebrow' => "Ratgeber",
+                'title' => "Praktische Ratgeber",
+                'accent' => "für die Menschen in Ihrem Leben.",
+                'description' => "In Kontakt bleiben, wichtige Daten merken, und weitere folgen.",
+            ],
         ],
 
         // Seite 2 einer Liste ist nicht die Liste. Ohne das konkurrieren vier
@@ -6906,6 +6921,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Ratgeber",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Ratgeber",
+            'lede' => "Praktische Wege, Ihr Leben, Ihre Beziehungen und Ihre Erinnerungen zu ordnen. Jeder Ratgeber funktioniert mit jedem Werkzeug und zeigt auch, wie es in Monica geht.",
+        ],
+
         'tryMonica' => "Monica ist ein privater Ort, um sich an die Menschen in Ihrem Leben zu erinnern, an das, was sie Ihnen erzählen, und an die Momente, die zählen. Hosten Sie es selbst, oder lassen Sie uns das übernehmen.",
     ],
 ];

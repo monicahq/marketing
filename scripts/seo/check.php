@@ -16,13 +16,11 @@ if ($build === false) {
 }
 $domain = rtrim($production['baseUrl'], '/');
 $routes = [];
-// The pages that live under the blog and the handbook are collection items,
+// The pages that live under the blog, the handbook and the guides are collection items,
 // not routes, so they are recognised by the route they nest under.
 $collections = [];
 foreach ($config['routes'] as $key => $locales) {
-    // A pageless key has no page of its own, but `guides` is still the prefix
-    // its collection is written under.
-    if (in_array($key, $config['pageless'], true) && $key !== 'guides') {
+    if (in_array($key, $config['pageless'], true)) {
         continue;
     }
     foreach ($locales as $locale => $slug) {
@@ -163,7 +161,7 @@ foreach ($iterator as $file) {
         'support' => 'Find help or documentation',
         'terms', 'privacy' => 'Read service terms or data handling information',
         'post', 'handbookArticle', 'guide' => 'Read about the specific subject of this article',
-        'blog', 'handbook' => 'Browse editorial articles',
+        'blog', 'handbook', 'guides' => 'Browse editorial articles',
         'contribute' => 'Find practical ways to contribute',
         'v3' => 'Understand the planned rebuild',
         default => 'Learn about the people and project behind Monica',

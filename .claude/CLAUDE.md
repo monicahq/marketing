@@ -218,7 +218,7 @@ Partials take data through the `@include` array: `@include('_partials.icon', ['n
 | Header menus                        | the features menu in `source/_partials/site-header.blade.php`, the resources menu in `resources-menu.blade.php`, the docs menu in `docs-menu.blade.php` |
 | Locale pages                        | `source/<locale>/`                                  |
 | Blog posts                          | `source/_posts_<locale>/` (Markdown), images in `source/assets/images/blog/` |
-| Guides                              | articles in `source/_guides_<locale>/` (Markdown), frame in `source/_layouts/guide.blade.php`, contents in `source/_partials/guide/`, screenshots in `source/assets/images/guides/<slug>/` |
+| Guides                              | articles in `source/_guides_<locale>/` (Markdown), frame in `source/_layouts/guide.blade.php`, index and contents in `source/_partials/guide/`, screenshots in `source/assets/images/guides/<slug>/` |
 | Blog templates                      | `source/_layouts/post.blade.php`, `source/_partials/blog/` |
 | Blog post body styling              | `source/_assets/css/prose.css`                      |
 | Blog RSS feed                       | `source/_partials/blog/feed.blade.php`, `source/<locale>/blog/feed.blade.xml` |
@@ -269,7 +269,7 @@ One `@graph` per page, whose nodes reference each other by `@id` instead of repe
 | `BlogPosting` | posts | `<canonical>#post` |
 | `Article` | handbook articles and guides | `<canonical>#article` |
 
-- **The `WebPage` type is chosen per page**: `CollectionPage` for the blog index, `AboutPage` for the team and about pages, `WebPage` for everything else including a post, which carries its `BlogPosting` alongside rather than instead.
+- **The `WebPage` type is chosen per page**: `CollectionPage` for the blog, handbook and guides indexes, `AboutPage` for the team and about pages, `WebPage` for everything else including a post, which carries its `BlogPosting` alongside rather than instead.
 - **The breadcrumb trail is built from the route key**, and its labels are `meta.breadcrumb.*` in `lang/`, one per route key, kept apart from `nav` because a nav label is written to be scanned and a crumb is read out in a search result. The homepage gets no trail: a single crumb states that the root is the root.
 - **`SoftwareApplication` is on the homepage, pricing and the people, details, timeline and reminders, possessions, inventory, locations, maintenance and loans, knowledge, notes, lists, folders, personal data, AI memory and MCP product landing pages.** Its four offers (monthly, yearly, lifetime, self-hosted) read their prices from `plans` in `config.php`, as bare numbers, because a crawler wants `9.00` and `USD` while a reader wants `$9`. Keep structured offers and displayed prices consistent, so **a price change is an edit in `config.php` and, in every `lang/` file, an edit to `pricing.prices`, to `meta.pricing.description` (which names the prices in prose), and to the discount answer in the pricing FAQ (which quotes twelve monthly payments).** No `aggregateRating`: there is no review data, and inventing one is the fastest way to a manual action.
 - `scripts/links/check.php` resolves JSON-LD values under the keys in `JSON_LD_URL_KEYS`, which is what checks every breadcrumb `item`. `@id` is deliberately not in that list: it is an identifier spelled like a URL and is never meant to resolve.
@@ -367,13 +367,13 @@ An article's front matter is `title`, `slug`, `section` (a key of `handbookSecti
 
 ## The guides
 
-`/en/guides/<slug>/`, long practical articles in every locale ("How to keep in touch with friends as an adult"). They work like the blog's posts, with three differences.
+`/en/guides/`, the index, plus a page per guide (`/en/guides/<slug>/`): long practical articles in every locale ("How to keep in touch with friends as an adult"). They work like the blog's posts, with three differences.
 
-**There is no guides index.** The `guides` route only carries the prefix, translated per locale in `$guideSlugs` (`/de/ratgeber/`, `/ru/gaydy/`), and it is `pageless`, so nothing is served at the prefix and the sitemap skips it. The breadcrumb is Home, then the guide. When there are enough guides for an index, the route gets a page and leaves `pageless`.
+**The index is the `guides` route**, translated per locale in `$guideSlugs` (`/de/ratgeber/`, `/ru/gaydy/`), one page file per locale (`source/de/ratgeber.blade.php`) that includes `_partials/guide/index.blade.php`. It lists every guide of the page's language under its topic, in the Resources menu's order and with its names and tones, and leaves out a topic with no guide yet. Its copy is `guide.index` and `meta.guides` in `lang/`. A guide's breadcrumb is Home, Guides, then the guide.
 
 **A guide is one Markdown file per locale** in `source/_guides_<locale>/`, read by the `guides_<locale>` collections, with the same slug, topic, author and date in every language; only `title`, `description` and the body are translated. `topic` is a key of `guideTopics` in `config.php`, in the order of the Resources menu's topics, and `checkFrontMatter()` fails the build on a missing field or an unknown topic. A guide borrows the blog's helpers (reading time, dates, byline) and its screenshot figures, and is also published as Markdown next to its page.
 
-**The Resources menu follows the collection.** Its Guides heading leads to the newest guide of the page's language and each topic to the newest guide filed under it. A topic with no guide yet, and "Browse all guides", stay plain text. `/llms.txt` lists the guides in a section of their own, and each has a social card, `source/og/guide-<slug>-<locale>.jpg` (`npm run og -- guide-<slug>`).
+**The Resources menu follows the collection.** Its Guides heading and "Browse all guides" lead to the index, and each topic to the newest guide filed under it. A topic with no guide yet stays plain text. `/llms.txt` lists the guides under the index, and each has a social card, `source/og/guide-<slug>-<locale>.jpg` (`npm run og -- guide-<slug>`); the index's own is `guides-<locale>.jpg`.
 
 A guide's body uses only what the prose styles already draw: blockquotes for a tip or a sample message, a table (which scrolls sideways on a phone), lists and bold lead ins. Product steps are checked against the application before they are written, with real screenshots from the demo vault, and no editorial comment is ever left in a content file: Jigsaw would publish it in the page and in its Markdown copy.
 

@@ -52,6 +52,7 @@ return [
             'personalData' => "Gestion des données personnelles",
             'mcpServer' => "Serveur MCP",
             'handbook' => "Manuel",
+            'guides' => "Guides",
             'contribute' => "Contribuer",
             'page' => "Page :number",
             'label' => "Fil d’Ariane",
@@ -300,6 +301,20 @@ return [
 
         'guide' => [
             'title' => ":title — un guide Monica",
+        ],
+
+        'guides' => [
+            'title' => "Guides Monica : conseils pratiques pour les gens de votre vie",
+            'description' => "Des guides pratiques pour garder le contact avec vos amis, ne plus oublier les anniversaires et les dates importantes, et suivre ce qui compte pour vos proches.",
+            'ogTitle' => "Les guides pratiques de Monica",
+            'ogDescription' => "Garder le contact avec ses amis, ne plus oublier les anniversaires et d’autres façons pratiques de prendre soin des gens de votre vie.",
+
+            'ogImage' => [
+                'eyebrow' => "Guides",
+                'title' => "Des guides pratiques",
+                'accent' => "pour les gens de votre vie.",
+                'description' => "Garder le contact, se souvenir des dates importantes, et bien d’autres à venir.",
+            ],
         ],
 
         // La page 2 d'une liste n'est pas la liste. Sans cela, quatre pages du
@@ -6908,6 +6923,14 @@ return [
      */
     'guide' => [
         'eyebrow' => "Guide",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guides",
+            'lede' => "Des façons pratiques d’organiser votre vie, vos relations et vos souvenirs. Chaque guide fonctionne avec n’importe quel outil, et montre aussi comment faire dans Monica.",
+        ],
+
         'tryMonica' => "Monica est un endroit privé pour vous souvenir des gens de votre vie, de ce qu’ils vous confient et des moments qui comptent. Hébergez-le vous-même, ou laissez-nous le faire.",
     ],
 ];
