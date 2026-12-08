@@ -781,6 +781,34 @@ return [
                 'cta' => "Installationsanleitung lesen",
             ],
         ],
+        'resourcesMenu' => [
+            'label' => "Ressourcen",
+            'guides' => [
+                'icon' => 'journal',
+                'title' => "Leitfäden",
+                'body' => "Praktische Wege, Ihr Leben, Ihre Beziehungen und Ihre Erinnerungen zu ordnen.",
+                'explore' => "Unsere Leitfäden entdecken",
+                'topics' => [
+                    ['icon' => 'people', 'title' => "Beziehungen und Menschen"],
+                    ['icon' => 'place', 'title' => "Zuhause und Besitz"],
+                    ['icon' => 'text-lines', 'title' => "Persönliches Wissen"],
+                    ['icon' => 'memory', 'title' => "KI und persönliches Gedächtnis"],
+                    ['icon' => 'lock', 'title' => "Datenschutz und Datenhoheit"],
+                ],
+                'all' => "Alle Leitfäden ansehen",
+            ],
+            'blog' => [
+                'icon' => 'note',
+                'title' => "Blog",
+                'body' => "Notizen zur Entwicklung von Monica und was wir dabei lernen.",
+                'latest' => "Neueste Beiträge",
+            ],
+            'comparisons' => [
+                'icon' => 'layers',
+                'title' => "Vergleiche",
+                'body' => "Finden Sie die Software, die zu Ihnen passt.",
+            ],
+        ],
     ],
 
     /** Die Seite /v3. Der Schlüssel `v3` oben ist der Abschnitt auf der Startseite. */

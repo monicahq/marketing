@@ -30,12 +30,13 @@
     ];
 
     // The plain links between the two menus. `current` names the route keys
-    // that mark the link as the page being read; a post is a blog page too.
-    // The handbook, the documentation and contributing live in the docs
-    // menu, after them (_partials/docs-menu.blade.php).
+    // that mark the link as the page being read. The blog and the
+    // comparisons live in the resources menu after them
+    // (_partials/resources-menu.blade.php), and the handbook, the
+    // documentation and contributing in the docs menu after that
+    // (_partials/docs-menu.blade.php).
     $navItems = [
         ['label' => $page->t('nav.pricing'), 'href' => $page->route('pricing'), 'current' => ['pricing']],
-        ['label' => $page->t('nav.blog'), 'href' => $page->route('blog'), 'current' => ['blog', 'post']],
     ];
 
     $navLink = 'flex items-center gap-1 rounded-md px-2.5 py-2 text-base font-medium text-text-secondary no-underline transition-colors duration-150 ease-standard hover:bg-hover hover:text-text hover:no-underline aria-[current=page]:text-text';
@@ -173,6 +174,8 @@
                     class="{{ $navLink }}"
                 >{{ $item['label'] }}</a>
             @endforeach
+
+            @include('_partials.resources-menu')
 
             @include('_partials.docs-menu')
 

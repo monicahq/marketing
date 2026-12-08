@@ -218,6 +218,10 @@ A feature post's card says "New feature · <year>" above the title instead of
    other language.
 3. Read a sample of every translation for dashes used as punctuation,
    exclamation marks and English left behind.
+4. The post is first in the Resources menu's latest posts, in every locale.
+   Nothing to edit for that, since the menu reads the collection; the
+   `blog-post` skill has the command that checks it, and the rest of what every
+   post needs.
 
 ## 8. Commit
 

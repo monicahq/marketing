@@ -804,6 +804,34 @@ return [
                 'cta' => "阅读安装指南",
             ],
         ],
+        'resourcesMenu' => [
+            'label' => "资源",
+            'guides' => [
+                'icon' => 'journal',
+                'title' => "指南",
+                'body' => "整理你的生活、人际关系和回忆的实用方法。",
+                'explore' => "浏览我们的指南",
+                'topics' => [
+                    ['icon' => 'people', 'title' => "人际关系"],
+                    ['icon' => 'place', 'title' => "家与物品"],
+                    ['icon' => 'text-lines', 'title' => "个人知识"],
+                    ['icon' => 'memory', 'title' => "AI 与个人记忆"],
+                    ['icon' => 'lock', 'title' => "隐私与数据所有权"],
+                ],
+                'all' => "查看全部指南",
+            ],
+            'blog' => [
+                'icon' => 'note',
+                'title' => "博客",
+                'body' => "关于打造 Monica 的记录，以及我们一路上的收获。",
+                'latest' => "最新文章",
+            ],
+            'comparisons' => [
+                'icon' => 'layers',
+                'title' => "对比",
+                'body' => "找到适合你需求的软件。",
+            ],
+        ],
     ],
 
     /** The /v3 teaser page. */
