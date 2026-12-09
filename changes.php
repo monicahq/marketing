@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 12:52', 'summary' => 'Published the eighth guide, How to give ChatGPT a persistent memory, in every language, and pointed AI & personal memory in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],
     ['at' => '2026-12-09 12:41', 'summary' => 'Published the seventh guide, How to build a personal knowledge base, in every language, and pointed Personal knowledge in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
     ['at' => '2026-12-09 12:31', 'summary' => 'Published the sixth guide, How to document your life without turning it into a full-time job, in every language, the first under Personal knowledge, which the Resources menu and the guides page now list.', 'pages' => ['all']],
     ['at' => '2026-12-09 12:16', 'summary' => 'Published the fifth guide, Personal CRM vs traditional CRM: what\'s the difference?, in every language, listed it on the guides page, and pointed Relationships & people in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
