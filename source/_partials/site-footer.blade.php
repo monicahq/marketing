@@ -14,7 +14,6 @@
                 ['label' => $page->t('footer.aiMemory'), 'href' => $page->route('aiMemory', $aiMemoryLocale), 'locale' => $aiMemoryLocale],
                 ['label' => $page->t('footer.mcpServer'), 'href' => $page->route('mcpServer', $mcpServerLocale), 'locale' => $mcpServerLocale],
                 ['label' => $page->t('footer.personalCrm'), 'href' => $page->route('personalCrm')],
-                ['label' => $page->t('nav.v3'), 'href' => $page->route('v3')],
                 ['label' => $page->t('footer.changelog'), 'href' => $page->links['changelog']],
             ],
         ],

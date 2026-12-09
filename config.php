@@ -970,11 +970,6 @@ return [
     'routes' => [
         'home' => ['en' => '', 'fr' => '', 'de' => '', 'es' => '', 'pt' => '', 'nl' => '', 'zh' => '', 'ru' => ''],
 
-        // "v3" is the product's version number, so it is the same word in every
-        // language. Slugs are still declared per locale, because the next page
-        // added will not be.
-        'v3' => ['en' => 'v3', 'fr' => 'v3', 'de' => 'v3', 'es' => 'v3', 'pt' => 'v3', 'nl' => 'v3', 'zh' => 'v3', 'ru' => 'v3'],
-
         'pricing' => [
             'en' => 'pricing',
             'fr' => 'tarifs',
@@ -1526,7 +1521,7 @@ return [
      * posts need nothing: they are listed under their index automatically.
      */
     'llms' => [
-        'Product' => ['home', 'pricing', 'personalData', 'aiMemory', 'mcpServer', 'personalCrm', 'v3'],
+        'Product' => ['home', 'pricing', 'personalData', 'aiMemory', 'mcpServer', 'personalCrm'],
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
@@ -1560,7 +1555,6 @@ return [
      */
     'lastmod' => [
         'home' => '2026-11-20',
-        'v3' => '2026-08-06',
         'pricing' => '2026-11-20',
         'terms' => '2026-11-20',
         'team' => '2026-08-06',

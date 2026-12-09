@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 15:11', 'summary' => 'Removed the Monica v3 page in every language, along with its link in the footer and the button to it on the personal CRM page. Its old addresses now lead to the homepage.', 'pages' => ['all']],
     ['at' => '2026-12-09 14:34', 'summary' => 'Redesigned the Resources menu in the header: it lists every guide under its topic beside the comparisons, and Blog is back as a link of its own between Resources and Docs.', 'pages' => ['all']],
     ['at' => '2026-12-09 13:55', 'summary' => 'Gave every guide its illustration beside the headline: two pandas at their garden desk by day, and at a signpost between a personal CRM and a traditional one by night.', 'pages' => ['all']],
     ['at' => '2026-12-09 13:26', 'summary' => 'Published the tenth guide, Why you should own your personal data, in every language, and pointed Privacy & data ownership in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],

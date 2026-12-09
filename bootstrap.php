@@ -231,6 +231,15 @@ $events->afterBuild(function (Jigsaw $jigsaw) {
         $lines[] = "{$from} {$to} 301";
     }
 
+    // The v3 teaser page (/en/v3/, one per locale) has been removed. Search
+    // engines still know it, so each copy lands on its locale's homepage.
+    $lines[] = '';
+
+    foreach ($jigsaw->getConfig('locales') as $locale) {
+        $lines[] = "/{$locale}/v3/ /{$locale}/ 301";
+        $lines[] = "/{$locale}/v3 /{$locale}/ 301";
+    }
+
     // The old site had no language prefix: /blog/custom-genders, /api/gifts,
     // /download. Search Console still lists them as 404s, and other sites
     // still link to them. Posts keep one slug in every language, so each
