@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe devait avoir de vos nouvelles un mois après le dernier dîner. Monica l’a remarqué, pour que vous n’ayez pas à le faire.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 La vie s’emballe, et les gens qui comptent s’éloignent sans bruit. Personne ne décide de ne plus voir un ami. Un mois passe, puis trois, puis un an, et un jour on réalise qu’on n’a pas appelé Phoebe depuis ce dîner d’octobre.
 

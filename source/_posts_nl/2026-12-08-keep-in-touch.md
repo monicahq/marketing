@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe was een maand na het laatste etentje aan de beurt. Monica merkte het op, zodat jij dat niet hoeft te doen.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 Het leven wordt druk, en de mensen die ertoe doen glijden stilletjes weg. Niemand besluit een vriend niet meer te zien. Er gaat een maand voorbij, dan drie, dan een jaar, en op een dag besef je dat je Phoebe sinds dat etentje in oktober niet meer hebt gebeld.
 

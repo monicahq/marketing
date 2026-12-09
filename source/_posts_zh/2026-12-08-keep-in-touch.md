@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe 在上次聚餐一个月后就该联系了。Monica 注意到了，所以你不必操心。'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 生活越来越忙，重要的人会悄悄走远。没有人会决定不再见一位朋友。一个月过去了，然后是三个月，然后是一年，直到有一天你意识到，自从十月那顿晚餐之后，你再没给 Phoebe 打过电话。
 

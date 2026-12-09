@@ -12,6 +12,7 @@ screenshot:
   caption: 'Era hora de ver a Phoebe, um mês depois do último jantar. A Monica percebeu, para que você não precise.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 A vida fica corrida, e as pessoas que importam vão se afastando em silêncio. Ninguém decide deixar de ver um amigo. Passa um mês, depois três, depois um ano, e um dia você percebe que não liga para a Phoebe desde aquele jantar de outubro.
 
