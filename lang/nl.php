@@ -1727,7 +1727,7 @@ return [
                 ['title' => "Context telt meer dan contactgegevens", 'body' => "Monica verbindt mensen met notities, activiteiten, herinneringen, belangrijke data en de banden om hen heen."],
                 ['title' => "Jij kiest wat wordt vastgelegd", 'body' => "Monica kiest bewust onthouden boven onzichtbare verrijking. Het doel is niet om elk mogelijk signaal binnen te halen."],
                 ['title' => "Eigendom hoort bij het product", 'body' => "Monica is open source, kan in eigen beheer draaien en heeft een gehoste versie voor wie geen server wil beheren."],
-                ['title' => "Andere levens vragen andere structuren", 'body' => "Monica v3 wordt gebouwd rond records en verbindingen die je meer kunt aanpassen, met dezelfde uitgangspunten van het project over privacy en eigendom."],
+                ['title' => "Andere levens vragen andere structuren", 'body' => "Met Monica stem je records en verbindingen af op je eigen leven, met dezelfde uitgangspunten van het project over privacy en eigendom."],
             ],
             'currentCta' => "Bekijk wat Monica kan onthouden",
             'privacyCta' => "Lees het privacybeleid van Monica",
@@ -5929,7 +5929,7 @@ return [
                 ['year' => "2017", 'title' => "Gehoste Monica gaat open.", 'body' => "Wie liever geen server draait, kan er een betalen. Die inkomsten houden het project nog steeds draaiend."],
                 ['year' => "2018", 'title' => "Alexis komt erbij.", 'body' => "Eerst als bijdrager, daarna als de persoon die Monica installeerbaar, te upgraden en draaiend houdt op andermans machines."],
                 ['year' => "Later", 'title' => "Duizenden bijdragers en vertalers.", 'body' => "Monica wordt door gebruikers in tientallen talen vertaald, en gepatcht door mensen die één ding anders wilden."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Een herbouw: rustiger, sneller, makkelijker te hosten, en gebouwd op alles wat we van de eerste versie hebben geleerd."],
+                ['year' => "2026", 'title' => "De nieuwe Monica.", 'body' => "Een herbouw: rustiger, sneller, makkelijker te hosten, en gebouwd op alles wat we van de eerste versie hebben geleerd."],
             ],
         ],
 

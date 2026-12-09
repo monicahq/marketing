@@ -1730,7 +1730,7 @@ return [
                 ['title' => "Le contexte compte plus que les coordonnées", 'body' => "Monica relie les personnes à des notes, des activités, des rappels, des dates importantes et les liens autour d’elles."],
                 ['title' => "Vous choisissez ce qui entre dans la fiche", 'body' => "Monica préfère une mémoire volontaire à un enrichissement invisible. Le but n’est pas d’avaler tous les signaux possibles."],
                 ['title' => "La propriété fait partie du produit", 'body' => "Monica est open source, peut être auto-hébergée et propose une version hébergée pour qui ne veut pas gérer de serveur."],
-                ['title' => "Des vies différentes demandent des structures différentes", 'body' => "Monica v3 se construit autour de fiches et de liens plus personnalisables, en gardant les principes de confidentialité et de propriété du projet."],
+                ['title' => "Des vies différentes demandent des structures différentes", 'body' => "Monica vous laisse adapter ses fiches et ses liens à votre propre vie, en gardant les principes de confidentialité et de propriété du projet."],
             ],
             'currentCta' => "Voir ce que Monica peut retenir",
             'privacyCta' => "Lire la politique de confidentialité de Monica",
@@ -5928,7 +5928,7 @@ return [
                 ['year' => "2017", 'title' => "Monica hébergée ouvre.", 'body' => "Ceux qui préfèrent ne pas gérer un serveur peuvent en payer un. Ces revenus font toujours vivre le projet."],
                 ['year' => "2018", 'title' => "Alexis nous rejoint.", 'body' => "D’abord comme contributeur, puis comme la personne qui garde Monica installable, mettable à jour et fonctionnelle sur les machines des autres."],
                 ['year' => "Plus tard", 'title' => "Des milliers de contributeurs et de traducteurs.", 'body' => "Monica est traduite par ses utilisateurs dans des dizaines de langues, et corrigée par des gens qui voulaient qu’une chose fonctionne autrement."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Une réécriture : plus calme, plus rapide, plus simple à héberger, et construite sur tout ce que la première version nous a appris."],
+                ['year' => "2026", 'title' => "La nouvelle Monica.", 'body' => "Une réécriture : plus calme, plus rapide, plus simple à héberger, et construite sur tout ce que la première version nous a appris."],
             ],
         ],
 

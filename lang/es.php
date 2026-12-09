@@ -1732,7 +1732,7 @@ return [
                 ['title' => "El contexto importa más que los datos de contacto", 'body' => "Monica conecta a las personas con notas, actividades, recordatorios, fechas importantes y los vínculos que las rodean."],
                 ['title' => "Tú eliges qué entra en el registro", 'body' => "Monica prefiere la memoria deliberada al enriquecimiento invisible. El objetivo no es tragarse todas las señales posibles."],
                 ['title' => "La propiedad es parte del producto", 'body' => "Monica es de código abierto, se puede autoalojar y ofrece una versión alojada para quien no quiera mantener un servidor."],
-                ['title' => "Vidas distintas necesitan estructuras distintas", 'body' => "Monica v3 se está construyendo alrededor de registros y conexiones más personalizables, manteniendo los principios de privacidad y propiedad del proyecto."],
+                ['title' => "Vidas distintas necesitan estructuras distintas", 'body' => "Monica te deja adaptar sus registros y conexiones a tu propia vida, manteniendo los principios de privacidad y propiedad del proyecto."],
             ],
             'currentCta' => "Ver qué puede recordar Monica",
             'privacyCta' => "Leer la política de privacidad de Monica",
@@ -5931,7 +5931,7 @@ return [
                 ['year' => "2017", 'title' => "Se abre Monica alojada.", 'body' => "Quien prefiere no gestionar un servidor puede pagar uno. Esos ingresos siguen sosteniendo el proyecto."],
                 ['year' => "2018", 'title' => "Se une Alexis.", 'body' => "Primero como colaborador, luego como la persona que mantiene Monica instalable, actualizable y funcionando en máquinas ajenas."],
                 ['year' => "Después", 'title' => "Miles de colaboradores y traductores.", 'body' => "Sus propios usuarios traducen Monica a decenas de idiomas, y la mejoran personas que querían que una cosa funcionara de otra manera."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Una reescritura: más tranquila, más rápida, más fácil de alojar y construida sobre todo lo aprendido con la primera versión."],
+                ['year' => "2026", 'title' => "La nueva Monica.", 'body' => "Una reescritura: más tranquila, más rápida, más fácil de alojar y construida sobre todo lo aprendido con la primera versión."],
             ],
         ],
 

@@ -1736,7 +1736,7 @@ return [
                 ['title' => "O contexto importa mais do que os dados de contato", 'body' => "A Monica liga as pessoas a anotações, atividades, lembretes, datas importantes e aos vínculos ao redor delas."],
                 ['title' => "Você escolhe o que entra no registro", 'body' => "A Monica prefere a memória consciente ao enriquecimento invisível. O objetivo não é engolir todo sinal disponível."],
                 ['title' => "A propriedade faz parte do produto", 'body' => "A Monica é de código aberto, pode ser hospedada por você e oferece uma versão hospedada para quem não quer manter um servidor."],
-                ['title' => "Vidas diferentes precisam de estruturas diferentes", 'body' => "A Monica v3 está sendo construída em torno de registros e conexões mais personalizáveis, mantendo os princípios de privacidade e de propriedade do projeto."],
+                ['title' => "Vidas diferentes precisam de estruturas diferentes", 'body' => "A Monica deixa você adaptar seus registros e conexões à sua própria vida, mantendo os princípios de privacidade e de propriedade do projeto."],
             ],
             'currentCta' => "Ver o que a Monica pode lembrar",
             'privacyCta' => "Ler a política de privacidade da Monica",
@@ -5954,7 +5954,7 @@ return [
                 ['year' => "2017", 'title' => "A Monica hospedada abre.", 'body' => "Quem prefere não cuidar de um servidor pode pagar por um. Essa receita ainda é o que mantém o projeto de pé."],
                 ['year' => "2018", 'title' => "Alexis entra.", 'body' => "Primeiro como contribuidor, depois como a pessoa que mantém a Monica instalável, atualizável e funcionando nas máquinas dos outros."],
                 ['year' => "Depois", 'title' => "Milhares de contribuidores e tradutores.", 'body' => "A Monica é traduzida pelos próprios usuários para dezenas de idiomas e corrigida por pessoas que queriam que uma coisa funcionasse de outro jeito."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Uma reescrita: mais calma, mais rápida, mais fácil de hospedar e construída sobre tudo o que aprendemos com a primeira versão."],
+                ['year' => "2026", 'title' => "A nova Monica.", 'body' => "Uma reescrita: mais calma, mais rápida, mais fácil de hospedar e construída sobre tudo o que aprendemos com a primeira versão."],
             ],
         ],
 

@@ -1728,7 +1728,7 @@ return [
                 ['title' => "Zusammenhang zählt mehr als Kontaktdaten", 'body' => "Monica verbindet Menschen mit Notizen, Aktivitäten, Erinnerungen, wichtigen Daten und den Beziehungen um sie herum."],
                 ['title' => "Sie wählen, was in die Akte kommt", 'body' => "Monica setzt auf bewusstes Erinnern statt auf unsichtbare Anreicherung. Das Ziel ist nicht, jedes verfügbare Signal aufzunehmen."],
                 ['title' => "Eigentum ist Teil des Produkts", 'body' => "Monica ist quelloffen, lässt sich selbst hosten und bietet eine gehostete Variante für alle, die keinen Server betreiben wollen."],
-                ['title' => "Verschiedene Leben brauchen verschiedene Strukturen", 'body' => "Monica v3 entsteht rund um Datensätze und Verbindungen, die sich stärker anpassen lassen, und behält dabei die Grundsätze des Projekts zu Datenschutz und Eigentum."],
+                ['title' => "Verschiedene Leben brauchen verschiedene Strukturen", 'body' => "Mit Monica passen Sie Datensätze und Verbindungen an Ihr eigenes Leben an, und die Grundsätze des Projekts zu Datenschutz und Eigentum bleiben dabei bestehen."],
             ],
             'currentCta' => "Sehen, was Monica behalten kann",
             'privacyCta' => "Datenschutzerklärung von Monica lesen",
@@ -5926,7 +5926,7 @@ return [
                 ['year' => "2017", 'title' => "Gehostetes Monica startet.", 'body' => "Wer lieber keinen Server betreiben möchte, kann einen bezahlen. Diese Einnahmen halten das Projekt bis heute am Leben."],
                 ['year' => "2018", 'title' => "Alexis kommt dazu.", 'body' => "Zuerst als Mitwirkender, dann als der Mensch, der dafür sorgt, dass sich Monica installieren, aktualisieren und auf fremden Rechnern betreiben lässt."],
                 ['year' => "Später", 'title' => "Tausende Mitwirkende und Übersetzer.", 'body' => "Monica wird von ihren Nutzern in Dutzende Sprachen übersetzt und von Menschen verbessert, die wollten, dass eine Sache anders funktioniert."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Eine Neuentwicklung: ruhiger, schneller, einfacher zu hosten und gebaut auf allem, was wir aus der ersten Version gelernt haben."],
+                ['year' => "2026", 'title' => "Die neue Monica.", 'body' => "Eine Neuentwicklung: ruhiger, schneller, einfacher zu hosten und gebaut auf allem, was wir aus der ersten Version gelernt haben."],
             ],
         ],
 

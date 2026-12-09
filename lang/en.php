@@ -1758,7 +1758,7 @@ return [
                 ['title' => "Context matters more than contact data", 'body' => "Monica connects people to notes, activities, reminders, important dates, and the relationships around them."],
                 ['title' => "You choose what enters the record", 'body' => "Monica favours intentional memory over invisible enrichment. The goal is not to ingest every possible signal."],
                 ['title' => "Ownership is part of the product", 'body' => "Monica is open source, can be self-hosted, and provides a hosted option for people who do not want to run a server."],
-                ['title' => "Different lives need different structures", 'body' => "Monica v3 is being built around more customizable records and connections, while keeping the project's privacy and ownership principles."],
+                ['title' => "Different lives need different structures", 'body' => "Monica lets you shape its records and connections around your own life, while keeping the project's privacy and ownership principles."],
             ],
             'currentCta' => "See what Monica can remember",
             'privacyCta' => "Read Monica's privacy policy",
@@ -5973,7 +5973,7 @@ return [
                 ['year' => "2017", 'title' => "Hosted Monica opens.", 'body' => "People who would rather not run a server can pay for one. That revenue is still what keeps the project going."],
                 ['year' => "2018", 'title' => "Alexis joins.", 'body' => "First as a contributor, then as the person who keeps Monica installable, upgradable and running on other people’s machines."],
                 ['year' => "Later", 'title' => "Thousands of contributors and translators.", 'body' => "Monica is translated by its users into dozens of languages, and patched by people who wanted one thing to work differently."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "A rewrite: calmer, faster, easier to host, and built on everything learned from the first version."],
+                ['year' => "2026", 'title' => "The new Monica.", 'body' => "A rewrite: calmer, faster, easier to host, and built on everything learned from the first version."],
             ],
         ],
 
