@@ -5630,6 +5630,8 @@ return [
         'changelog' => "Nouveautés",
         'mcp' => "MCP",
         'api' => "API",
+        // The API and MCP feature page, beside the two reference links above.
+        'apiFeature' => "Présentation de l’API et du MCP",
         'contactSales' => "Contacter les ventes",
         'privacy' => "Confidentialité",
         'terms' => "Conditions d’utilisation",

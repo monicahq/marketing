@@ -5641,6 +5641,8 @@ return [
         'changelog' => "更新日志",
         'mcp' => "MCP",
         'api' => "API",
+        // The API and MCP feature page, beside the two reference links above.
+        'apiFeature' => "API 和 MCP 概览",
         'contactSales' => "联系销售",
         'privacy' => "隐私",
         'terms' => "条款",

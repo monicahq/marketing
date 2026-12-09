@@ -4,9 +4,15 @@
     $aiMemoryLocale = $page->routeLocale('aiMemory');
     $personalDataLocale = $page->routeLocale('personalData');
     $mcpServerLocale = $page->routeLocale('mcpServer');
+    $featureGroups = $page->t('nav.menu')['groups'];
+    // The header's docs menu already names these two links in every language:
+    // Documentation's second item, and Contribute's third.
+    $docsGroups = $page->t('nav.docsMenu')['groups'];
 
+    // Each column holds one or more sections, stacked: Features sits above
+    // Developers so the footer keeps four columns.
     $columns = [
-        [
+        [[
             'label' => $page->t('footer.productLabel'),
             'links' => [
                 ['label' => $page->t('nav.pricing'), 'href' => $page->route('pricing')],
@@ -15,21 +21,34 @@
                 ['label' => $page->t('footer.mcpServer'), 'href' => $page->route('mcpServer', $mcpServerLocale), 'locale' => $mcpServerLocale],
                 ['label' => $page->t('footer.personalCrm'), 'href' => $page->route('personalCrm')],
                 ['label' => $page->t('footer.changelog'), 'href' => $page->links['changelog']],
+                ['label' => $page->t('nav.signIn'), 'href' => $page->route('signIn')],
             ],
-        ],
-        [
+        ]],
+        [[
+            // The three headings of the header's features menu, with its words.
+            'label' => $page->t('nav.features'),
+            'links' => [
+                ['label' => $featureGroups[0]['title'], 'href' => $page->route('people')],
+                ['label' => $featureGroups[1]['title'], 'href' => $page->route('possessions')],
+                ['label' => $featureGroups[2]['title'], 'href' => $page->route('knowledge')],
+            ],
+        ], [
             'label' => $page->t('footer.developersLabel'),
             'links' => [
                 ['label' => $page->t('nav.docs'), 'href' => $page->links['docs']],
                 ['label' => $page->t('footer.mcp'), 'href' => $page->links['mcp']],
                 ['label' => $page->t('footer.api'), 'href' => $page->links['api']],
+                ['label' => $page->t('footer.apiFeature'), 'href' => $page->route('api')],
+                ['label' => $docsGroups[1]['items'][1]['title'], 'href' => $page->links['selfHostingGuide']],
+                ['label' => $docsGroups[2]['items'][2]['title'], 'href' => $page->links['issues']],
             ],
-        ],
-        [
+        ]],
+        [[
             'label' => $page->t('footer.companyLabel'),
             'links' => [
                 ['label' => $page->t('footer.about'), 'href' => $page->route('about')],
                 ['label' => $page->t('nav.blog'), 'href' => $page->route('blog')],
+                ['label' => $page->t('nav.resourcesMenu.guides.title'), 'href' => $page->route('guides')],
                 ['label' => $page->t('nav.handbook'), 'href' => $page->route('handbook', $handbookLocale), 'locale' => $handbookLocale],
                 ['label' => $page->t('footer.team'), 'href' => $page->route('team')],
                 ['label' => $page->t('nav.contribute'), 'href' => $page->route('contribute')],
@@ -39,15 +58,15 @@
                 ['label' => $page->t('footer.terms'), 'href' => $page->route('terms')],
                 ['label' => $page->t('footer.changes'), 'href' => $page->route('changes')],
             ],
-        ],
-        [
+        ]],
+        [[
             'label' => $page->t('footer.comparisonsLabel'),
             'links' => [
                 ['label' => $page->t('footer.compareDex'), 'href' => $page->route('compareDex')],
                 ['label' => $page->t('footer.compareFolk'), 'href' => $page->route('compareFolk')],
                 ['label' => $page->t('footer.compareMesh'), 'href' => $page->route('compareMesh')],
             ],
-        ],
+        ]],
     ];
 
     // The meadow, by day and by night. The two files need not share a ratio,
@@ -78,7 +97,7 @@
 
         <div class="flex flex-wrap justify-between gap-10 border-t border-ground-cream-rule pt-8">
             <div class="flex flex-[1_1_220px] flex-col items-start gap-2.5">
-                <div class="flex items-center gap-2">
+                <a href="{{ $page->route('home') }}" class="flex items-center gap-2 text-ground-cream-ink no-underline hover:text-ground-cream-ink hover:no-underline">
                     {{-- Below the fold on every page, which is what `lazy` is for.
                          The header's copy of the mark stays eager. --}}
                     <img
@@ -91,7 +110,7 @@
                         class="block h-auto w-5.5"
                     >
                     <span class="text-copy font-semibold tracking-[-0.02em]">Monica</span>
-                </div>
+                </a>
                 <span class="text-small text-ground-cream-muted">{{ $page->t('footer.tagline') }}</span>
                 <div class="mt-2 flex items-center gap-2">
                     @include('_partials.locale-picker')
@@ -100,17 +119,21 @@
             </div>
 
             <div class="flex flex-wrap gap-14">
-                @foreach ($columns as $column)
-                    <div class="flex flex-col gap-2.5 text-base">
-                        <span class="text-caption font-medium tracking-[0.08em] text-ground-cream-muted uppercase">{{ $column['label'] }}</span>
-                        @foreach ($column['links'] as $link)
-                            <a
-                                href="{{ $link['href'] }}"
-                                @if (($link['locale'] ?? $page->lang()) !== $page->lang())
-                                    hreflang="{{ $page->languageTag($link['locale']) }}"
-                                    data-turbo="false"
-                                @endif
-                                class="text-ground-cream-ink no-underline hover:text-ground-cream-ink hover:underline">{{ $link['label'] }}</a>
+                @foreach ($columns as $sections)
+                    <div class="flex flex-col gap-8">
+                        @foreach ($sections as $section)
+                            <div class="flex flex-col gap-2.5 text-base">
+                                <span class="text-caption font-medium tracking-[0.08em] text-ground-cream-muted uppercase">{{ $section['label'] }}</span>
+                                @foreach ($section['links'] as $link)
+                                    <a
+                                        href="{{ $link['href'] }}"
+                                        @if (($link['locale'] ?? $page->lang()) !== $page->lang())
+                                            hreflang="{{ $page->languageTag($link['locale']) }}"
+                                            data-turbo="false"
+                                        @endif
+                                        class="text-ground-cream-ink no-underline hover:text-ground-cream-ink hover:underline">{{ $link['label'] }}</a>
+                                @endforeach
+                            </div>
                         @endforeach
                     </div>
                 @endforeach

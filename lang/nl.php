@@ -5621,6 +5621,8 @@ return [
         'changelog' => "Wijzigingslog",
         'mcp' => "MCP",
         'api' => "API",
+        // The API and MCP feature page, beside the two reference links above.
+        'apiFeature' => "Overzicht van API en MCP",
         'contactSales' => "Contact met sales",
         'privacy' => "Privacy",
         'terms' => "Voorwaarden",
