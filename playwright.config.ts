@@ -10,6 +10,9 @@ export default defineConfig({
     testDir: 'tests/e2e',
     forbidOnly: !!process.env.CI,
     retries: process.env.CI ? 1 : 0,
+    // A CI job runs one engine, so every core of the runner goes to it rather
+    // than Playwright's default of half.
+    ...(process.env['CI'] ? { workers: '100%' } : {}),
     reporter: process.env.CI ? [['github'], ['list']] : 'list',
     use: {
         baseURL: `http://127.0.0.1:${port}`,
