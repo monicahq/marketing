@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe was due a month after the last dinner. Monica noticed, so you do not have to.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 Life gets busy, and the people who matter slip away quietly. Nobody decides to stop seeing a friend. A month goes by, then three, then a year, and one day you realise you have not called Phoebe since that dinner in October.
 

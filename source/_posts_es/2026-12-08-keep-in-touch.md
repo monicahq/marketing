@@ -12,6 +12,7 @@ screenshot:
   caption: 'A Phoebe le tocaba un mes después de la última cena. Monica lo notó, para que no tengas que hacerlo tú.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 La vida se complica, y las personas que importan se van alejando en silencio. Nadie decide dejar de ver a un amigo. Pasa un mes, luego tres, luego un año, y un día te das cuenta de que no has llamado a Phoebe desde aquella cena de octubre.
 

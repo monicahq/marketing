@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe war einen Monat nach dem letzten Abendessen an der Reihe. Monica hat es bemerkt, damit du es nicht musst.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 Das Leben wird hektisch, und die Menschen, die uns wichtig sind, entgleiten uns leise. Niemand beschließt, einen Freund nicht mehr zu sehen. Ein Monat vergeht, dann drei, dann ein Jahr, und eines Tages merkst du, dass du Phoebe seit dem Abendessen im Oktober nicht mehr angerufen hast.
 

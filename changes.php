@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 20:33', 'summary' => 'Published a post on the Keep in touch board, where everybody in a vault is sorted by how often you want to reconnect, in every language, and linked it with the post on Keep in touch.', 'pages' => ['blog']],
     ['at' => '2026-12-09 15:14', 'summary' => 'Removed the last mentions of Monica v3: the personal CRM page now describes records you shape yourself, and the history on the about page calls the 2026 rewrite the new Monica.', 'pages' => ['personalCrm', 'about']],
     ['at' => '2026-12-09 15:11', 'summary' => 'Removed the Monica v3 page in every language, along with its link in the footer and the button to it on the personal CRM page. Its old addresses now lead to the homepage.', 'pages' => ['all']],
     ['at' => '2026-12-09 14:34', 'summary' => 'Redesigned the Resources menu in the header: it lists every guide under its topic beside the comparisons, and Blog is back as a link of its own between Resources and Docs.', 'pages' => ['all']],

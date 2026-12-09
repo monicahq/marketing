@@ -12,6 +12,7 @@ screenshot:
   caption: 'Phoebe пора было навестить через месяц после последнего ужина. Monica это заметила, чтобы вам не приходилось.'
 pullRequest: 8162
 docs: https://my.monicahq.com/docs/en/relationships-and-life-events/keep-in-touch
+related: [keep-in-touch-board]
 ---
 Жизнь становится суетливой, и важные люди тихо отдаляются. Никто не решает перестать видеться с другом. Проходит месяц, потом три, потом год, и однажды вы понимаете, что не звонили Phoebe с того ужина в октябре.
 
