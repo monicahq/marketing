@@ -824,16 +824,11 @@ return [
                 ],
                 'all' => "Ver todos os guias",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "Blog",
-                'body' => "Notas sobre a construção da Monica e o que aprendemos pelo caminho.",
-                'latest' => "Publicações recentes",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "Comparações",
                 'body' => "Encontre o software certo para o que você precisa.",
+                'label' => "Comparar a Monica",
             ],
         ],
     ],

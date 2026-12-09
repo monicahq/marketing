@@ -29,12 +29,12 @@
         ['tile' => 'bg-identity-2/12 text-identity-2', 'icon' => 'text-identity-2'],
     ];
 
-    // The plain links between the two menus. `current` names the route keys
-    // that mark the link as the page being read. The blog and the
-    // comparisons live in the resources menu after them
-    // (_partials/resources-menu.blade.php), and the handbook, the
-    // documentation and contributing in the docs menu after that
-    // (_partials/docs-menu.blade.php).
+    // The plain links between the features menu and the resources menu.
+    // `current` names the route keys that mark the link as the page being
+    // read. The guides and the comparisons live in the resources menu after
+    // them (_partials/resources-menu.blade.php), the blog is a plain link
+    // after that, and the handbook, the documentation and contributing are
+    // in the docs menu after the blog (_partials/docs-menu.blade.php).
     $navItems = [
         ['label' => $page->t('nav.pricing'), 'href' => $page->route('pricing'), 'current' => ['pricing']],
     ];
@@ -176,6 +176,14 @@
             @endforeach
 
             @include('_partials.resources-menu')
+
+            {{-- Between the resources and docs menus, as the design orders
+                 them. A post is a blog page too. --}}
+            <a
+                href="{{ $page->route('blog') }}"
+                @if (in_array($page->page, ['blog', 'post'], true)) aria-current="page" @endif
+                class="{{ $navLink }}"
+            >{{ $page->t('nav.blog') }}</a>
 
             @include('_partials.docs-menu')
 

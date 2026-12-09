@@ -5,9 +5,9 @@ description: >
   an announcement, a feature post), and whenever a post's title or date
   changes or a post is removed. Covers what every post needs besides its text:
   a file in every locale, the social cards, the change log, and checking that
-  the post reached the Resources menu in the header, which lists the three
-  newest posts. Trigger on new blog post, publish a post, write a post, add an
-  article to the blog, latest posts, Resources menu.
+  the post reached the top of the blog index in every locale. Trigger on new
+  blog post, publish a post, write a post, add an article to the blog, latest
+  posts.
 ---
 
 # Adding a blog post
@@ -43,14 +43,10 @@ collections when the site is built, so a new post reaches them on its own:
 - the blog index and its pages, and the previous and next links on a post;
 - the RSS feed of each locale;
 - the sitemap and `/llms.txt`;
-- **the Resources menu in the header** (`source/_partials/resources-menu.blade.php`),
-  whose Blog card lists the three newest posts of the page's language, on every
-  page of the site.
+- the latest posts in the blog's sidebar.
 
-Do not add a post to the menu by hand, and do not hard-code a title or a slug
-in it. If the menu ever needs a different selection (more posts, only feature
-posts), change the one line that picks them, `$latestPosts`, and keep it
-reading the collection.
+The header links to the blog index as a plain Blog link; the Resources menu
+holds the guides and the comparisons, not the posts.
 
 ## 4. Social cards
 
@@ -70,18 +66,17 @@ An entry in `changes.php` (the `site-changes` skill), for example
 ## 6. Check
 
 1. `npm run build` passes.
-2. The post is in the Resources menu, first, in every locale. This prints the
-   three post links of each locale's menu, newest first:
+2. The post is first on the blog index in every locale:
 
    ```bash
    for l in en fr de es pt nl zh ru; do
-     echo "$l: $(grep -o 'group/resources.*</details>' -z build_production/$l/index.html \
-       | grep -ao "href=\"/$l/blog/[^\"]*/\"" | head -3 | tr '\n' ' ')"
+     echo "$l: $(grep -ao "href=\"/$l/blog/[^\"/]*/\"" build_production/$l/blog/index.html \
+       | grep -v '/page/' | head -1)"
    done
    ```
 
-   The first link of each line must be the new post. If it is not, check its
-   `date` in that locale's file.
+   The link printed for each locale must be the new post. If it is not, check
+   its `date` in that locale's file.
 3. The post on the blog index, its page in one other language, dark mode and a
    phone width.
 

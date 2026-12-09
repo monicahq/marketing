@@ -846,16 +846,11 @@ return [
                 ],
                 'all' => "Browse all guides",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "Blog",
-                'body' => "Notes on building Monica and what we learn along the way.",
-                'latest' => "Latest posts",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "Comparisons",
                 'body' => "Find the right software for your needs.",
+                'label' => "Compare Monica",
             ],
         ],
     ],

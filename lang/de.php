@@ -816,16 +816,11 @@ return [
                 ],
                 'all' => "Alle Leitfäden ansehen",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "Blog",
-                'body' => "Notizen zur Entwicklung von Monica und was wir dabei lernen.",
-                'latest' => "Neueste Beiträge",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "Vergleiche",
                 'body' => "Finden Sie die Software, die zu Ihnen passt.",
+                'label' => "Monica vergleichen",
             ],
         ],
     ],
