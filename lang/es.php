@@ -5633,6 +5633,8 @@ return [
         'changelog' => "Novedades",
         'mcp' => "MCP",
         'api' => "API",
+        // The API and MCP feature page, beside the two reference links above.
+        'apiFeature' => "Presentación de la API y el MCP",
         'contactSales' => "Contactar con ventas",
         'privacy' => "Privacidad",
         'terms' => "Condiciones de uso",

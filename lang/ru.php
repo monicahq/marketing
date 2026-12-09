@@ -5637,6 +5637,8 @@ return [
         'changelog' => "Журнал изменений",
         'mcp' => "MCP",
         'api' => "API",
+        // The API and MCP feature page, beside the two reference links above.
+        'apiFeature' => "Обзор API и MCP",
         'contactSales' => "Связаться с отделом продаж",
         'privacy' => "Конфиденциальность",
         'terms' => "Условия",
