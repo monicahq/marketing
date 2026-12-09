@@ -50,6 +50,7 @@ return [
             'personalData' => "Gestión de datos personales",
             'mcpServer' => "Servidor MCP",
             'handbook' => "Manual",
+            'guides' => "Guías",
             'contribute' => "Colaborar",
             'page' => "Página :number",
             'label' => "Ruta de navegación",
@@ -294,6 +295,24 @@ return [
         // Like a post, an article brings its own title and description.
         'handbookArticle' => [
             'title' => ":title — el manual de Monica",
+        ],
+
+        'guide' => [
+            'title' => ":title — una guía de Monica",
+        ],
+
+        'guides' => [
+            'title' => "Guías de Monica: consejos prácticos para las personas de tu vida",
+            'description' => "Guías prácticas para mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y no perder de vista lo que importa a las personas que quieres.",
+            'ogTitle' => "Guías prácticas de Monica",
+            'ogDescription' => "Mantener el contacto con tus amigos, recordar cumpleaños y aniversarios, y otras formas prácticas de cuidar a las personas de tu vida.",
+
+            'ogImage' => [
+                'eyebrow' => "Guías",
+                'title' => "Guías prácticas",
+                'accent' => "para las personas de tu vida.",
+                'description' => "Mantener el contacto, recordar fechas importantes y más por venir.",
+            ],
         ],
 
         // La página 2 de una lista no es la lista. Sin esto, cuatro páginas del
@@ -6897,6 +6916,39 @@ return [
             "El primer videojuego de la historia fue 'Spacewar!' en 1962, desarrollado por Steve Russell en el MIT.",
             "La palabra 'robot' viene de la palabra checa 'robota', que significa 'trabajo forzado' o 'faena penosa'.",
             "El símbolo '@' se llama 'chiocciola' (caracol) en italiano y 'apenstaartje' (colita de mono) en neerlandés.",
+        ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Guía",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guías",
+            'lede' => "Formas prácticas de organizar tu vida, tus relaciones y tus recuerdos. Cada guía funciona con cualquier herramienta y te enseña también cómo hacerlo en Monica.",
+        ],
+
+        'tryMonica' => "Monica es un lugar privado para recordar a las personas de tu vida, lo que te cuentan y los momentos que importan. Alójalo tú mismo o deja que lo hagamos nosotros.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "En Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "Quedan :count min",
+        'finished' => "Terminado",
+        'progress' => ":count%",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Tu lista de comprobación",
+            'done' => ":done de :total hechas",
         ],
     ],
 ];

@@ -471,6 +471,351 @@ $handbookSettings = [
     },
 ];
 
+/**
+ * The guides' prefix in each locale: /en/guides/<slug>/, /de/ratgeber/<slug>/.
+ * Every locale has the guides, so this is the whole list. Translated like any
+ * other slug, transliterated for Russian, English for Chinese. The prefix
+ * itself is the guides index, source/<locale>/<slug>.blade.php.
+ */
+$guideSlugs = [
+    'en' => 'guides',
+    'fr' => 'guides',
+    'de' => 'ratgeber',
+    'es' => 'guias',
+    'pt' => 'guias',
+    'nl' => 'gidsen',
+    'zh' => 'guides',
+    'ru' => 'gaydy',
+];
+
+/**
+ * Everything a guides collection is, apart from its locale and its path.
+ *
+ * A guide is a long practical article ("How to keep in touch with friends as
+ * an adult"), one Markdown file per locale in source/_guides_<locale>/, with
+ * the same slug in every language, as a post has. It borrows the blog's
+ * helpers rather than repeating them: a guide is dated, signed and read like
+ * a post, it only lives somewhere else and is not part of the blog's archive.
+ *
+ * Front matter: `title`, `slug`, `description`, `topic` (a key of
+ * `guideTopics`), `author` (spelled as `authorAvatar()` knows it), `date`,
+ * and optionally `updated` and `card` (see `ogImage()`).
+ */
+$guideSettings = [
+    'extends' => '_layouts.guide',
+
+    /**
+     * Newest first, which is what the Resources menu reads. Dates are days, so
+     * two guides published the same day are ordered by file name, rather than
+     * by whatever order the file system lists them in.
+     */
+    'sort' => ['-date', 'filename'],
+
+    /** Names the SEO shape in _partials/seo.blade.php, as `page` does elsewhere. */
+    'page' => 'guide',
+
+    /**
+     * Written a second time as plain Markdown next to its page, as a post is:
+     * /en/guides/how-to-keep-in-touch-with-friends.md.
+     */
+    'output_markdown' => ['table_of_contents' => false],
+
+    'readingMinutes' => $postSettings['readingMinutes'],
+    'isoDate' => $postSettings['isoDate'],
+    'lastmodDate' => $postSettings['lastmodDate'],
+    'authorAvatar' => $postSettings['authorAvatar'],
+    'authorInitials' => $postSettings['authorInitials'],
+
+    /**
+     * The rendered body as the page shows it: every image given its size and
+     * lazy loading, then turned into a captioned figure that opens full
+     * screen, as a feature post's screenshots are (see $screenshotFigures).
+     */
+    'bodyHtml' => function ($guide) use ($imageAttributes, $screenshotFigures) {
+        return $screenshotFigures($imageAttributes($guide->getContent()), $guide->t('blog.feature.viewFullScreen'));
+    },
+
+    /**
+     * The body as the Guide Article design draws it, from nothing but the
+     * Markdown every guide already has, so a guide's author writes plain
+     * Markdown and its Markdown copy stays plain. _layouts/guide.blade.php
+     * calls it and gets the introduction, the sections and their contents.
+     *
+     * Every h2 opens a section. "3. Make reaching out a small action" has its
+     * number drawn apart from its words. The rest is recognised by shape, the
+     * same way in every language:
+     *
+     *   - the section whose heading names Monica is the "In Monica" band, and
+     *     its h3 are numbered steps;
+     *   - a section whose h3 all end in a question mark is the FAQ, each
+     *     question a native <details>, the first one open;
+     *   - the list in the section just before the FAQ is the checklist, each
+     *     item a checkbox;
+     *   - the section just after the FAQ is the closing, drawn larger;
+     *   - a blockquote opening on bold words ("**Try this:**") is a tip, any
+     *     other is a message somebody might send;
+     *   - three or more paragraphs in a row opening on bold words ("**Keeping
+     *     score.** Friendships are not...") are a numbered list of points.
+     *
+     * `$marks` holds the HTML of the icons and the mark, rendered by the
+     * layout through the icon partial, which a closure here cannot include.
+     */
+    'guideSections' => function ($guide, array $marks) {
+        $previous = libxml_use_internal_errors(true);
+        $doc = new DOMDocument();
+        $doc->loadHTML(
+            '<?xml encoding="utf-8"?><div>' . $guide->bodyHtml() . '</div>',
+            LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD,
+        );
+        libxml_clear_errors();
+        libxml_use_internal_errors($previous);
+
+        $root = $doc->getElementsByTagName('div')->item(0);
+        $text = fn (DOMNode $node) => trim(preg_replace('/\s+/u', ' ', $node->textContent));
+        $html = fn (DOMNode $node) => $doc->saveHTML($node);
+        $inner = function (DOMNode $node) use ($html) {
+            $out = '';
+            foreach ($node->childNodes as $child) {
+                $out .= $html($child);
+            }
+
+            return $out;
+        };
+
+        // Whether a paragraph opens on bold words: a tip, or one of a run of points.
+        $opensBold = function (DOMNode $node) {
+            if (! $node instanceof DOMElement || $node->nodeName !== 'p') {
+                return false;
+            }
+            foreach ($node->childNodes as $child) {
+                if ($child instanceof DOMText && trim($child->textContent) === '') {
+                    continue;
+                }
+
+                return $child instanceof DOMElement && $child->nodeName === 'strong';
+            }
+
+            return false;
+        };
+
+        // Headings slug to nothing in Chinese and collide in Russian, so a
+        // repeated or empty id is numbered rather than shared.
+        $used = [];
+        $id = function (string $heading) use (&$used) {
+            $slug = Illuminate\Support\Str::slug($heading) ?: 'section';
+            $used[$slug] = ($used[$slug] ?? 0) + 1;
+
+            return $used[$slug] > 1 || $slug === 'section' ? "{$slug}-{$used[$slug]}" : $slug;
+        };
+
+        // The top-level elements, cut at each h2.
+        $intro = [];
+        $sections = [];
+        foreach (iterator_to_array($root->childNodes) as $node) {
+            if (! $node instanceof DOMElement) {
+                continue;
+            }
+            if ($node->nodeName === 'h2') {
+                $sections[] = ['heading' => $node, 'nodes' => []];
+            } elseif ($sections) {
+                $sections[count($sections) - 1]['nodes'][] = $node;
+            } else {
+                $intro[] = $node;
+            }
+        }
+
+        // A run of nodes, with its tips, messages, tables and points redrawn.
+        $render = function (array $nodes) use ($html, $inner, $opensBold, $marks) {
+            $out = '';
+            for ($i = 0, $n = count($nodes); $i < $n; $i++) {
+                $node = $nodes[$i];
+
+                $run = 0;
+                while ($i + $run < $n && $opensBold($nodes[$i + $run])) {
+                    $run++;
+                }
+                if ($run >= 3) {
+                    $out .= '<ol class="mn-guide-points">';
+                    for ($k = 0; $k < $run; $k++) {
+                        $number = str_pad((string) ($k + 1), 2, '0', STR_PAD_LEFT);
+                        $out .= "<li><span class=\"mn-guide-points-number\" aria-hidden=\"true\">{$number}</span><p>" . $inner($nodes[$i + $k]) . '</p></li>';
+                    }
+                    $out .= '</ol>';
+                    $i += $run - 1;
+
+                    continue;
+                }
+
+                if ($node->nodeName === 'blockquote') {
+                    $first = null;
+                    foreach ($node->childNodes as $child) {
+                        if ($child instanceof DOMElement) {
+                            $first = $child;
+                            break;
+                        }
+                    }
+                    $out .= $first && $opensBold($first)
+                        ? '<aside class="mn-guide-tip"><span class="mn-guide-tip-icon">' . $marks['tip'] . '</span><div>' . $inner($node) . '</div></aside>'
+                        : '<div class="mn-guide-message"><blockquote>' . $inner($node) . '</blockquote></div>';
+
+                    continue;
+                }
+
+                if ($node->nodeName === 'table') {
+                    $out .= '<div class="mn-guide-table">' . $html($node) . '</div>';
+
+                    continue;
+                }
+
+                $out .= $html($node);
+            }
+
+            return $out;
+        };
+
+        // The nodes of a section split at its h3: what comes before the
+        // first one, then each h3 with what follows it.
+        $byH3 = function (array $nodes) {
+            $lead = [];
+            $parts = [];
+            foreach ($nodes as $node) {
+                if ($node->nodeName === 'h3') {
+                    $parts[] = ['heading' => $node, 'nodes' => []];
+                } elseif ($parts) {
+                    $parts[count($parts) - 1]['nodes'][] = $node;
+                } else {
+                    $lead[] = $node;
+                }
+            }
+
+            return [$lead, $parts];
+        };
+
+        $monica = null;
+        $faq = null;
+        foreach ($sections as $s => $section) {
+            [, $parts] = $byH3($section['nodes']);
+            if ($monica === null && str_contains($text($section['heading']), 'Monica')) {
+                $monica = $s;
+            } elseif ($faq === null && count($parts) >= 2 && collect($parts)->every(
+                fn ($part) => preg_match('/[?？]$/u', $text($part['heading'])),
+            )) {
+                $faq = $s;
+            }
+        }
+
+        $checklistTotal = 0;
+        $contents = [];
+        $body = '';
+        foreach ($sections as $s => $section) {
+            $heading = $text($section['heading']);
+            $number = preg_match('/^(\d+)\.\s+(.*)$/u', $heading, $match) ? $match[1] : null;
+            $label = $number ? $match[2] : $heading;
+            $anchor = $id($heading);
+            $contents[] = ['id' => $anchor, 'number' => $number, 'label' => $label];
+
+            $title = preg_replace('/^\s*\d+\.\s+/u', '', $inner($section['heading']));
+            $h2 = "<h2 id=\"{$anchor}\">"
+                . ($number ? "<span class=\"mn-guide-number\">{$number}.</span> " : '')
+                . $title . '</h2>';
+
+            [$lead, $parts] = $byH3($section['nodes']);
+            $h3 = fn (DOMNode $node) => '<h3 id="' . $id($text($node)) . '">' . $inner($node) . '</h3>';
+
+            if ($s === $monica) {
+                $body .= '<section class="mn-guide-section mn-guide-monica">'
+                    . '<p class="mn-guide-eyebrow">' . $marks['monica'] . '<span>' . e($guide->t('guide.inMonica')) . '</span></p>'
+                    . $h2 . $render($lead) . '<ol class="mn-guide-steps">';
+                foreach ($parts as $part) {
+                    $body .= '<li>' . $h3($part['heading']) . $render($part['nodes']) . '</li>';
+                }
+                $body .= '</ol></section>';
+
+                continue;
+            }
+
+            if ($s === $faq) {
+                $body .= '<section class="mn-guide-section mn-guide-faq">' . $h2 . $render($lead) . '<div class="mn-guide-faq-list">';
+                foreach ($parts as $p => $part) {
+                    $body .= '<details' . ($p === 0 ? ' open' : '') . '><summary>' . $h3($part['heading'])
+                        . '<span class="mn-guide-faq-chevron">' . $marks['chevron'] . '</span></summary>'
+                        . '<div class="mn-guide-faq-answer">' . $render($part['nodes']) . '</div></details>';
+                }
+                $body .= '</div></section>';
+
+                continue;
+            }
+
+            $nodes = $section['nodes'];
+            $kind = '';
+            if ($faq !== null && $s === $faq - 1) {
+                $list = null;
+                foreach ($nodes as $k => $node) {
+                    if ($node->nodeName === 'ul') {
+                        $list = $k;
+                    }
+                }
+                if ($list !== null) {
+                    $items = '';
+                    foreach ($nodes[$list]->childNodes as $item) {
+                        if ($item instanceof DOMElement && $item->nodeName === 'li') {
+                            $checklistTotal++;
+                            $items .= '<li><label><input type="checkbox"><span>' . $inner($item) . '</span></label></li>';
+                        }
+                    }
+                    $before = $render(array_slice($nodes, 0, $list));
+                    $after = $render(array_slice($nodes, $list + 1));
+                    $count = e($guide->t('guide.checklist.done', [':done' => 0, ':total' => $checklistTotal]));
+                    $body .= '<section class="mn-guide-section">' . $h2 . $before
+                        . '<div class="mn-guide-checklist" data-checklist>'
+                        . '<p class="mn-guide-checklist-head"><span>' . e($guide->t('guide.checklist.title')) . '</span>'
+                        . '<span class="js-only" data-checklist-count aria-live="polite">' . $count . '</span></p>'
+                        . "<ul>{$items}</ul></div>" . $after . '</section>';
+
+                    continue;
+                }
+            }
+            if ($faq !== null && $s === $faq + 1) {
+                $kind = ' mn-guide-end';
+            }
+
+            $body .= "<section class=\"mn-guide-section{$kind}\">" . $h2 . $render($nodes) . '</section>';
+        }
+
+        if ($intro && $intro[0]->nodeName === 'p') {
+            $intro[0]->setAttribute('class', 'mn-guide-lede');
+        }
+
+        return [
+            'intro' => $render($intro),
+            'body' => $body,
+            'contents' => $contents,
+            'checklistTotal' => $checklistTotal,
+        ];
+    },
+
+    /**
+     * Fails the build on a guide missing what its page, its card and the
+     * Resources menu need, naming the file, rather than rendering half a page.
+     * The layout calls it first.
+     */
+    'checkFrontMatter' => function ($guide) {
+        $where = "guide '{$guide->slug}' ({$guide->locale})";
+
+        foreach (['title', 'slug', 'description', 'topic', 'author', 'date'] as $key) {
+            if (! $guide->{$key}) {
+                throw new RuntimeException("The {$where} needs '{$key}' in its front matter.");
+            }
+        }
+
+        if (! in_array($guide->topic, $guide->guideTopics->toArray(), true)) {
+            throw new RuntimeException("Unknown topic '{$guide->topic}' on {$where}. The topics are listed in 'guideTopics' in config.php.");
+        }
+
+        return true;
+    },
+];
+
 return [
     'baseUrl' => '',
     'production' => false,
@@ -518,7 +863,24 @@ return [
                 'path' => "{$locale}/{$slug}/{slug}",
             ],
         ]),
+    )->merge(
+        // One guides collection per locale, read from source/_guides_<locale>/
+        // and written under that locale's `guides` slug, whose own page is
+        // the guides index.
+        collect($guideSlugs)->mapWithKeys(fn ($slug, $locale) => [
+            "guides_{$locale}" => $guideSettings + [
+                'locale' => $locale,
+                'path' => "{$locale}/{$slug}/{slug}",
+            ],
+        ]),
     )->all(),
+
+    /**
+     * The topics a guide belongs to, in the order the Resources menu lists
+     * them (`nav.resourcesMenu.guides.topics` in lang/ holds their names, one
+     * per key, in the same order). A guide names one in its front matter.
+     */
+    'guideTopics' => ['relationships', 'home', 'knowledge', 'ai', 'privacy'],
 
     /**
      * The handbook's sections, in the order the table of contents lists them.
@@ -1135,6 +1497,10 @@ return [
         // through routeLocale(), which lands on the default locale's copy for
         // a language that has none.
         'handbook' => $handbookSlugs,
+
+        // The guides index, and the prefix every guide sits under. Built from
+        // $guideSlugs above.
+        'guides' => $guideSlugs,
     ],
 
     /**
@@ -1165,6 +1531,7 @@ return [
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
         'Handbook' => ['handbook'],
+        'Guides' => ['guides'],
         'Blog' => ['blog'],
         'Legal' => ['terms', 'privacy'],
     ],
@@ -1225,12 +1592,13 @@ return [
         'personalData' => '2026-11-20',
         'mcpServer' => '2026-11-20',
         'handbook' => '2026-11-18',
+        'guides' => '2026-12-09',
         'support' => '2026-11-20',
         'sales' => '2026-11-24',
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',
-        'changes' => '2026-12-08',
+        'changes' => '2026-12-09',
         'signIn' => '2026-11-24',
     ],
 
@@ -1421,6 +1789,11 @@ return [
         return $page->localePath('handbook', $locale ?: $page->lang()) . "{$slug}/";
     },
 
+    /** A guide: /en/guides/how-to-keep-in-touch-with-friends/. */
+    'guidePath' => function ($page, string $slug, ?string $locale = null) {
+        return $page->localePath('guides', $locale ?: $page->lang()) . "{$slug}/";
+    },
+
     /** Absolute URL. Crawlers and scrapers do not resolve relative ones. */
     'absolute' => function ($page, string $path) {
         return rtrim($page->baseUrl, '/') . '/' . ltrim($path, '/');
@@ -1543,6 +1916,10 @@ return [
             return $page->handbookPath($page->slug, $locale);
         }
 
+        if ($page->page === 'guide') {
+            return $page->guidePath($page->slug, $locale);
+        }
+
         return $page->localePath($page->page, $locale);
     },
 
@@ -1590,6 +1967,9 @@ return [
         } elseif ($page->page === 'handbookArticle') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.handbook'), 'path' => $page->localePath('handbook')];
             $trail[] = ['name' => $page->title, 'path' => $page->handbookPath($page->slug)];
+        } elseif ($page->page === 'guide') {
+            $trail[] = ['name' => $page->t('meta.breadcrumb.guides'), 'path' => $page->localePath('guides')];
+            $trail[] = ['name' => $page->title, 'path' => $page->guidePath($page->slug)];
         } elseif ($page->page === 'blog') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.blog'), 'path' => $page->blogPath()];
 
@@ -1651,8 +2031,9 @@ return [
      * any other missing key rather than quietly falling back. The dead-link
      * check fails a build whose card was never generated.
      *
-     * Handbook articles and posts have a card each, from their front matter:
-     * `handbook-<slug>-<locale>.jpg` and `blog-<slug>-<locale>.jpg`. The
+     * Handbook articles, posts and guides have a card each, from their front
+     * matter: `handbook-<slug>-<locale>.jpg`, `blog-<slug>-<locale>.jpg` and
+     * `guide-<slug>-<locale>.jpg`. The
      * later pages of the blog share the first page's card.
      *
      * `alt` is optional in a card: without one, the image is described by
@@ -1680,12 +2061,13 @@ return [
         // A handbook article's or a post's card is drawn from its own front
         // matter (see scripts/og/cards.php), and a `card` map there can
         // override it.
-        if ($key === 'handbookArticle' || $key === 'post') {
+        if (in_array($key, ['handbookArticle', 'post', 'guide'], true)) {
             $card = $page->card ?? [];
             $card = $card instanceof \TightenCo\Jigsaw\IterableObject ? $card->toArray() : (array) $card;
+            $prefix = ['post' => 'blog', 'handbookArticle' => 'handbook', 'guide' => 'guide'][$key];
 
             return [
-                'path' => $versioned('/og/' . ($key === 'post' ? 'blog' : 'handbook') . "-{$page->slug}-{$page->locale}.jpg"),
+                'path' => $versioned("/og/{$prefix}-{$page->slug}-{$page->locale}.jpg"),
                 'type' => 'image/jpeg',
                 'alt' => $card['alt'] ?? implode(' ', array_filter([
                     'Monica.',
@@ -1725,12 +2107,13 @@ return [
     'alternates' => function ($page, ?string $key = null, int $number = 1) {
         $routeKey = $key;
 
-        if ($routeKey === null && ! in_array($page->page, ['blog', 'post', 'handbookArticle'], true)) {
+        if ($routeKey === null && ! in_array($page->page, ['blog', 'post', 'handbookArticle', 'guide'], true)) {
             $routeKey = $page->page;
         }
 
-        // An article exists in the locales the handbook does, and no others.
-        $localesFrom = $routeKey ?? ($page->page === 'handbookArticle' ? 'handbook' : null);
+        // An article exists in the locales the handbook does, and no others;
+        // a guide in the locales its prefix has.
+        $localesFrom = $routeKey ?? (['handbookArticle' => 'handbook', 'guide' => 'guides'][$page->page] ?? null);
 
         $locales = $localesFrom
             ? collect($page->routes[$localesFrom])->keys()->all()

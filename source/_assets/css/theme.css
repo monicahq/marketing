@@ -301,6 +301,9 @@
   --container-form: 760px;
   --container-reading: 720px;
   --container-page: 1120px;
+  /* A guide: its contents, its 720px column and the Monica panel side by
+     side, as the Guide Article design lays them out. */
+  --container-guide: 1360px;
 
   /* ---------- Motion ----------
      150ms feedback, 170ms menus, 220ms panels, and one easing, the design
@@ -320,6 +323,9 @@
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 1024px;
+  /* Where a guide has room for its two side columns (232 + 720 + 272 and
+     two 64px gaps), from the Guide Article design. Nothing else uses it. */
+  --breakpoint-wide: 1180px;
   --breakpoint-xl: 1440px;
 }
 

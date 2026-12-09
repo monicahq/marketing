@@ -53,6 +53,7 @@ return [
             'personalData' => "Beheer van persoonlijke gegevens",
             'mcpServer' => "MCP-server",
             'handbook' => "Handboek",
+            'guides' => "Gidsen",
             'contribute' => "Bijdragen",
             'page' => "Pagina :number",
             'label' => "Kruimelpad",
@@ -295,6 +296,24 @@ return [
         // Like a post, an article brings its own title and description.
         'handbookArticle' => [
             'title' => ":title — het Monica-handboek",
+        ],
+
+        'guide' => [
+            'title' => ":title — een gids van Monica",
+        ],
+
+        'guides' => [
+            'title' => "Monica-gidsen: praktisch advies voor de mensen in je leven",
+            'description' => "Praktische gidsen over contact houden met vrienden, verjaardagen en jubilea onthouden en bijhouden wat telt voor de mensen om wie je geeft.",
+            'ogTitle' => "Praktische gidsen van Monica",
+            'ogDescription' => "Contact houden met vrienden, verjaardagen en jubilea onthouden en andere praktische manieren om voor de mensen in je leven te zorgen.",
+
+            'ogImage' => [
+                'eyebrow' => "Gidsen",
+                'title' => "Praktische gidsen",
+                'accent' => "voor de mensen in je leven.",
+                'description' => "Contact houden, belangrijke data onthouden en meer op komst.",
+            ],
         ],
 
         'paginated' => ":title (pagina :page van :total)",
@@ -6895,6 +6914,39 @@ return [
             "Het eerste computerspel ooit was 'Spacewar!' in 1962, ontwikkeld door Steve Russell bij MIT.",
             "Het woord 'robot' komt van het Tsjechische woord 'robota', dat 'dwangarbeid' of 'zwoegen' betekent.",
             "Het '@'-teken heet in het Italiaans 'slak' en in het Nederlands 'apenstaartje'.",
+        ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Gids",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Gidsen",
+            'lede' => "Praktische manieren om je leven, je relaties en je herinneringen te ordenen. Elke gids werkt met elk hulpmiddel en laat ook zien hoe je het in Monica doet.",
+        ],
+
+        'tryMonica' => "Monica is een privéplek om de mensen in je leven te onthouden, wat ze je vertellen en de momenten die ertoe doen. Host het zelf, of laat ons het doen.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "In Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => ":count min over",
+        'finished' => "Uitgelezen",
+        'progress' => ":count%",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Jouw checklist",
+            'done' => ":done van :total afgevinkt",
         ],
     ],
 ];

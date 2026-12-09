@@ -115,6 +115,24 @@
             'lastmod' => fn ($locale) => ($handbooks[$locale]->get($slug) ?: $article)->lastmodDate(),
         ];
     }
+
+    // The guides, in every locale their prefix has, listed from the default
+    // locale's collection as the handbook's articles are. A guide missing in
+    // one language is then a dead link in the build, not a silent gap.
+    $guideLocales = collect($page->routes['guides'])->keys()->all();
+    $guides = [];
+
+    foreach ($guideLocales as $locale) {
+        $guides[$locale] = collect(${'guides_' . $locale})->keyBy('slug');
+    }
+
+    foreach ($guides[$page->defaultLocale] as $slug => $guide) {
+        $entries[] = [
+            'path' => fn ($locale) => $page->guidePath($slug, $locale),
+            'locales' => $guideLocales,
+            'lastmod' => fn ($locale) => ($guides[$locale]->get($slug) ?: $guide)->lastmodDate(),
+        ];
+    }
 @endphp
 {{-- The XML declaration is echoed, because a literal <?xml would be parsed
      as a PHP open tag. --}}

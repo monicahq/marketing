@@ -13,15 +13,17 @@
     //
     // A post is the exception: its title and description are the post's own, in
     // the language it was written in, so there is nothing in lang/ to look up.
-    // A handbook article is the same exception, in its own frame.
+    // A handbook article and a guide are the same exception, each in its own
+    // frame, and both are an Article below.
     $isPost = $page->page === 'post';
-    $isArticle = $page->page === 'handbookArticle';
+    $isGuide = $page->page === 'guide';
+    $isArticle = $page->page === 'handbookArticle' || $isGuide;
 
     if ($isPost) {
         $title = $page->t('meta.post.title', [':title' => $page->title]);
         $description = $page->description;
     } elseif ($isArticle) {
-        $title = $page->t('meta.handbookArticle.title', [':title' => $page->title]);
+        $title = $page->t("meta.{$page->page}.title", [':title' => $page->title]);
         $description = $page->description;
     } else {
         $title = $page->t("meta.{$page->page}.title");
@@ -92,7 +94,7 @@
      * everything else is an ordinary WebPage, including a
      * post, which carries its BlogPosting as a separate node.
      */
-    $webPageType = ['blog' => 'CollectionPage', 'handbook' => 'CollectionPage', 'team' => 'AboutPage', 'about' => 'AboutPage', 'support' => 'ContactPage'][$page->page] ?? 'WebPage';
+    $webPageType = ['blog' => 'CollectionPage', 'handbook' => 'CollectionPage', 'guides' => 'CollectionPage', 'team' => 'AboutPage', 'about' => 'AboutPage', 'support' => 'ContactPage'][$page->page] ?? 'WebPage';
 
     $structuredData = [
         '@context' => 'https://schema.org',
@@ -128,7 +130,7 @@
                 'isPartOf' => ['@id' => $website],
                 'about' => $isProductPage ? ['@id' => $software] : null,
                 'breadcrumb' => count($trail) > 1 ? ['@id' => $breadcrumb] : null,
-                'datePublished' => $isPost ? $page->isoDate() : null,
+                'datePublished' => ($isPost || $isGuide) ? $page->isoDate() : null,
                 'dateModified' => ($isPost || $isArticle) ? $page->lastmodDate() : null,
                 'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => $ogImage, 'width' => 1200, 'height' => 630],
             ]),
@@ -238,8 +240,8 @@
     }
 
     /**
-     * Editorial pages identify their author and modification date. Only blog
-     * posts have a publication date; the handbook does not invent one from
+     * Editorial pages identify their author and modification date. Posts and
+     * guides have a publication date; the handbook does not invent one from
      * its last update. Translated articles declare their actual language.
      */
     if ($isPost || $isArticle) {
@@ -250,10 +252,10 @@
             'isPartOf' => ['@id' => $webPage],
             'headline' => $page->title,
             'description' => $description,
-            ...($isPost ? ['datePublished' => $page->isoDate()] : []),
+            ...(($isPost || $isGuide) ? ['datePublished' => $page->isoDate()] : []),
             'dateModified' => $page->lastmodDate(),
             'inLanguage' => $page->languageTag(),
-            'author' => ['@type' => 'Person', 'name' => $isPost ? $page->author : $page->t('handbook.author')],
+            'author' => ['@type' => 'Person', 'name' => ($isPost || $isGuide) ? $page->author : $page->t('handbook.author')],
             'image' => $ogImage,
             'publisher' => ['@id' => $organization],
         ];
@@ -280,7 +282,7 @@
 <link rel="alternate" type="text/plain" title="llms.txt" href="{{ $page->absolute('/llms.txt') }}">
 
 <meta property="og:type" content="{{ ($isPost || $isArticle) ? 'article' : 'website' }}">
-@if ($isPost)
+@if ($isPost || $isGuide)
     <meta property="article:published_time" content="{{ $page->isoDate() }}">
     <meta property="article:author" content="{{ $page->author }}">
 @endif

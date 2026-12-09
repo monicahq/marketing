@@ -71,6 +71,7 @@ return [
             'personalData' => "Управление личными данными",
             'mcpServer' => "MCP-сервер",
             'handbook' => "Руководство",
+            'guides' => "Гайды",
             'contribute' => "Участие",
             'page' => "Страница :number",
             'label' => "Навигационная цепочка",
@@ -320,6 +321,24 @@ return [
         // Like a post, an article brings its own title and description.
         'handbookArticle' => [
             'title' => ":title — руководство Monica",
+        ],
+
+        'guide' => [
+            'title' => ":title — гайд Monica",
+        ],
+
+        'guides' => [
+            'title' => "Гайды Monica: практичные советы о людях в вашей жизни",
+            'description' => "Практичные гайды о том, как поддерживать связь с друзьями, помнить о днях рождения и годовщинах и не упускать важное о близких людях.",
+            'ogTitle' => "Практичные гайды Monica",
+            'ogDescription' => "Как поддерживать связь с друзьями, помнить о днях рождения и годовщинах и другие практичные способы заботиться о людях в вашей жизни.",
+
+            'ogImage' => [
+                'eyebrow' => "Гайды",
+                'title' => "Практичные гайды",
+                'accent' => "о людях в вашей жизни.",
+                'description' => "Как поддерживать связь, помнить важные даты и многое другое скоро.",
+            ],
         ],
 
         // Page 2 of a list is not the list. Without this, four pages of the
@@ -6916,6 +6935,39 @@ return [
             "Первую в истории компьютерную игру «Spacewar!» создал в 1962 году Стив Рассел в MIT.",
             "Слово «робот» происходит от чешского «robota», что значит «принудительный труд» или «тяжёлая работа».",
             "Символ «@» по-итальянски называют «улиткой», а по-нидерландски «обезьяньим хвостиком».",
+        ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Гайд",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Гайды",
+            'lede' => "Практичные способы упорядочить вашу жизнь, отношения и воспоминания. Каждый гайд подходит для любого инструмента и показывает, как сделать то же в Monica.",
+        ],
+
+        'tryMonica' => "Monica помогает помнить о людях в вашей жизни, о том, что они вам рассказывают, и о важных моментах. Разместите её у себя или доверьте это нам.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "В Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "Осталось: :count мин",
+        'finished' => "Дочитано",
+        'progress' => ":count %",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Ваш чек-лист",
+            'done' => "Отмечено: :done из :total",
         ],
     ],
 ];

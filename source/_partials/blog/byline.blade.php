@@ -1,6 +1,7 @@
 {{--
     Author avatar and name. `size` is 'sm' on an index card, 'lg' under a post
-    title where the role is shown too.
+    title where the role is shown too, and 'xl' under a guide's headline, the
+    same with a 40px avatar.
 
     The avatar is the author's photo when `authorAvatar()` knows one, and
     initials in a circle otherwise. The photos are the one exception to the
@@ -15,7 +16,8 @@
     @include('_partials.blog.byline', ['post' => $item, 'size' => 'sm'])
 --}}
 @php
-    $large = ($size ?? 'sm') === 'lg';
+    $large = in_array($size ?? 'sm', ['lg', 'xl'], true);
+    $avatarSize = match ($size ?? 'sm') { 'xl' => 'size-10', 'lg' => 'size-8', default => 'size-[22px]' };
     $avatar = $post->authorAvatar();
 @endphp
 
@@ -28,12 +30,12 @@
             height="96"
             @unless ($large) loading="lazy" @endunless
             decoding="async"
-            class="flex-none rounded-full bg-surface-muted object-cover {{ $large ? 'size-8' : 'size-[22px]' }}"
+            class="flex-none rounded-full bg-surface-muted object-cover {{ $avatarSize }}"
         >
     @else
         <span
             aria-hidden="true"
-            class="inline-flex flex-none items-center justify-center rounded-full bg-surface-muted font-semibold text-text-secondary {{ $large ? 'size-8 text-caption' : 'size-[22px] text-[10px]' }}"
+            class="inline-flex flex-none items-center justify-center rounded-full bg-surface-muted font-semibold text-text-secondary {{ $avatarSize }} {{ $large ? 'text-caption' : 'text-[10px]' }}"
         >{{ $post->authorInitials() }}</span>
     @endif
 

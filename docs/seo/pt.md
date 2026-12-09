@@ -1,6 +1,6 @@
 # Monica SEO sheets for pt
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -285,6 +285,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-pt.jpg?v=6ff0dc6c (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Chegaram as notas favoritas |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/pt/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Agora você pode escolher com que frequência manter contato com alguém — o blog da Monica |
+| Meta description | Diga à Monica com que frequência você gostaria de ver uma pessoa, e ela sugere quando pode ser hora de retomar o contato, a partir dos eventos de vida que você já registra. Um empurrãozinho gentil, nunca uma pontuação. |
+| H1 | Agora você pode escolher com que frequência manter contato com alguém |
+| OG title | Agora você pode escolher com que frequência manter contato com alguém |
+| OG description | Diga à Monica com que frequência você gostaria de ver uma pessoa, e ela sugere quando pode ser hora de retomar o contato, a partir dos eventos de vida que você já registra. Um empurrãozinho gentil, nunca uma pontuação. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-pt.jpg?v=f2b54b4e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Agora você pode escolher com que frequência manter contato com alguém |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -646,6 +665,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-pt.jpg?v=9bb99235 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Sobre design de produto |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/pt/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Novidades do beta público — o blog da Monica |
+| Meta description | Centenas de usuários convidados, 31 novos recursos, uma imagem oficial do Docker quase pronta e um lançamento para todos em breve. |
+| H1 | Novidades do beta público |
+| OG title | Novidades do beta público |
+| OG description | Centenas de usuários convidados, 31 novos recursos, uma imagem oficial do Docker quase pronta e um lançamento para todos em breve. |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-pt.jpg?v=5a68ede2 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Novidades do beta público |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1200,6 +1238,63 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | organizador de vida pessoal, aplicativo para organizar informações pessoais, banco de dados pessoal |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
+
+## /pt/guias/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/ |
+| Canonical | https://www.monicahq.com/pt/guias/ |
+| Search intent | Browse editorial articles |
+| SEO title | Guias da Monica: dicas práticas para as pessoas da sua vida |
+| Meta description | Guias práticos para manter contato com os amigos, lembrar aniversários e datas importantes e acompanhar o que importa para as pessoas de quem você gosta. |
+| H1 | Guias |
+| OG title | Guias práticos da Monica |
+| OG description | Manter contato com os amigos, lembrar aniversários e datas importantes e outras formas práticas de cuidar das pessoas da sua vida. |
+| OG image | https://www.monicahq.com/og/guides-pt.jpg?v=41484dee (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | guias da Monica |
+| Secondary keywords | guias práticos sobre relacionamentos, lembrar aniversários |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
+
+## /pt/guias/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como manter contato com os amigos na vida adulta — um guia da Monica |
+| Meta description | Maneiras práticas de manter contato com os amigos, lembrar os momentos importantes e cultivar amizades que fazem sentido sem transformá-las em mais uma obrigação. |
+| H1 | Como manter contato com os amigos na vida adulta |
+| OG title | Como manter contato com os amigos na vida adulta |
+| OG description | Maneiras práticas de manter contato com os amigos, lembrar os momentos importantes e cultivar amizades que fazem sentido sem transformá-las em mais uma obrigação. |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-pt.jpg?v=a2d87898 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como manter contato com os amigos na vida adulta |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como lembrar aniversários e datas importantes — um guia da Monica |
+| Meta description | Monte um sistema simples para lembrar aniversários, aniversários de casamento e outras datas importantes, com lembretes práticos, mensagens pessoais e menos surpresas de última hora. |
+| H1 | Como lembrar aniversários e datas importantes |
+| OG title | Como lembrar aniversários e datas importantes |
+| OG description | Monte um sistema simples para lembrar aniversários, aniversários de casamento e outras datas importantes, com lembretes práticos, mensagens pessoais e menos surpresas de última hora. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-pt.jpg?v=d28cbde3 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como lembrar aniversários e datas importantes |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
 ## /pt/manual/
 

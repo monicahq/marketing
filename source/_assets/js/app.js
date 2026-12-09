@@ -12,6 +12,10 @@
  *                 and the pricing page's calculator and FAQ filters. Nothing
  *                 else.
  *
+ * Besides those, a few small listeners in plain JavaScript: the header menus,
+ * the support address, the screenshot lightbox and a guide's reading
+ * progress, each described where it is written.
+ *
  * Both prefetchers stay on, because they feed different kinds of navigation and
  * neither one covers the other's:
  *
@@ -373,3 +377,71 @@ document.addEventListener('keydown', (event) => {
 
 /* Closed before Turbo snapshots the page, or Back would restore it open. */
 document.addEventListener('turbo:before-cache', () => lightboxDialog()?.close());
+
+/* A guide (`_layouts/guide.blade.php`, `[data-guide]`): how far down the reader
+ * is, in the bar across the top of the window and in words beside the guide,
+ * which section the contents mark as current, and how many of the checklist's
+ * boxes are ticked. The page reads whole without any of it: the bars stay
+ * empty, the words are `js-only`, and the contents are ordinary links.
+ *
+ * One listener on the window for the whole session, which returns at once on
+ * any page that is not a guide, so Turbo visits neither stack listeners nor
+ * leave one behind. */
+const guideFrame = { pending: false };
+
+const updateGuide = () => {
+    guideFrame.pending = false;
+
+    const guide = document.querySelector('[data-guide]');
+    if (!guide) return;
+
+    const root = document.documentElement;
+    const max = root.scrollHeight - root.clientHeight;
+    const progress = max > 0 ? Math.min(1, Math.max(0, root.scrollTop / max)) : 0;
+    const percent = Math.round(progress * 100);
+
+    guide.querySelectorAll('[data-guide-bar]').forEach((bar) => (bar.style.width = `${progress * 100}%`));
+
+    const minutes = Math.ceil(Number(guide.dataset.minutes) * (1 - progress));
+    const left = guide.querySelector('[data-guide-left]');
+    if (left) left.textContent = minutes > 0 ? guide.dataset.minutesLeft.replace(':count', minutes) : guide.dataset.finished;
+
+    const label = guide.querySelector('[data-guide-percent]');
+    if (label) label.textContent = guide.dataset.progress.replace(':count', percent);
+
+    // The current section is the last one whose heading has passed a line
+    // near the top of the window, as the design has it.
+    const links = [...guide.querySelectorAll('[data-guide-link]')];
+    let current = links[0];
+    links.forEach((link) => {
+        const heading = document.getElementById(link.hash.slice(1));
+        if (heading && heading.getBoundingClientRect().top < 160) current = link;
+    });
+    links.forEach((link) => {
+        const on = link === current;
+        link.toggleAttribute('data-active', on);
+        on ? link.setAttribute('aria-current', 'location') : link.removeAttribute('aria-current');
+    });
+};
+
+const scheduleGuide = () => {
+    if (guideFrame.pending) return;
+    guideFrame.pending = true;
+    requestAnimationFrame(updateGuide);
+};
+
+window.addEventListener('scroll', scheduleGuide, { passive: true });
+window.addEventListener('resize', scheduleGuide);
+document.addEventListener('turbo:load', updateGuide);
+
+document.addEventListener('change', (event) => {
+    const list = event.target.closest('[data-checklist]');
+    const guide = event.target.closest('[data-guide]');
+    if (!list || !guide) return;
+
+    const boxes = list.querySelectorAll('input[type="checkbox"]');
+    const done = [...boxes].filter((box) => box.checked).length;
+    list.querySelector('[data-checklist-count]').textContent = guide.dataset.checklistDone
+        .replace(':done', done)
+        .replace(':total', boxes.length);
+});

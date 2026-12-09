@@ -1,6 +1,6 @@
 # Monica SEO sheets for nl
 
-These 161 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -304,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-nl.jpg?v=45629971 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Favorieten voor notities |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/keep-in-touch/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/keep-in-touch/ |
+| Canonical | https://www.monicahq.com/nl/blog/keep-in-touch/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Je kunt nu kiezen hoe vaak je contact houdt met iemand — de blog van Monica |
+| Meta description | Vertel Monica hoe vaak je iemand wilt zien, en ze stelt voor wanneer het tijd kan zijn om weer contact op te nemen, op basis van de levensgebeurtenissen die je al vastlegt. Een zacht duwtje, nooit een score. |
+| H1 | Je kunt nu kiezen hoe vaak je contact houdt met iemand |
+| OG title | Je kunt nu kiezen hoe vaak je contact houdt met iemand |
+| OG description | Vertel Monica hoe vaak je iemand wilt zien, en ze stelt voor wanneer het tijd kan zijn om weer contact op te nemen, op basis van de levensgebeurtenissen die je al vastlegt. Een zacht duwtje, nooit een score. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-nl.jpg?v=09931950 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Je kunt nu kiezen hoe vaak je contact houdt met iemand |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -665,6 +684,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-product-design-nl.jpg?v=e7000f58 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Over productontwerp |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/public-beta-update/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/public-beta-update/ |
+| Canonical | https://www.monicahq.com/nl/blog/public-beta-update/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Nieuws uit de publieke bèta — de blog van Monica |
+| Meta description | Honderden gebruikers uitgenodigd, 31 nieuwe functies, een officiële Docker-image bijna klaar en binnenkort een lancering voor iedereen. |
+| H1 | Nieuws uit de publieke bèta |
+| OG title | Nieuws uit de publieke bèta |
+| OG description | Honderden gebruikers uitgenodigd, 31 nieuwe functies, een officiële Docker-image bijna klaar en binnenkort een lancering voor iedereen. |
+| OG image | https://www.monicahq.com/og/blog-public-beta-update-nl.jpg?v=5f345778 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Nieuws uit de publieke bèta |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1466,6 +1504,63 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | Monica dienstvoorwaarden |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
+## /nl/gidsen/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/ |
+| Search intent | Browse editorial articles |
+| SEO title | Monica-gidsen: praktisch advies voor de mensen in je leven |
+| Meta description | Praktische gidsen over contact houden met vrienden, verjaardagen en jubilea onthouden en bijhouden wat telt voor de mensen om wie je geeft. |
+| H1 | Gidsen |
+| OG title | Praktische gidsen van Monica |
+| OG description | Contact houden met vrienden, verjaardagen en jubilea onthouden en andere praktische manieren om voor de mensen in je leven te zorgen. |
+| OG image | https://www.monicahq.com/og/guides-nl.jpg?v=c911c795 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | gidsen van Monica |
+| Secondary keywords | praktische gidsen over relaties, verjaardagen onthouden |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
+## /nl/gidsen/how-to-keep-in-touch-with-friends/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-keep-in-touch-with-friends/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-keep-in-touch-with-friends/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je als volwassene contact houdt met vrienden — een gids van Monica |
+| Meta description | Praktische manieren om contact te houden met vrienden, belangrijke momenten te onthouden en betekenisvolle vriendschappen te onderhouden zonder er een nieuwe verplichting van te maken. |
+| H1 | Hoe je als volwassene contact houdt met vrienden |
+| OG title | Hoe je als volwassene contact houdt met vrienden |
+| OG description | Praktische manieren om contact te houden met vrienden, belangrijke momenten te onthouden en betekenisvolle vriendschappen te onderhouden zonder er een nieuwe verplichting van te maken. |
+| OG image | https://www.monicahq.com/og/guide-how-to-keep-in-touch-with-friends-nl.jpg?v=1bdc260e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je als volwassene contact houdt met vrienden |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/how-to-remember-birthdays-and-anniversaries/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-remember-birthdays-and-anniversaries/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-remember-birthdays-and-anniversaries/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je verjaardagen en jubilea onthoudt — een gids van Monica |
+| Meta description | Bouw een eenvoudig systeem om verjaardagen, jubilea en andere belangrijke data te onthouden, met praktische herinneringen, persoonlijke berichten en minder verrassingen op het laatste moment. |
+| H1 | Hoe je verjaardagen en jubilea onthoudt |
+| OG title | Hoe je verjaardagen en jubilea onthoudt |
+| OG description | Bouw een eenvoudig systeem om verjaardagen, jubilea en andere belangrijke data te onthouden, met praktische herinneringen, persoonlijke berichten en minder verrassingen op het laatste moment. |
+| OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-nl.jpg?v=7eedba8d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je verjaardagen en jubilea onthoudt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
 ## /nl/handboek/
 

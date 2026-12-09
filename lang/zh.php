@@ -68,6 +68,7 @@ return [
             'personalData' => "个人数据管理",
             'mcpServer' => "MCP 服务器",
             'handbook' => "手册",
+            'guides' => "指南",
             'contribute' => "参与贡献",
             'page' => "第 :number 页",
             'label' => "面包屑导航",
@@ -317,6 +318,24 @@ return [
         // Like a post, an article brings its own title and description.
         'handbookArticle' => [
             'title' => ":title：Monica 手册",
+        ],
+
+        'guide' => [
+            'title' => ":title：Monica 指南",
+        ],
+
+        'guides' => [
+            'title' => "Monica 指南：照顾好生活中的人",
+            'description' => "实用指南：和朋友保持联系，记住生日和纪念日，留意对你重要的人的点点滴滴。",
+            'ogTitle' => "Monica 实用指南",
+            'ogDescription' => "和朋友保持联系，记住生日和纪念日，以及更多照顾身边人的实用方法。",
+
+            'ogImage' => [
+                'eyebrow' => "指南",
+                'title' => "实用指南",
+                'accent' => "献给你生活中的人。",
+                'description' => "保持联系，记住重要日期，更多内容即将推出。",
+            ],
         ],
 
         // Page 2 of a list is not the list. Without this, four pages of the
@@ -6920,6 +6939,39 @@ return [
             "有史以来第一款电脑游戏是 1962 年的《Spacewar》，由 Steve Russell 在麻省理工开发。",
             "“robot”（机器人）一词来自捷克语“robota”，意思是“强制劳动”或“苦差事”。",
             "“@”符号在意大利语里叫“蜗牛”，在荷兰语里叫“猴尾巴”。",
+        ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "指南",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "指南",
+            'lede' => "整理你的生活、人际关系和回忆的实用方法。每篇指南都适用于任何工具，也会告诉你如何在 Monica 中做到。",
+        ],
+
+        'tryMonica' => "Monica 是一个私密的地方，帮你记住生活中的人、他们告诉你的事，以及那些重要的时刻。你可以自己托管，也可以交给我们来运行。",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "在 Monica 中",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "还剩 :count 分钟",
+        'finished' => "已读完",
+        'progress' => ":count%",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "你的清单",
+            'done' => "已完成 :done / :total",
         ],
     ],
 ];

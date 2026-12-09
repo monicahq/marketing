@@ -45,11 +45,12 @@ $english = [
     'changes' => ['Monica website changes', ['Monica website changelog'], []],
     'sales' => ['Monica sales', ['contact Monica sales', 'Monica demo'], []],
     'handbook' => ['Monica handbook', ['Monica project principles', 'running Monica'], ['independent open source project']],
+    'guides' => ['Monica guides', ['practical guides to relationships', 'personal organization guides'], ['remember birthdays', 'keep in touch with friends']],
 ];
 
 // Each line follows the route order below. These terms describe the existing
 // translated content; they do not add product claims to it.
-$keys = ['home', 'pricing', 'personalCrm', 'v3', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes'];
+$keys = ['home', 'pricing', 'personalCrm', 'v3', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides'];
 $localized = [
     'fr' => <<<'TERMS'
 CRM personnel|base de données personnelle|CRM personnel open source
@@ -93,6 +94,7 @@ Monica contre Dex|alternative à Dex|CRM personnel avec synchronisation LinkedIn
 Monica contre folk|alternative à folk|CRM personnel ou CRM d’équipe
 Monica contre Mesh|alternative à Clay.earth|alternative à Mesh
 modifications du site Monica|journal du site Monica
+guides Monica|guides pratiques sur les relations|se souvenir des anniversaires
 TERMS,
     'de' => <<<'TERMS'
 persönliches CRM|persönliche Datenbank|Open-Source-CRM
@@ -136,6 +138,7 @@ Monica gegen Dex|Dex Alternative|persönliches CRM mit LinkedIn Sync
 Monica gegen folk|folk Alternative|persönliches CRM oder Team-CRM
 Monica gegen Mesh|Clay.earth Alternative|Mesh Alternative
 Änderungen der Monica-Website|Änderungsprotokoll der Website
+Monica Ratgeber|praktische Ratgeber für Beziehungen|an Geburtstage denken
 TERMS,
     'es' => <<<'TERMS'
 CRM personal|base de datos personal|CRM personal de código abierto
@@ -179,6 +182,7 @@ Monica frente a Dex|alternativa a Dex|CRM personal con sincronización de Linked
 Monica frente a folk|alternativa a folk|CRM personal o CRM de equipo
 Monica frente a Mesh|alternativa a Clay.earth|alternativa a Mesh
 cambios del sitio de Monica|registro de cambios del sitio
+guías de Monica|guías prácticas sobre relaciones|recordar cumpleaños
 TERMS,
     'pt' => <<<'TERMS'
 CRM pessoal|banco de dados pessoal|CRM pessoal de código aberto
@@ -222,6 +226,7 @@ Monica versus Dex|alternativa ao Dex|CRM pessoal com sincronização do LinkedIn
 Monica versus folk|alternativa ao folk|CRM pessoal ou CRM de equipa
 Monica versus Mesh|alternativa ao Clay.earth|alternativa ao Mesh
 alterações do site da Monica|registro de alterações do site
+guias da Monica|guias práticos sobre relacionamentos|lembrar aniversários
 TERMS,
     'nl' => <<<'TERMS'
 persoonlijk CRM|persoonlijke database|open source persoonlijk CRM
@@ -265,6 +270,7 @@ Monica versus Dex|alternatief voor Dex|persoonlijke CRM met LinkedIn-sync
 Monica versus folk|alternatief voor folk|persoonlijke CRM of team-CRM
 Monica versus Mesh|alternatief voor Clay.earth|alternatief voor Mesh
 wijzigingen aan de Monica-website|wijzigingslogboek van de site
+gidsen van Monica|praktische gidsen over relaties|verjaardagen onthouden
 TERMS,
     'zh' => <<<'TERMS'
 个人 CRM|个人数据库|开源个人 CRM
@@ -308,6 +314,7 @@ Monica 对比 Dex|Dex 替代品|支持 LinkedIn 同步的个人 CRM
 Monica 对比 folk|folk 替代品|个人 CRM 与团队 CRM
 Monica 对比 Mesh|Clay.earth 替代品|Mesh 替代品
 Monica 网站更新记录|Monica 网站改动
+Monica 指南|人际关系实用指南|记住生日
 TERMS,
     'ru' => <<<'TERMS'
 персональная CRM|личная база данных|персональная CRM с открытым кодом
@@ -351,6 +358,7 @@ Monica и Dex|альтернатива Dex|личная CRM с синхрони�
 Monica и folk|альтернатива folk|личная CRM или командная CRM
 Monica и Mesh|альтернатива Clay.earth|альтернатива Mesh
 изменения сайта Monica|журнал изменений сайта
+гайды Monica|практические гайды об отношениях|как не забывать дни рождения
 TERMS,
 ];
 

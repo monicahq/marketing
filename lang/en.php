@@ -69,6 +69,7 @@ return [
             'personalData' => "Personal data management",
             'mcpServer' => "MCP server",
             'handbook' => "Handbook",
+            'guides' => "Guides",
             'contribute' => "Contribute",
             'page' => "Page :number",
             'label' => "Breadcrumb",
@@ -324,6 +325,24 @@ return [
         // Like a post, an article brings its own title and description.
         'handbookArticle' => [
             'title' => ":title — the Monica handbook",
+        ],
+
+        'guide' => [
+            'title' => ":title — a Monica guide",
+        ],
+
+        'guides' => [
+            'title' => "Monica guides: practical advice for the people in your life",
+            'description' => "Practical guides to keeping in touch with friends, remembering birthdays and anniversaries, and keeping track of what matters to the people you care about.",
+            'ogTitle' => "Practical guides from Monica",
+            'ogDescription' => "Keeping in touch with friends, remembering birthdays and anniversaries, and other practical ways to look after the people in your life.",
+
+            'ogImage' => [
+                'eyebrow' => "Guides",
+                'title' => "Practical guides",
+                'accent' => "for the people in your life.",
+                'description' => "Keeping in touch, remembering important dates, and more to come.",
+            ],
         ],
 
         // Page 2 of a list is not the list. Without this, four pages of the
@@ -6939,6 +6958,39 @@ return [
             "The first computer game ever created was 'Spacewar!' in 1962, developed by Steve Russell at MIT.",
             "The word 'robot' comes from the Czech word 'robota,' meaning 'forced labor' or 'drudgery.'",
             "The '@' symbol is called 'snail' in Italian and 'monkey's tail' in Dutch.",
+        ],
+    ],
+
+    /**
+     * A guide (source/_guides_<locale>/): the line above its title, which is
+     * also its social card's eyebrow, and the product panel beside it. The
+     * rest of a guide's frame reuses the blog's copy.
+     */
+    'guide' => [
+        'eyebrow' => "Guide",
+
+        // The guides index (source/<locale>/<guides slug>.blade.php). Its
+        // topics are named by `nav.resourcesMenu.guides.topics`.
+        'index' => [
+            'title' => "Guides",
+            'lede' => "Practical ways to organize your life, relationships and memories. Each guide works with any tool, and shows how to do it in Monica too.",
+        ],
+
+        'tryMonica' => "Monica is a private place to remember the people in your life, what they tell you and the moments that matter. Self-host it, or let us run it.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "In Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => ":count min left",
+        'finished' => "Finished",
+        'progress' => ":count%",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Your checklist",
+            'done' => ":done of :total done",
         ],
     ],
 ];

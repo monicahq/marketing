@@ -13,6 +13,19 @@
  */
 
 return [
+    ['at' => '2026-12-09 13:55', 'summary' => 'Gave every guide its illustration beside the headline: two pandas at their garden desk by day, and at a signpost between a personal CRM and a traditional one by night.', 'pages' => ['all']],
+    ['at' => '2026-12-09 13:26', 'summary' => 'Published the tenth guide, Why you should own your personal data, in every language, and pointed Privacy & data ownership in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],
+    ['at' => '2026-12-09 13:11', 'summary' => 'Published the ninth guide, How to connect Claude to your personal data, in every language, and pointed AI & personal memory in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
+    ['at' => '2026-12-09 12:52', 'summary' => 'Published the eighth guide, How to give ChatGPT a persistent memory, in every language, and pointed AI & personal memory in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],
+    ['at' => '2026-12-09 12:41', 'summary' => 'Published the seventh guide, How to build a personal knowledge base, in every language, and pointed Personal knowledge in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
+    ['at' => '2026-12-09 12:31', 'summary' => 'Published the sixth guide, How to document your life without turning it into a full-time job, in every language, the first under Personal knowledge, which the Resources menu and the guides page now list.', 'pages' => ['all']],
+    ['at' => '2026-12-09 12:16', 'summary' => 'Published the fifth guide, Personal CRM vs traditional CRM: what\'s the difference?, in every language, listed it on the guides page, and pointed Relationships & people in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
+    ['at' => '2026-12-09 00:11', 'summary' => 'Redrew every guide after the Guide Article design: a larger header with room for an illustration, the contents beside the guide following the section being read, reading progress, the Monica section on a band of its own with numbered steps, tips as cards, a FAQ that opens question by question and a checklist you can tick.', 'pages' => ['guides']],
+    ['at' => '2026-12-08 23:30', 'summary' => 'Published the fourth guide, How to create a home inventory, in every language, the first under Home and possessions, which the Resources menu and the guides page now list.', 'pages' => ['all']],
+    ['at' => '2026-12-08 23:17', 'summary' => 'Published the third guide, How to organize your personal contacts, in every language, listed it on the guides page and linked it from the birthdays guide.', 'pages' => ['guides']],
+    ['at' => '2026-12-08 21:28', 'summary' => 'Added a guides page listing every guide by topic, linked from Guides and Browse all guides in the Resources menu.', 'pages' => ['guides']],
+    ['at' => '2026-12-08 21:13', 'summary' => 'Published the second guide, How to remember birthdays and anniversaries, in every language.', 'pages' => ['all']],
+    ['at' => '2026-12-08 20:41', 'summary' => 'Published the first guide, How to keep in touch with friends as an adult, in every language, and linked it from Guides in the Resources menu.', 'pages' => ['all']],
     ['at' => '2026-12-08 19:53', 'summary' => 'Added a Resources menu to the header, between Pricing and Docs, holding the blog with its three latest posts, the comparisons, and the guides to come, in place of the Blog link.', 'pages' => ['all']],
     ['at' => '2026-12-08 16:34', 'summary' => 'Published the post about Keep in touch, which suggests when to reconnect with someone.', 'pages' => ['blog']],
     ['at' => '2026-12-04 18:20', 'summary' => 'Published the post with news from the public beta.', 'pages' => ['blog']],
