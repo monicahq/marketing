@@ -815,16 +815,11 @@ return [
                 ],
                 'all' => "Bekijk alle gidsen",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "Blog",
-                'body' => "Notities over het bouwen van Monica en wat we onderweg leren.",
-                'latest' => "Nieuwste berichten",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "Vergelijkingen",
                 'body' => "Vind de software die past bij wat je nodig hebt.",
+                'label' => "Monica vergelijken",
             ],
         ],
     ],

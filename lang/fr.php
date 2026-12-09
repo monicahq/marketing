@@ -818,16 +818,11 @@ return [
                 ],
                 'all' => "Parcourir tous les guides",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "Blog",
-                'body' => "Nos notes sur la construction de Monica, et ce que nous apprenons en chemin.",
-                'latest' => "Derniers articles",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "Comparatifs",
                 'body' => "Trouvez le logiciel qui correspond à vos besoins.",
+                'label' => "Comparer Monica",
             ],
         ],
     ],

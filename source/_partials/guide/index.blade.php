@@ -3,14 +3,15 @@
 
     Read from the locale's collection, so a new guide reaches this page with
     nothing to edit here. The topics are `guideTopics` in config.php, named
-    and drawn as the Resources menu names and draws them; a topic with no
+    as the Resources menu names them; a topic with no
     guide yet is left out rather than shown empty.
 --}}
 @php
     $guides = ${'guides_' . $page->lang()};
     $topics = $page->t('nav.resourcesMenu.guides.topics');
 
-    // The Resources menu's tones, topic `i` taking tone `i`. Literal class
+    // One tone per topic, topic `i` taking tone `i`, shared with the chip on
+    // each guide. The Resources menu draws its topics neutral. Literal class
     // strings, so Tailwind's scanner finds them.
     $topicTones = ['text-identity-7', 'text-identity-2', 'text-identity-6', 'text-identity-1', 'text-identity-3'];
 @endphp

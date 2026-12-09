@@ -37,9 +37,9 @@
         : $date;
     $minutes = $page->readingMinutes();
 
-    // The topic chip, named and drawn as the Resources menu names and draws
-    // it, topic `i` taking tone `i`. Literal class strings, so Tailwind's
-    // scanner finds them.
+    // The topic chip, named as the Resources menu names it and drawn in the
+    // guides index's tones, topic `i` taking tone `i`. Literal class
+    // strings, so Tailwind's scanner finds them.
     $topicIndex = array_search($page->topic, $page->guideTopics->toArray(), true);
     $topic = $page->t('nav.resourcesMenu.guides.topics')[$topicIndex];
     $topicTones = ['text-identity-7', 'text-identity-2', 'text-identity-6', 'text-identity-1', 'text-identity-3'];

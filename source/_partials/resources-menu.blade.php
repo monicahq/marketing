@@ -1,55 +1,44 @@
 {{--
-    The resources menu in the header: the guides on the left, and beside them
-    the blog, with its three newest posts, and the comparisons.
+    The resources menu in the header: the guides on two thirds of the panel,
+    every one of them under its topic, and the comparisons beside them. The
+    blog is not in it: it is a plain link after this menu, in
+    site-header.blade.php.
 
     Built like the docs menu after it (see docs-menu.blade.php), with the same
     native <details>, the same hover and pop, and the same classes, so the
-    three header menus read as one family. Copy comes from
-    `nav.resourcesMenu` in lang/; the destinations are listed here, because a
-    URL is not copy.
+    three header menus read as one family. Drawn after the Resources Header
+    design, whose tiles and glyphs are neutral rather than tinted. Copy comes
+    from `nav.resourcesMenu` in lang/; the destinations are listed here,
+    because a URL is not copy.
 
-    The heading and "Browse all guides" lead to the guides index, and each
-    topic to the newest guide filed under it (`topic` in a guide's front
-    matter, `guideTopics` in config.php, in the order of the topics in
-    lang/). A topic with no guide yet is drawn as it will look, but as plain
-    text: no link, nothing to focus, no hover, and nothing for the dead link
-    checker to find. The topics follow the collection, so a new guide
-    reaches the menu with nothing to edit here.
+    Each topic (`guideTopics` in config.php, named in the order of the topics
+    in lang/) lists the guides of the page's language filed under it, newest
+    first, read from the collection as the guides index reads it
+    (_partials/guide/index.blade.php), so the two never disagree and a new
+    guide reaches the menu with nothing to edit here. A topic's name leads to
+    its section of the index. A topic with no guide yet is plain text with
+    nothing under it: the index leaves it out, so there is no section to
+    lead to, and nothing for the dead link checker to find.
 
-    The comparisons have no index page, so their heading is text too, and the
-    three comparison pages are listed under it as the posts are under the
-    blog's. Their labels are each page's own name, from `meta.breadcrumb`.
+    The comparisons have no index page, so their heading is text, and the
+    design's "See all comparisons" is left out until there is one. The three
+    pages are listed under it by each page's own name, from `meta.breadcrumb`.
 --}}
 @php
     $resourcesMenu = $page->t('nav.resourcesMenu');
 
-    // The newest posts in the page's language, as the blog sidebar picks
-    // them (_partials/blog/latest-posts.blade.php). Read at build time, so a
-    // new post reaches the menu on the next build with nothing to edit here.
-    $latestPosts = ${'posts_' . $page->lang()}->sortByDesc('date')->take(3);
-
     $comparisons = ['compareDex', 'compareFolk', 'compareMesh'];
 
-    // The newest guide per topic. The collection is sorted newest first, so
-    // the first match is the one.
     $guides = ${'guides_' . $page->lang()};
-    $topicGuides = collect($page->guideTopics)->map(fn ($topic) => $guides->first(fn ($guide) => $guide->topic === $topic));
-
-    // One identity colour per section and per topic, as the design draws
-    // them. Literal class strings, so Tailwind's scanner finds them; topic
-    // `i` takes tone `i`.
-    $guidesTile = 'bg-identity-5/12 text-identity-5';
-    $blogTile = 'bg-identity-6/12 text-identity-6';
-    $comparisonsTile = 'bg-identity-3/12 text-identity-3';
-    $topicTones = ['text-identity-7', 'text-identity-2', 'text-identity-6', 'text-identity-1', 'text-identity-3'];
 
     // The pages this menu leads to, so its button reads as the current
-    // section on any of them, as a plain nav link does. A post is a blog
-    // page too.
-    $resourcesCurrent = in_array($page->page, ['blog', 'post', 'guides', 'guide', ...$comparisons], true);
+    // section on any of them, as a plain nav link does.
+    $resourcesCurrent = in_array($page->page, ['guides', 'guide', ...$comparisons], true);
 
-    $label = 'text-caption font-semibold tracking-[0.08em] text-text-muted uppercase';
-    $itemLink = 'flex flex-col gap-0.5 rounded-md px-2 py-1.5 -mx-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline';
+    $tile = 'grid size-9 flex-none place-items-center rounded-lg border border-border text-text-soft';
+    $label = 'text-caption font-semibold tracking-[0.06em] text-text-muted uppercase';
+    $row = '-mx-2 flex items-center gap-3 rounded-md px-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline';
+    $footLink = 'flex items-center gap-2 border-t border-border pt-4 text-body font-medium text-text no-underline hover:text-text hover:underline';
 @endphp
 
 <details data-menu data-menu-hover class="group/resources">
@@ -63,90 +52,86 @@
 
     <div class="absolute inset-x-4 top-full z-50 pt-2 sm:inset-x-7">
         <div class="flex max-h-[calc(100dvh-140px)] origin-top-left flex-wrap overflow-y-auto rounded-lg border border-border bg-canvas shadow-pop transition-[opacity,scale] duration-300 ease-pop starting:scale-90 starting:opacity-0 motion-reduce:transition-none">
-            <section class="flex min-w-0 flex-[3_1_600px] flex-col px-6 pt-7 pb-6 sm:px-10 sm:pt-8">
+            <section class="flex min-w-0 flex-[2_1_560px] flex-col px-6 pt-7 pb-6 sm:px-9 sm:pt-8">
                 <a href="{{ $page->route('guides') }}" class="-m-2 flex items-center gap-3 rounded-md p-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline">
-                    <span class="grid size-10 flex-none place-items-center rounded-md {{ $guidesTile }}">
-                        @include('_partials.icon', ['name' => $resourcesMenu['guides']['icon'], 'size' => 18])
+                    <span class="{{ $tile }} bg-surface-subtle">
+                        @include('_partials.icon', ['name' => $resourcesMenu['guides']['icon'], 'size' => 16])
                     </span>
-                    <span class="text-lede-sm font-semibold tracking-[-0.02em]">{{ $resourcesMenu['guides']['title'] }}</span>
-                    <span class="ml-auto text-text-muted">
-                        @include('_partials.icon', ['name' => 'arrow-right', 'size' => 16])
-                    </span>
+                    <span class="flex-1 text-lede-sm font-semibold">{{ $resourcesMenu['guides']['title'] }}</span>
+                    @include('_partials.icon', ['name' => 'arrow-right', 'size' => 16])
                 </a>
-                <p class="mt-3 text-base leading-relaxed text-pretty text-text-secondary">{{ $resourcesMenu['guides']['body'] }}</p>
-                <div class="my-6 h-px bg-border-subtle"></div>
+                <p class="mt-3 text-base leading-relaxed text-pretty text-text-muted">{{ $resourcesMenu['guides']['body'] }}</p>
+                <div class="my-5 h-px bg-border"></div>
                 <span class="{{ $label }}">{{ $resourcesMenu['guides']['explore'] }}</span>
-                <ul class="mt-3 mb-5 grid list-none gap-x-6 gap-y-1 p-0 sm:grid-cols-2">
-                    @foreach ($resourcesMenu['guides']['topics'] as $t => $topic)
-                        <li class="flex min-h-11 items-center text-base font-medium text-text">
-                            @if ($topicGuides[$t])
-                                <a href="{{ $page->guidePath($topicGuides[$t]->slug) }}" class="-mx-2 flex min-h-11 flex-1 items-center gap-3 rounded-md px-2 text-text no-underline hover:bg-hover hover:text-text hover:no-underline">
+
+                {{-- Columns rather than a grid, so a topic with four guides
+                     beside a topic with one leaves no hole under the short
+                     one: the topics flow down the first column, then the
+                     second. --}}
+                <div class="mt-2 mb-6 gap-x-6 sm:columns-2">
+                    @foreach ($page->guideTopics as $t => $topic)
+                        @php
+                            $topicCopy = $resourcesMenu['guides']['topics'][$t];
+                            $items = $guides->where('topic', $topic);
+                        @endphp
+                        <div class="break-inside-avoid pb-3">
+                            @if ($items->isNotEmpty())
+                                <a href="{{ $page->route('guides') }}#{{ $topic }}" class="{{ $row }} min-h-10 text-body font-medium">
                             @else
-                                <span class="flex items-center gap-3">
+                                <span class="flex min-h-10 items-center gap-3 text-body font-medium text-text">
                             @endif
-                                <span class="flex-none {{ $topicTones[$t] }}">
-                                    @include('_partials.icon', ['name' => $topic['icon'], 'size' => 18])
+                                <span class="flex flex-none text-text-soft">
+                                    @include('_partials.icon', ['name' => $topicCopy['icon'], 'size' => 16])
                                 </span>
-                                {{ $topic['title'] }}
-                            {!! $topicGuides[$t] ? '</a>' : '</span>' !!}
-                        </li>
+                                {{ $topicCopy['title'] }}
+                            {!! $items->isNotEmpty() ? '</a>' : '</span>' !!}
+
+                            @if ($items->isNotEmpty())
+                                <ul class="m-0 flex list-none flex-col p-0 pl-7">
+                                    @foreach ($items as $guide)
+                                        <li>
+                                            <a href="{{ $page->guidePath($guide->slug) }}" class="{{ $row }} py-1.5 text-base leading-snug text-pretty text-text-secondary hover:text-text">{{ $guide->title }}</a>
+                                        </li>
+                                    @endforeach
+                                </ul>
+                            @endif
+                        </div>
                     @endforeach
-                </ul>
-                {{-- At the foot of the column, so a blog card taller than the
-                     topics leaves the gap in the middle of the guides rather
-                     than under them. --}}
-                <a href="{{ $page->route('guides') }}" class="mt-auto flex items-center gap-2 border-t border-border-subtle pt-5 text-base font-medium text-text no-underline hover:text-text hover:underline">
+                </div>
+
+                {{-- At the foot of the column, so a comparisons column taller
+                     than the guides leaves the gap above this link rather than
+                     under it. --}}
+                <a href="{{ $page->route('guides') }}" class="{{ $footLink }} mt-auto">
                     {{ $resourcesMenu['guides']['all'] }}
-                    @include('_partials.icon', ['name' => 'arrow-right', 'size' => 15])
+                    @include('_partials.icon', ['name' => 'arrow-right', 'size' => 16])
                 </a>
             </section>
 
             {{-- Beside the guides when the panel has room, under them when it
                  has not, as the docs menu's card is. --}}
-            <aside class="flex min-w-0 flex-[1_1_340px] flex-col gap-4 border-border bg-surface-subtle p-6 max-lg:border-t lg:border-l">
-                <div class="flex flex-col rounded-lg border border-border bg-canvas shadow-panel">
-                    <a href="{{ $page->route('blog') }}" class="flex flex-col gap-3 rounded-t-lg p-5 pb-4 text-text no-underline hover:bg-hover hover:text-text hover:no-underline">
-                        <span class="flex items-center gap-3">
-                            <span class="grid size-10 flex-none place-items-center rounded-md {{ $blogTile }}">
-                                @include('_partials.icon', ['name' => $resourcesMenu['blog']['icon'], 'size' => 18])
-                            </span>
-                            <span class="text-lede-sm font-semibold tracking-[-0.02em]">{{ $resourcesMenu['blog']['title'] }}</span>
-                            <span class="ml-auto text-text-muted">
-                                @include('_partials.icon', ['name' => 'arrow-right', 'size' => 16])
-                            </span>
-                        </span>
-                        <span class="text-base leading-relaxed text-pretty text-text-secondary">{{ $resourcesMenu['blog']['body'] }}</span>
-                    </a>
-                    <div class="mx-5 flex flex-col gap-0.5 border-t border-border-subtle pt-1 pb-3">
-                        <span class="{{ $label }} pt-2 pb-1">{{ $resourcesMenu['blog']['latest'] }}</span>
-                        @foreach ($latestPosts as $latest)
-                            <a href="{{ $page->postPath($latest->slug) }}" class="{{ $itemLink }}">
-                                <span class="text-base leading-snug font-medium text-pretty">{{ $latest->title }}</span>
-                                <time datetime="{{ $latest->isoDate() }}" class="font-mono text-mono text-text-muted">{{ $latest->isoDate() }}</time>
+            <aside class="flex min-w-0 flex-[1_1_300px] flex-col border-border bg-surface-subtle px-6 pt-7 pb-6 max-lg:border-t sm:px-7 sm:pt-8 lg:border-l">
+                <div class="flex items-center gap-3">
+                    <span class="{{ $tile }} bg-canvas">
+                        @include('_partials.icon', ['name' => $resourcesMenu['comparisons']['icon'], 'size' => 16])
+                    </span>
+                    <span class="flex-1 text-lede-sm font-semibold text-text">{{ $resourcesMenu['comparisons']['title'] }}</span>
+                </div>
+                <p class="mt-3 text-base leading-relaxed text-pretty text-text-muted">{{ $resourcesMenu['comparisons']['body'] }}</p>
+                <div class="my-5 h-px bg-border"></div>
+                <span class="{{ $label }}">{{ $resourcesMenu['comparisons']['label'] }}</span>
+                <ul class="m-0 mt-2 flex list-none flex-col gap-0.5 p-0">
+                    @foreach ($comparisons as $key)
+                        <li>
+                            <a href="{{ $page->route($key) }}" class="{{ $row }} min-h-10 justify-between text-body font-medium">
+                                {{ $page->t('meta.breadcrumb.' . $key) }}
+                                <span class="flex text-text-muted">
+                                    @include('_partials.icon', ['name' => 'chevron-right', 'size' => 16])
+                                </span>
                             </a>
-                        @endforeach
-                    </div>
-                </div>
-
-                <div class="flex flex-col rounded-lg border border-border bg-canvas shadow-panel">
-                    <div class="flex flex-col gap-3 p-5 pb-4">
-                        <span class="flex items-center gap-3">
-                            <span class="grid size-10 flex-none place-items-center rounded-md {{ $comparisonsTile }}">
-                                @include('_partials.icon', ['name' => $resourcesMenu['comparisons']['icon'], 'size' => 18])
-                            </span>
-                            <span class="text-lede-sm font-semibold tracking-[-0.02em]">{{ $resourcesMenu['comparisons']['title'] }}</span>
-                        </span>
-                        <span class="text-base leading-relaxed text-pretty text-text-secondary">{{ $resourcesMenu['comparisons']['body'] }}</span>
-                    </div>
-                    {{-- One row of small links, as the docs menu's quick links,
-                         so the card stays about as tall as the design's and
-                         the guides beside it are not left with a gap. --}}
-                    <div class="mx-5 flex flex-wrap gap-2 border-t border-border-subtle pt-4 pb-5">
-                        @foreach ($comparisons as $key)
-                            <a href="{{ $page->route($key) }}" class="flex items-center rounded-md border border-border bg-canvas px-2.5 py-1.25 text-base font-medium text-text no-underline shadow-panel hover:border-border-strong hover:bg-hover hover:text-text hover:no-underline">{{ $page->t('meta.breadcrumb.' . $key) }}</a>
-                        @endforeach
-                    </div>
-                </div>
+                        </li>
+                    @endforeach
+                </ul>
             </aside>
         </div>
     </div>

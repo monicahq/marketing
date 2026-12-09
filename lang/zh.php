@@ -839,16 +839,11 @@ return [
                 ],
                 'all' => "查看全部指南",
             ],
-            'blog' => [
-                'icon' => 'note',
-                'title' => "博客",
-                'body' => "关于打造 Monica 的记录，以及我们一路上的收获。",
-                'latest' => "最新文章",
-            ],
             'comparisons' => [
                 'icon' => 'layers',
                 'title' => "对比",
                 'body' => "找到适合你需求的软件。",
+                'label' => "对比 Monica",
             ],
         ],
     ],
