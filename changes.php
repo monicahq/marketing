@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 13:55', 'summary' => 'Gave every guide its illustration beside the headline: two pandas at their garden desk by day, and at a signpost between a personal CRM and a traditional one by night.', 'pages' => ['all']],
     ['at' => '2026-12-09 13:26', 'summary' => 'Published the tenth guide, Why you should own your personal data, in every language, and pointed Privacy & data ownership in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],
     ['at' => '2026-12-09 13:11', 'summary' => 'Published the ninth guide, How to connect Claude to your personal data, in every language, and pointed AI & personal memory in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
     ['at' => '2026-12-09 12:52', 'summary' => 'Published the eighth guide, How to give ChatGPT a persistent memory, in every language, and pointed AI & personal memory in the Resources menu at it, the first guide of that topic.', 'pages' => ['all']],
