@@ -536,6 +536,265 @@ $guideSettings = [
     },
 
     /**
+     * The body as the Guide Article design draws it, from nothing but the
+     * Markdown every guide already has, so a guide's author writes plain
+     * Markdown and its Markdown copy stays plain. _layouts/guide.blade.php
+     * calls it and gets the introduction, the sections and their contents.
+     *
+     * Every h2 opens a section. "3. Make reaching out a small action" has its
+     * number drawn apart from its words. The rest is recognised by shape, the
+     * same way in every language:
+     *
+     *   - the section whose heading names Monica is the "In Monica" band, and
+     *     its h3 are numbered steps;
+     *   - a section whose h3 all end in a question mark is the FAQ, each
+     *     question a native <details>, the first one open;
+     *   - the list in the section just before the FAQ is the checklist, each
+     *     item a checkbox;
+     *   - the section just after the FAQ is the closing, drawn larger;
+     *   - a blockquote opening on bold words ("**Try this:**") is a tip, any
+     *     other is a message somebody might send;
+     *   - three or more paragraphs in a row opening on bold words ("**Keeping
+     *     score.** Friendships are not...") are a numbered list of points.
+     *
+     * `$marks` holds the HTML of the icons and the mark, rendered by the
+     * layout through the icon partial, which a closure here cannot include.
+     */
+    'guideSections' => function ($guide, array $marks) {
+        $previous = libxml_use_internal_errors(true);
+        $doc = new DOMDocument();
+        $doc->loadHTML(
+            '<?xml encoding="utf-8"?><div>' . $guide->bodyHtml() . '</div>',
+            LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD,
+        );
+        libxml_clear_errors();
+        libxml_use_internal_errors($previous);
+
+        $root = $doc->getElementsByTagName('div')->item(0);
+        $text = fn (DOMNode $node) => trim(preg_replace('/\s+/u', ' ', $node->textContent));
+        $html = fn (DOMNode $node) => $doc->saveHTML($node);
+        $inner = function (DOMNode $node) use ($html) {
+            $out = '';
+            foreach ($node->childNodes as $child) {
+                $out .= $html($child);
+            }
+
+            return $out;
+        };
+
+        // Whether a paragraph opens on bold words: a tip, or one of a run of points.
+        $opensBold = function (DOMNode $node) {
+            if (! $node instanceof DOMElement || $node->nodeName !== 'p') {
+                return false;
+            }
+            foreach ($node->childNodes as $child) {
+                if ($child instanceof DOMText && trim($child->textContent) === '') {
+                    continue;
+                }
+
+                return $child instanceof DOMElement && $child->nodeName === 'strong';
+            }
+
+            return false;
+        };
+
+        // Headings slug to nothing in Chinese and collide in Russian, so a
+        // repeated or empty id is numbered rather than shared.
+        $used = [];
+        $id = function (string $heading) use (&$used) {
+            $slug = Illuminate\Support\Str::slug($heading) ?: 'section';
+            $used[$slug] = ($used[$slug] ?? 0) + 1;
+
+            return $used[$slug] > 1 || $slug === 'section' ? "{$slug}-{$used[$slug]}" : $slug;
+        };
+
+        // The top-level elements, cut at each h2.
+        $intro = [];
+        $sections = [];
+        foreach (iterator_to_array($root->childNodes) as $node) {
+            if (! $node instanceof DOMElement) {
+                continue;
+            }
+            if ($node->nodeName === 'h2') {
+                $sections[] = ['heading' => $node, 'nodes' => []];
+            } elseif ($sections) {
+                $sections[count($sections) - 1]['nodes'][] = $node;
+            } else {
+                $intro[] = $node;
+            }
+        }
+
+        // A run of nodes, with its tips, messages, tables and points redrawn.
+        $render = function (array $nodes) use ($html, $inner, $opensBold, $marks) {
+            $out = '';
+            for ($i = 0, $n = count($nodes); $i < $n; $i++) {
+                $node = $nodes[$i];
+
+                $run = 0;
+                while ($i + $run < $n && $opensBold($nodes[$i + $run])) {
+                    $run++;
+                }
+                if ($run >= 3) {
+                    $out .= '<ol class="mn-guide-points">';
+                    for ($k = 0; $k < $run; $k++) {
+                        $number = str_pad((string) ($k + 1), 2, '0', STR_PAD_LEFT);
+                        $out .= "<li><span class=\"mn-guide-points-number\" aria-hidden=\"true\">{$number}</span><p>" . $inner($nodes[$i + $k]) . '</p></li>';
+                    }
+                    $out .= '</ol>';
+                    $i += $run - 1;
+
+                    continue;
+                }
+
+                if ($node->nodeName === 'blockquote') {
+                    $first = null;
+                    foreach ($node->childNodes as $child) {
+                        if ($child instanceof DOMElement) {
+                            $first = $child;
+                            break;
+                        }
+                    }
+                    $out .= $first && $opensBold($first)
+                        ? '<aside class="mn-guide-tip"><span class="mn-guide-tip-icon">' . $marks['tip'] . '</span><div>' . $inner($node) . '</div></aside>'
+                        : '<div class="mn-guide-message"><blockquote>' . $inner($node) . '</blockquote></div>';
+
+                    continue;
+                }
+
+                if ($node->nodeName === 'table') {
+                    $out .= '<div class="mn-guide-table">' . $html($node) . '</div>';
+
+                    continue;
+                }
+
+                $out .= $html($node);
+            }
+
+            return $out;
+        };
+
+        // The nodes of a section split at its h3: what comes before the
+        // first one, then each h3 with what follows it.
+        $byH3 = function (array $nodes) {
+            $lead = [];
+            $parts = [];
+            foreach ($nodes as $node) {
+                if ($node->nodeName === 'h3') {
+                    $parts[] = ['heading' => $node, 'nodes' => []];
+                } elseif ($parts) {
+                    $parts[count($parts) - 1]['nodes'][] = $node;
+                } else {
+                    $lead[] = $node;
+                }
+            }
+
+            return [$lead, $parts];
+        };
+
+        $monica = null;
+        $faq = null;
+        foreach ($sections as $s => $section) {
+            [, $parts] = $byH3($section['nodes']);
+            if ($monica === null && str_contains($text($section['heading']), 'Monica')) {
+                $monica = $s;
+            } elseif ($faq === null && count($parts) >= 2 && collect($parts)->every(
+                fn ($part) => preg_match('/[?？]$/u', $text($part['heading'])),
+            )) {
+                $faq = $s;
+            }
+        }
+
+        $checklistTotal = 0;
+        $contents = [];
+        $body = '';
+        foreach ($sections as $s => $section) {
+            $heading = $text($section['heading']);
+            $number = preg_match('/^(\d+)\.\s+(.*)$/u', $heading, $match) ? $match[1] : null;
+            $label = $number ? $match[2] : $heading;
+            $anchor = $id($heading);
+            $contents[] = ['id' => $anchor, 'number' => $number, 'label' => $label];
+
+            $title = preg_replace('/^\s*\d+\.\s+/u', '', $inner($section['heading']));
+            $h2 = "<h2 id=\"{$anchor}\">"
+                . ($number ? "<span class=\"mn-guide-number\">{$number}.</span> " : '')
+                . $title . '</h2>';
+
+            [$lead, $parts] = $byH3($section['nodes']);
+            $h3 = fn (DOMNode $node) => '<h3 id="' . $id($text($node)) . '">' . $inner($node) . '</h3>';
+
+            if ($s === $monica) {
+                $body .= '<section class="mn-guide-section mn-guide-monica">'
+                    . '<p class="mn-guide-eyebrow">' . $marks['monica'] . '<span>' . e($guide->t('guide.inMonica')) . '</span></p>'
+                    . $h2 . $render($lead) . '<ol class="mn-guide-steps">';
+                foreach ($parts as $part) {
+                    $body .= '<li>' . $h3($part['heading']) . $render($part['nodes']) . '</li>';
+                }
+                $body .= '</ol></section>';
+
+                continue;
+            }
+
+            if ($s === $faq) {
+                $body .= '<section class="mn-guide-section mn-guide-faq">' . $h2 . $render($lead) . '<div class="mn-guide-faq-list">';
+                foreach ($parts as $p => $part) {
+                    $body .= '<details' . ($p === 0 ? ' open' : '') . '><summary>' . $h3($part['heading'])
+                        . '<span class="mn-guide-faq-chevron">' . $marks['chevron'] . '</span></summary>'
+                        . '<div class="mn-guide-faq-answer">' . $render($part['nodes']) . '</div></details>';
+                }
+                $body .= '</div></section>';
+
+                continue;
+            }
+
+            $nodes = $section['nodes'];
+            $kind = '';
+            if ($faq !== null && $s === $faq - 1) {
+                $list = null;
+                foreach ($nodes as $k => $node) {
+                    if ($node->nodeName === 'ul') {
+                        $list = $k;
+                    }
+                }
+                if ($list !== null) {
+                    $items = '';
+                    foreach ($nodes[$list]->childNodes as $item) {
+                        if ($item instanceof DOMElement && $item->nodeName === 'li') {
+                            $checklistTotal++;
+                            $items .= '<li><label><input type="checkbox"><span>' . $inner($item) . '</span></label></li>';
+                        }
+                    }
+                    $before = $render(array_slice($nodes, 0, $list));
+                    $after = $render(array_slice($nodes, $list + 1));
+                    $count = e($guide->t('guide.checklist.done', [':done' => 0, ':total' => $checklistTotal]));
+                    $body .= '<section class="mn-guide-section">' . $h2 . $before
+                        . '<div class="mn-guide-checklist" data-checklist>'
+                        . '<p class="mn-guide-checklist-head"><span>' . e($guide->t('guide.checklist.title')) . '</span>'
+                        . '<span class="js-only" data-checklist-count aria-live="polite">' . $count . '</span></p>'
+                        . "<ul>{$items}</ul></div>" . $after . '</section>';
+
+                    continue;
+                }
+            }
+            if ($faq !== null && $s === $faq + 1) {
+                $kind = ' mn-guide-end';
+            }
+
+            $body .= "<section class=\"mn-guide-section{$kind}\">" . $h2 . $render($nodes) . '</section>';
+        }
+
+        if ($intro && $intro[0]->nodeName === 'p') {
+            $intro[0]->setAttribute('class', 'mn-guide-lede');
+        }
+
+        return [
+            'intro' => $render($intro),
+            'body' => $body,
+            'contents' => $contents,
+            'checklistTotal' => $checklistTotal,
+        ];
+    },
+
+    /**
      * Fails the build on a guide missing what its page, its card and the
      * Resources menu need, naming the file, rather than rendering half a page.
      * The layout calls it first.

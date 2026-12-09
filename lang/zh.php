@@ -6958,5 +6958,20 @@ return [
         ],
 
         'tryMonica' => "Monica 是一个私密的地方，帮你记住生活中的人、他们告诉你的事，以及那些重要的时刻。你可以自己托管，也可以交给我们来运行。",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "在 Monica 中",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "还剩 :count 分钟",
+        'finished' => "已读完",
+        'progress' => ":count%",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "你的清单",
+            'done' => "已完成 :done / :total",
+        ],
     ],
 ];

@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 00:11', 'summary' => 'Redrew every guide after the Guide Article design: a larger header with room for an illustration, the contents beside the guide following the section being read, reading progress, the Monica section on a band of its own with numbered steps, tips as cards, a FAQ that opens question by question and a checklist you can tick.', 'pages' => ['guides']],
     ['at' => '2026-12-08 23:30', 'summary' => 'Published the fourth guide, How to create a home inventory, in every language, the first under Home and possessions, which the Resources menu and the guides page now list.', 'pages' => ['all']],
     ['at' => '2026-12-08 23:17', 'summary' => 'Published the third guide, How to organize your personal contacts, in every language, listed it on the guides page and linked it from the birthdays guide.', 'pages' => ['guides']],
     ['at' => '2026-12-08 21:28', 'summary' => 'Added a guides page listing every guide by topic, linked from Guides and Browse all guides in the Resources menu.', 'pages' => ['guides']],

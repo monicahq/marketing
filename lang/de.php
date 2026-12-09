@@ -6930,5 +6930,20 @@ return [
         ],
 
         'tryMonica' => "Monica ist ein privater Ort, um sich an die Menschen in Ihrem Leben zu erinnern, an das, was sie Ihnen erzählen, und an die Momente, die zählen. Hosten Sie es selbst, oder lassen Sie uns das übernehmen.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "In Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "noch :count Min.",
+        'finished' => "Abgeschlossen",
+        'progress' => ":count %",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Ihre Checkliste",
+            'done' => ":done von :total erledigt",
+        ],
     ],
 ];

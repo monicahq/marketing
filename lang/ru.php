@@ -6954,5 +6954,20 @@ return [
         ],
 
         'tryMonica' => "Monica помогает помнить о людях в вашей жизни, о том, что они вам рассказывают, и о важных моментах. Разместите её у себя или доверьте это нам.",
+
+        // Above the section of a guide that shows how to do it in Monica.
+        'inMonica' => "В Monica",
+
+        // Beside the guide, how much of it is left to read, and how far in
+        // the reader is (`:count` is a percentage).
+        'minutesLeft' => "Осталось: :count мин",
+        'finished' => "Дочитано",
+        'progress' => ":count %",
+
+        // The checklist near the end of a guide, whose items are checkboxes.
+        'checklist' => [
+            'title' => "Ваш чек-лист",
+            'done' => "Отмечено: :done из :total",
+        ],
     ],
 ];

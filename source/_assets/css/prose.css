@@ -276,3 +276,473 @@
 .mn-prose-feature ol figure {
   margin: var(--space-4) 0 0;
 }
+
+/* ---------------------------------------------------------------------------
+   Guides (`.mn-prose-guide`), as the Guide Article design draws them.
+
+   The Markdown is the same plain Markdown as a post's. `guideSections()` in
+   config.php cuts it into sections and gives the few shapes a guide repeats
+   (a tip, a message, the "In Monica" steps, the FAQ, the checklist, a run of
+   points) a class of their own, which is what the rules below hang on.
+   --------------------------------------------------------------------------- */
+
+.mn-prose-guide {
+  max-width: none;
+  font-size: var(--text-copy-lg);
+  line-height: 1.75;
+}
+
+.mn-prose-guide p {
+  margin: 0 0 var(--space-6);
+}
+
+/* The first paragraph is the lede, larger and a shade darker. */
+.mn-prose-guide .mn-guide-lede {
+  font-size: var(--text-lede-hero);
+  line-height: 1.6;
+  color: var(--color-text-soft);
+}
+
+.mn-prose-guide .mn-guide-section {
+  padding-top: 72px;
+}
+
+/* The 72px above the next section is the whole gap, as the design has it. */
+.mn-prose-guide .mn-guide-section > :last-child,
+.mn-prose-guide > :last-child {
+  margin-bottom: 0;
+}
+
+.mn-prose-guide h2 {
+  margin: 0 0 var(--space-5);
+  font-size: var(--text-display-sm);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  scroll-margin-top: var(--space-6);
+}
+
+.mn-prose-guide .mn-guide-number {
+  color: var(--color-text-muted);
+}
+
+.mn-prose-guide h3 {
+  margin: var(--space-10) 0 var(--space-3);
+  font-size: var(--text-xl);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  scroll-margin-top: var(--space-6);
+}
+
+.mn-prose-guide strong {
+  font-weight: 600;
+  color: var(--color-text-soft);
+}
+
+/* A table is a bordered card, its header row on the subtle surface. It still
+   scrolls sideways inside its own box on a phone. */
+.mn-prose-guide .mn-guide-table {
+  margin: 0 0 var(--space-8);
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-panel);
+}
+
+.mn-prose-guide .mn-guide-table table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  font-size: var(--text-copy);
+  line-height: 1.55;
+}
+
+.mn-prose-guide .mn-guide-table th,
+.mn-prose-guide .mn-guide-table td {
+  min-width: 10rem;
+  padding: var(--space-4) var(--space-5);
+  border: 0;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.mn-prose-guide .mn-guide-table th {
+  padding-block: var(--space-3);
+  border-top: 0;
+  background: var(--color-surface-subtle);
+  font-size: var(--text-small);
+}
+
+.mn-prose-guide .mn-guide-table td:first-child {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+/* A tip: a card with a small glyph in its own tile. */
+.mn-prose-guide .mn-guide-tip {
+  display: flex;
+  gap: var(--space-4);
+  margin: var(--space-8) 0;
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-subtle);
+  line-height: 1.65;
+  color: var(--color-text-soft);
+}
+
+.mn-prose-guide .mn-guide-tip-icon {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-canvas);
+  color: var(--color-text);
+}
+
+.mn-prose-guide .mn-guide-tip p:last-child {
+  margin: 0;
+}
+
+.mn-prose-guide .mn-guide-tip strong {
+  color: var(--color-text);
+}
+
+/* A message somebody might send, drawn as the bubble it would be. */
+.mn-prose-guide .mn-guide-message {
+  display: flex;
+  justify-content: flex-end;
+  margin: var(--space-8) 0;
+  padding: var(--space-8);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-subtle);
+}
+
+.mn-prose-guide .mn-guide-message blockquote {
+  max-width: 520px;
+  margin: 0;
+  padding: var(--space-4) 18px;
+  border: 0;
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-xs) var(--radius-lg);
+  background: var(--color-primary);
+  font-size: var(--text-xl);
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: var(--color-on-primary);
+}
+
+.mn-prose-guide .mn-guide-message p {
+  margin: 0;
+}
+
+/* A run of points ("Keeping score." and its sentence), numbered 01, 02... with
+   a hairline between them. */
+.mn-prose-guide .mn-guide-points {
+  margin: 0 0 var(--space-6);
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.mn-prose-guide .mn-guide-points li {
+  display: flex;
+  gap: var(--space-5);
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mn-prose-guide .mn-guide-points li::before {
+  content: none;
+}
+
+.mn-prose-guide .mn-guide-points-number {
+  flex: none;
+  width: 28px;
+  padding-top: 3px;
+  font-size: var(--text-small);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.mn-prose-guide .mn-guide-points p {
+  margin: 0;
+  font-size: var(--text-lede-sm);
+  line-height: 1.7;
+}
+
+.mn-prose-guide .mn-guide-points strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: var(--text-copy-lg);
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+/* "In Monica": a band on the subtle surface, as wide as the window, behind the
+   one section that shows how to do it in the product. The band is drawn past
+   the column by a pseudo-element; the guide's wrapper clips what would
+   otherwise widen the page. */
+.mn-prose-guide .mn-guide-monica {
+  position: relative;
+  isolation: isolate;
+  margin-top: 72px;
+  padding: 64px 0;
+}
+
+.mn-prose-guide .mn-guide-monica::before {
+  content: "";
+  position: absolute;
+  inset: 0 -100vmax;
+  z-index: -1;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
+}
+
+.mn-prose-guide .mn-guide-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.mn-prose-guide .mn-guide-eyebrow img {
+  width: 22px;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+/* Its steps, each an h3 in a numbered circle, a thread running down to the
+   next one. */
+.mn-prose-guide .mn-guide-steps {
+  margin: var(--space-10) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.mn-prose-guide .mn-guide-steps > li {
+  position: relative;
+  counter-increment: step;
+  padding: 0 0 var(--space-12) 44px;
+}
+
+.mn-prose-guide .mn-guide-steps > li:last-child {
+  padding-bottom: 0;
+}
+
+.mn-prose-guide .mn-guide-steps > li::before {
+  content: counter(step);
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  font-size: var(--text-small);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-on-primary);
+}
+
+.mn-prose-guide .mn-guide-steps > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 30px;
+  bottom: 0;
+  left: 13px;
+  width: 1px;
+  background: var(--color-border-strong);
+}
+
+.mn-prose-guide .mn-guide-steps h3 {
+  margin: 2px 0 14px;
+  font-size: var(--text-lede);
+}
+
+.mn-prose-guide .mn-guide-steps > li > :last-child {
+  margin-bottom: 0;
+}
+
+/* A screenshot in a guide floats a little off the page, as the design draws
+   it, by the owner's decision. */
+.mn-prose-guide figure {
+  margin: 0 0 var(--space-6);
+}
+
+.mn-prose-guide figure img {
+  background: var(--color-canvas);
+  box-shadow: var(--shadow-pop);
+}
+
+.mn-prose-guide figcaption {
+  margin-top: var(--space-1);
+}
+
+/* The FAQ: native <details>, each question a full-width row with a chevron
+   that turns when it opens. */
+.mn-prose-guide .mn-guide-faq-list {
+  border-top: 1px solid var(--color-border);
+}
+
+.mn-prose-guide .mn-guide-faq-list details {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mn-prose-guide .mn-guide-faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-5) 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.mn-prose-guide .mn-guide-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.mn-prose-guide .mn-guide-faq-list summary:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+.mn-prose-guide .mn-guide-faq-list h3 {
+  margin: 0;
+  font-size: var(--text-copy-lg);
+  letter-spacing: -0.01em;
+}
+
+.mn-prose-guide .mn-guide-faq-chevron {
+  flex: none;
+  display: flex;
+  color: var(--color-text-muted);
+  transition: transform 170ms var(--ease-standard);
+}
+
+.mn-prose-guide .mn-guide-faq-list details[open] .mn-guide-faq-chevron {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mn-prose-guide .mn-guide-faq-chevron {
+    transition: none;
+  }
+}
+
+.mn-prose-guide .mn-guide-faq-answer {
+  padding: 0 var(--space-10) var(--space-6) 0;
+  font-size: var(--text-lede-sm);
+}
+
+.mn-prose-guide .mn-guide-faq-answer > :last-child {
+  margin-bottom: 0;
+}
+
+/* The checklist: a card of checkboxes, with how many are ticked in its head. */
+.mn-prose-guide .mn-guide-checklist {
+  margin: 0 0 var(--space-8);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-canvas);
+  box-shadow: var(--shadow-panel);
+}
+
+.mn-prose-guide .mn-guide-checklist-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 14px var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+.mn-prose-guide .mn-guide-checklist-head span:last-child {
+  font-size: var(--text-small);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.mn-prose-guide .mn-guide-checklist ul {
+  margin: 0;
+  gap: 0;
+}
+
+.mn-prose-guide .mn-guide-checklist li {
+  padding: 0;
+}
+
+.mn-prose-guide .mn-guide-checklist li + li {
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.mn-prose-guide .mn-guide-checklist li::before {
+  content: none;
+}
+
+.mn-prose-guide .mn-guide-checklist label {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px var(--space-5);
+  cursor: pointer;
+  font-size: var(--text-lede-sm);
+  line-height: 1.5;
+  color: var(--color-text-soft);
+  transition: background-color 150ms var(--ease-standard);
+}
+
+.mn-prose-guide .mn-guide-checklist label:hover {
+  background: var(--color-hover);
+}
+
+.mn-prose-guide .mn-guide-checklist input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--color-primary);
+}
+
+.mn-prose-guide .mn-guide-checklist label:has(input:checked) span {
+  color: var(--color-text-muted);
+}
+
+/* The closing, a size up from the sections before it. */
+.mn-prose-guide .mn-guide-end {
+  padding-top: 88px;
+}
+
+.mn-prose-guide .mn-guide-end h2 {
+  margin-bottom: var(--space-6);
+  font-size: var(--text-display-lg);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.mn-prose-guide .mn-guide-end p {
+  font-size: var(--text-lede);
+  line-height: 1.7;
+  color: var(--color-text-soft);
+}
