@@ -1,6 +1,6 @@
 # Monica SEO sheets for zh
 
-These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1600,6 +1600,101 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 
+## /zh/guides/how-to-build-a-personal-knowledge-base/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-build-a-personal-knowledge-base/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-build-a-personal-knowledge-base/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何建立个人知识库：Monica 指南 |
+| Meta description | 学会整理个人笔记、把有用的信息串联起来，建立一个你真正能长期维护、并在日常生活中用得上的知识库。 |
+| H1 | 如何建立个人知识库 |
+| OG title | 如何建立个人知识库 |
+| OG description | 学会整理个人笔记、把有用的信息串联起来，建立一个你真正能长期维护、并在日常生活中用得上的知识库。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-build-a-personal-knowledge-base-zh.jpg?v=564d2868 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何建立个人知识库 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/how-to-connect-claude-to-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-connect-claude-to-your-personal-data/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-connect-claude-to-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何把 Claude 连接到你的个人数据：Monica 指南 |
+| Meta description | 了解如何通过 MCP 把 Claude 连接到你的联系人、备注、回忆和其他个人信息，附有实用示例，以及如何掌控自己数据的建议。 |
+| H1 | 如何把 Claude 连接到你的个人数据 |
+| OG title | 如何把 Claude 连接到你的个人数据 |
+| OG description | 了解如何通过 MCP 把 Claude 连接到你的联系人、备注、回忆和其他个人信息，附有实用示例，以及如何掌控自己数据的建议。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-connect-claude-to-your-personal-data-zh.jpg?v=9de666f9 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何把 Claude 连接到你的个人数据 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/how-to-create-a-home-inventory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-create-a-home-inventory/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-create-a-home-inventory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何建立家庭物品清单：Monica 指南 |
+| Meta description | 学会建立一份实用的家庭物品清单，记录你的物品，整理收据和照片，并让这些记录保持最新。 |
+| H1 | 如何建立家庭物品清单 |
+| OG title | 如何建立家庭物品清单 |
+| OG description | 学会建立一份实用的家庭物品清单，记录你的物品，整理收据和照片，并让这些记录保持最新。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-create-a-home-inventory-zh.jpg?v=077086ff (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何建立家庭物品清单 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/how-to-document-your-life/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-document-your-life/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-document-your-life/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何记录你的生活，又不让它变成一份全职工作：Monica 指南 |
+| Meta description | 学会用切实可行、能长期坚持的方式记录你的生活，从日常的回忆和人际关系，到重要事件、物品和个人知识。 |
+| H1 | 如何记录你的生活，又不让它变成一份全职工作 |
+| OG title | 如何记录你的生活，又不让它变成一份全职工作 |
+| OG description | 学会用切实可行、能长期坚持的方式记录你的生活，从日常的回忆和人际关系，到重要事件、物品和个人知识。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-document-your-life-zh.jpg?v=928e43f1 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何记录你的生活，又不让它变成一份全职工作 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/how-to-give-chatgpt-a-persistent-memory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-give-chatgpt-a-persistent-memory/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-give-chatgpt-a-persistent-memory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何给 ChatGPT 一份持久的记忆：Monica 指南 |
+| Meta description | 了解 ChatGPT 如何记住信息，如何建立一份不随单次对话消失的个人记忆，以及如何把它连接到你自己的数据。 |
+| H1 | 如何给 ChatGPT 一份持久的记忆 |
+| OG title | 如何给 ChatGPT 一份持久的记忆 |
+| OG description | 了解 ChatGPT 如何记住信息，如何建立一份不随单次对话消失的个人记忆，以及如何把它连接到你自己的数据。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-give-chatgpt-a-persistent-memory-zh.jpg?v=1a5314d6 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何给 ChatGPT 一份持久的记忆 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/guides/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1619,6 +1714,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/guides/how-to-organize-your-personal-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/how-to-organize-your-personal-contacts/ |
+| Canonical | https://www.monicahq.com/zh/guides/how-to-organize-your-personal-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 如何整理你的个人联系人：Monica 指南 |
+| Meta description | 学会整理个人联系人、清理重复条目、记住重要细节，并建立一套你真正能长期维护的联系人系统。 |
+| H1 | 如何整理你的个人联系人 |
+| OG title | 如何整理你的个人联系人 |
+| OG description | 学会整理个人联系人、清理重复条目、记住重要细节，并建立一套你真正能长期维护的联系人系统。 |
+| OG image | https://www.monicahq.com/og/guide-how-to-organize-your-personal-contacts-zh.jpg?v=4afd7102 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 如何整理你的个人联系人 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/guides/how-to-remember-birthdays-and-anniversaries/
 
 | Field | Content |
@@ -1634,6 +1748,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-zh.jpg?v=cb9fbede (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | 如何记住生日和纪念日 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/personal-crm-vs-traditional-crm/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/personal-crm-vs-traditional-crm/ |
+| Canonical | https://www.monicahq.com/zh/guides/personal-crm-vs-traditional-crm/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 个人 CRM 与传统 CRM：区别在哪里？：Monica 指南 |
+| Meta description | 了解个人 CRM 与传统 CRM 的区别，比较它们的功能和工作方式，选出适合你管理人际关系的方法。 |
+| H1 | 个人 CRM 与传统 CRM：区别在哪里？ |
+| OG title | 个人 CRM 与传统 CRM：区别在哪里？ |
+| OG description | 了解个人 CRM 与传统 CRM 的区别，比较它们的功能和工作方式，选出适合你管理人际关系的方法。 |
+| OG image | https://www.monicahq.com/og/guide-personal-crm-vs-traditional-crm-zh.jpg?v=f551209e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 个人 CRM 与传统 CRM：区别在哪里？ |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/guides/why-you-should-own-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/guides/why-you-should-own-your-personal-data/ |
+| Canonical | https://www.monicahq.com/zh/guides/why-you-should-own-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 为什么你应该拥有自己的个人数据：Monica 指南 |
+| Meta description | 了解拥有个人数据意味着什么，如何避免对软件提供商不必要的依赖，以及如何建立一套切实可行的系统，让你的信息长期都能取用。 |
+| H1 | 为什么你应该拥有自己的个人数据 |
+| OG title | 为什么你应该拥有自己的个人数据 |
+| OG description | 了解拥有个人数据意味着什么，如何避免对软件提供商不必要的依赖，以及如何建立一套切实可行的系统，让你的信息长期都能取用。 |
+| OG image | https://www.monicahq.com/og/guide-why-you-should-own-your-personal-data-zh.jpg?v=3ac3e6fd (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | 为什么你应该拥有自己的个人数据 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3136,25 +3288,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList |
 | Primary keyword | Monica 使用条款 |
 | Secondary keywords | Monica 服务条款 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
-
-## /zh/v3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/v3/ |
-| Canonical | https://www.monicahq.com/zh/v3/ |
-| Search intent | Understand the planned rebuild |
-| SEO title | Monica v3：为未来十年重新构建 |
-| Meta description | 了解 Monica v3 的重新构建：自定义记录、互联的日记、完整的 API 和更好的移动体验。开源，将于 2026 年底前推出。 |
-| H1 | Monica 正在为未来十年重新打造。 |
-| OG title | Monica v3：我们正在重建什么 |
-| OG description | 看看 Monica v3 带来什么：由你设计的记录、互联的日记、完整的 API 和更好的移动体验。依然开源。 |
-| OG image | https://www.monicahq.com/og/v3-zh.jpg?v=2529498c (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, WebPage, BreadcrumbList |
-| Primary keyword | Monica v3 |
-| Secondary keywords | Monica 重建, Monica 新功能 |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 

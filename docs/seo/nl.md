@@ -1,6 +1,6 @@
 # Monica SEO sheets for nl
 
-These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1524,6 +1524,101 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 
+## /nl/gidsen/how-to-build-a-personal-knowledge-base/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-build-a-personal-knowledge-base/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-build-a-personal-knowledge-base/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je een persoonlijke kennisbank opbouwt — een gids van Monica |
+| Meta description | Leer hoe je persoonlijke notities ordent, nuttige informatie met elkaar verbindt en een kennisbank opbouwt die je echt kunt bijhouden en in het dagelijks leven gebruikt. |
+| H1 | Hoe je een persoonlijke kennisbank opbouwt |
+| OG title | Hoe je een persoonlijke kennisbank opbouwt |
+| OG description | Leer hoe je persoonlijke notities ordent, nuttige informatie met elkaar verbindt en een kennisbank opbouwt die je echt kunt bijhouden en in het dagelijks leven gebruikt. |
+| OG image | https://www.monicahq.com/og/guide-how-to-build-a-personal-knowledge-base-nl.jpg?v=cd612171 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je een persoonlijke kennisbank opbouwt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/how-to-connect-claude-to-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-connect-claude-to-your-personal-data/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-connect-claude-to-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je Claude koppelt aan je persoonlijke gegevens — een gids van Monica |
+| Meta description | Leer hoe je Claude met MCP koppelt aan je contacten, notities, herinneringen en andere persoonlijke informatie, met praktische voorbeelden en tips om de controle over je gegevens te houden. |
+| H1 | Hoe je Claude koppelt aan je persoonlijke gegevens |
+| OG title | Hoe je Claude koppelt aan je persoonlijke gegevens |
+| OG description | Leer hoe je Claude met MCP koppelt aan je contacten, notities, herinneringen en andere persoonlijke informatie, met praktische voorbeelden en tips om de controle over je gegevens te houden. |
+| OG image | https://www.monicahq.com/og/guide-how-to-connect-claude-to-your-personal-data-nl.jpg?v=73393dcf (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je Claude koppelt aan je persoonlijke gegevens |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/how-to-create-a-home-inventory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-create-a-home-inventory/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-create-a-home-inventory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je een inventaris van je huis maakt — een gids van Monica |
+| Meta description | Leer hoe je een praktische inventaris van je huis maakt, je spullen vastlegt, bonnen en foto's ordent en je gegevens up-to-date houdt. |
+| H1 | Hoe je een inventaris van je huis maakt |
+| OG title | Hoe je een inventaris van je huis maakt |
+| OG description | Leer hoe je een praktische inventaris van je huis maakt, je spullen vastlegt, bonnen en foto's ordent en je gegevens up-to-date houdt. |
+| OG image | https://www.monicahq.com/og/guide-how-to-create-a-home-inventory-nl.jpg?v=d36d571d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je een inventaris van je huis maakt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/how-to-document-your-life/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-document-your-life/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-document-your-life/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je je leven vastlegt zonder er een volledige baan van te maken — een gids van Monica |
+| Meta description | Leer hoe je je leven op een praktische en vol te houden manier vastlegt, van alledaagse herinneringen en relaties tot belangrijke gebeurtenissen, bezittingen en persoonlijke kennis. |
+| H1 | Hoe je je leven vastlegt zonder er een volledige baan van te maken |
+| OG title | Hoe je je leven vastlegt zonder er een volledige baan van te maken |
+| OG description | Leer hoe je je leven op een praktische en vol te houden manier vastlegt, van alledaagse herinneringen en relaties tot belangrijke gebeurtenissen, bezittingen en persoonlijke kennis. |
+| OG image | https://www.monicahq.com/og/guide-how-to-document-your-life-nl.jpg?v=de40b480 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je je leven vastlegt zonder er een volledige baan van te maken |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/how-to-give-chatgpt-a-persistent-memory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-give-chatgpt-a-persistent-memory/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-give-chatgpt-a-persistent-memory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je ChatGPT een blijvend geheugen geeft — een gids van Monica |
+| Meta description | Ontdek hoe ChatGPT informatie onthoudt, hoe je een persoonlijk geheugen opbouwt dat losse gesprekken overleeft en hoe je het koppelt aan je eigen gegevens. |
+| H1 | Hoe je ChatGPT een blijvend geheugen geeft |
+| OG title | Hoe je ChatGPT een blijvend geheugen geeft |
+| OG description | Ontdek hoe ChatGPT informatie onthoudt, hoe je een persoonlijk geheugen opbouwt dat losse gesprekken overleeft en hoe je het koppelt aan je eigen gegevens. |
+| OG image | https://www.monicahq.com/og/guide-how-to-give-chatgpt-a-persistent-memory-nl.jpg?v=4c94b577 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je ChatGPT een blijvend geheugen geeft |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/gidsen/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1543,6 +1638,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /nl/gidsen/how-to-organize-your-personal-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/how-to-organize-your-personal-contacts/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/how-to-organize-your-personal-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Hoe je je persoonlijke contacten ordent — een gids van Monica |
+| Meta description | Leer hoe je je persoonlijke contacten ordent, dubbele vermeldingen opruimt, belangrijke details onthoudt en een contactsysteem opbouwt dat je echt kunt bijhouden. |
+| H1 | Hoe je je persoonlijke contacten ordent |
+| OG title | Hoe je je persoonlijke contacten ordent |
+| OG description | Leer hoe je je persoonlijke contacten ordent, dubbele vermeldingen opruimt, belangrijke details onthoudt en een contactsysteem opbouwt dat je echt kunt bijhouden. |
+| OG image | https://www.monicahq.com/og/guide-how-to-organize-your-personal-contacts-nl.jpg?v=c3a60162 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Hoe je je persoonlijke contacten ordent |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/gidsen/how-to-remember-birthdays-and-anniversaries/
 
 | Field | Content |
@@ -1558,6 +1672,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-nl.jpg?v=7eedba8d (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Hoe je verjaardagen en jubilea onthoudt |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/personal-crm-vs-traditional-crm/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/personal-crm-vs-traditional-crm/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/personal-crm-vs-traditional-crm/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Persoonlijke CRM versus traditionele CRM: wat is het verschil? — een gids van Monica |
+| Meta description | Ontdek de verschillen tussen een persoonlijke CRM en een traditionele CRM, vergelijk hun functies en werkwijzen en kies de beste manier om je relaties bij te houden. |
+| H1 | Persoonlijke CRM versus traditionele CRM: wat is het verschil? |
+| OG title | Persoonlijke CRM versus traditionele CRM: wat is het verschil? |
+| OG description | Ontdek de verschillen tussen een persoonlijke CRM en een traditionele CRM, vergelijk hun functies en werkwijzen en kies de beste manier om je relaties bij te houden. |
+| OG image | https://www.monicahq.com/og/guide-personal-crm-vs-traditional-crm-nl.jpg?v=4f0d1294 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Persoonlijke CRM versus traditionele CRM: wat is het verschil? |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/gidsen/why-you-should-own-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/gidsen/why-you-should-own-your-personal-data/ |
+| Canonical | https://www.monicahq.com/nl/gidsen/why-you-should-own-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Waarom je eigenaar moet zijn van je persoonlijke gegevens — een gids van Monica |
+| Meta description | Ontdek wat het betekent om eigenaar te zijn van je persoonlijke gegevens, hoe je onnodige afhankelijkheid van softwareleveranciers voorkomt en hoe je een praktisch systeem opzet om je informatie na verloop van tijd toegankelijk te houden. |
+| H1 | Waarom je eigenaar moet zijn van je persoonlijke gegevens |
+| OG title | Waarom je eigenaar moet zijn van je persoonlijke gegevens |
+| OG description | Ontdek wat het betekent om eigenaar te zijn van je persoonlijke gegevens, hoe je onnodige afhankelijkheid van softwareleveranciers voorkomt en hoe je een praktisch systeem opzet om je informatie na verloop van tijd toegankelijk te houden. |
+| OG image | https://www.monicahq.com/og/guide-why-you-should-own-your-personal-data-nl.jpg?v=366b0062 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Waarom je eigenaar moet zijn van je persoonlijke gegevens |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3041,25 +3193,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, AboutPage, BreadcrumbList |
 | Primary keyword | Monica team |
 | Secondary keywords | Monica makers, Monica bijdragers |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
-
-## /nl/v3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/v3/ |
-| Canonical | https://www.monicahq.com/nl/v3/ |
-| Search intent | Understand the planned rebuild |
-| SEO title | Monica v3: herbouwd voor de komende tien jaar |
-| Meta description | Ontdek de herbouw van Monica v3: eigen records, een verbonden dagboek, een complete API en een betere mobiele ervaring. Open source, verwacht voor eind 2026. |
-| H1 | Monica wordt herbouwd voor de komende tien jaar. |
-| OG title | Monica v3: wat we opnieuw bouwen |
-| OG description | Zie wat er komt in Monica v3: records die je zelf ontwerpt, een verbonden dagboek, een complete API en een betere mobiele ervaring. Nog steeds open source. |
-| OG image | https://www.monicahq.com/og/v3-nl.jpg?v=e3207227 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, WebPage, BreadcrumbList |
-| Primary keyword | Monica v3 |
-| Secondary keywords | Monica herbouw, Monica vernieuwingen |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 

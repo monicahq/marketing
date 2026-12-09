@@ -8,7 +8,7 @@
 --}}
 @php
     // Title and description are per page and per locale, so they are keyed by
-    // the route name: `meta.home.title`, `meta.v3.title`. A new page that
+    // the route name: `meta.home.title`, `meta.pricing.title`. A new page that
     // forgets its block fails the build here rather than shipping a blank head.
     //
     // A post is the exception: its title and description are the post's own, in

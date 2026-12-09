@@ -10,7 +10,6 @@ $english = [
     'personalData' => ['personal information management software', ['personal data management', 'personal organization app', 'personal database', 'digital life organizer', 'personal information manager'], ['personal knowledge management', 'open source personal information manager', 'self-hosted personal database', 'organize personal information', 'keep track of belongings', 'organize life information']],
     'aiMemory' => ['personal AI memory', ['persistent AI memory', 'shared memory for AI assistants'], ['open source AI memory', 'self-hosted AI memory', 'MCP personal memory']],
     'mcpServer' => ['Monica MCP server', ['personal data MCP server', 'personal CRM MCP server'], ['remote MCP server', 'MCP OAuth', 'self-hosted MCP server']],
-    'v3' => ['Monica v3', ['Monica rebuild', 'Monica roadmap'], ['Monica upcoming features']],
     'templates' => ['contact templates', ['custom contact fields', 'personal CRM templates'], ['contact sections', 'contact template versions']],
     'details' => ['personal contact management software', ['organize contact details', 'remember details about people'], ['contact notes', 'personal contact records']],
     'reminders' => ['birthday reminder app', ['personal follow-up reminders', 'recurring contact reminders'], ['email birthday reminders', 'remember to call friends']],
@@ -50,13 +49,12 @@ $english = [
 
 // Each line follows the route order below. These terms describe the existing
 // translated content; they do not add product claims to it.
-$keys = ['home', 'pricing', 'personalCrm', 'v3', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides'];
+$keys = ['home', 'pricing', 'personalCrm', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides'];
 $localized = [
     'fr' => <<<'TERMS'
 CRM personnel|base de données personnelle|CRM personnel open source
 tarifs Monica|CRM auto-hébergé gratuit|hébergement Monica
 qu’est-ce qu’un CRM personnel|guide du CRM personnel|CRM personnel ou carnet d’adresses
-Monica v3|refonte de Monica|nouveautés Monica
 modèles de contact|champs de contact personnalisés|modèles de CRM personnel
 gestion des contacts personnels|organiser ses contacts|notes sur les contacts
 rappels d’anniversaire|rappels de suivi personnel|rappels récurrents
@@ -100,7 +98,6 @@ TERMS,
 persönliches CRM|persönliche Datenbank|Open-Source-CRM
 Monica Preise|kostenloses selbst gehostetes CRM|Monica Hosting
 was ist ein persönliches CRM|persönliches CRM erklärt|CRM oder Adressbuch
-Monica v3|Monica Neuentwicklung|Monica Neuigkeiten
 Kontaktvorlagen|benutzerdefinierte Kontaktfelder|CRM-Vorlagen
 persönliche Kontaktverwaltung|Kontaktdetails organisieren|Kontaktnotizen
 Geburtstagserinnerungen|persönliche Folgeerinnerungen|wiederkehrende Erinnerungen
@@ -144,7 +141,6 @@ TERMS,
 CRM personal|base de datos personal|CRM personal de código abierto
 precios de Monica|CRM autoalojado gratuito|alojamiento de Monica
 qué es un CRM personal|guía de CRM personal|CRM o libreta de direcciones
-Monica v3|reconstrucción de Monica|novedades de Monica
 plantillas de contacto|campos de contacto personalizados|plantillas de CRM personal
 gestión de contactos personales|organizar contactos|notas de contactos
 recordatorios de cumpleaños|recordatorios de seguimiento personal|recordatorios recurrentes
@@ -188,7 +184,6 @@ TERMS,
 CRM pessoal|banco de dados pessoal|CRM pessoal de código aberto
 preços da Monica|CRM auto-hospedado gratuito|hospedagem da Monica
 o que é um CRM pessoal|guia de CRM pessoal|CRM ou agenda de contatos
-Monica v3|reconstrução da Monica|novidades da Monica
 modelos de contato|campos de contato personalizados|modelos de CRM pessoal
 gestão de contatos pessoais|organizar contatos|notas sobre contatos
 lembretes de aniversário|lembretes de acompanhamento pessoal|lembretes recorrentes
@@ -232,7 +227,6 @@ TERMS,
 persoonlijk CRM|persoonlijke database|open source persoonlijk CRM
 Monica prijzen|gratis zelfgehost CRM|Monica hosting
 wat is een persoonlijk CRM|gids voor persoonlijk CRM|CRM of adresboek
-Monica v3|Monica herbouw|Monica vernieuwingen
 contactsjablonen|aangepaste contactvelden|persoonlijke CRM-sjablonen
 persoonlijk contactbeheer|contactgegevens organiseren|contactnotities
 verjaardagsherinneringen|persoonlijke opvolgherinneringen|terugkerende herinneringen
@@ -276,7 +270,6 @@ TERMS,
 个人 CRM|个人数据库|开源个人 CRM
 Monica 价格|免费自托管 CRM|Monica 托管
 什么是个人 CRM|个人 CRM 指南|CRM 与通讯录
-Monica v3|Monica 重建|Monica 新功能
 联系人模板|自定义联系人字段|个人 CRM 模板
 个人联系人管理|整理联系人信息|联系人笔记
 生日提醒|个人跟进提醒|重复提醒
@@ -320,7 +313,6 @@ TERMS,
 персональная CRM|личная база данных|персональная CRM с открытым кодом
 цены Monica|бесплатная CRM на своём сервере|хостинг Monica
 что такое персональная CRM|руководство по персональной CRM|CRM или адресная книга
-Monica v3|переработка Monica|новые возможности Monica
 шаблоны контактов|собственные поля контактов|шаблоны персональной CRM
 управление личными контактами|организация контактов|заметки о контактах
 напоминания о днях рождения|личные напоминания об общении|повторяющиеся напоминания

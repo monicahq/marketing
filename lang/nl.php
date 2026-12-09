@@ -14,7 +14,6 @@ return [
 
         'breadcrumb' => [
             'home' => "Start",
-            'v3' => "Monica v3",
             'pricing' => "Prijzen",
             'blog' => "Blog",
             'terms' => "Gebruiksvoorwaarden",
@@ -319,19 +318,6 @@ return [
         'paginated' => ":title (pagina :page van :total)",
         'paginatedDescription' => "Bekijk pagina :page van :total van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen.",
 
-        'v3' => [
-            'title' => "Monica v3: herbouwd voor de komende tien jaar",
-            'description' => "Ontdek de herbouw van Monica v3: eigen records, een verbonden dagboek, een complete API en een betere mobiele ervaring. Open source, verwacht voor eind 2026.",
-            'ogTitle' => "Monica v3: wat we opnieuw bouwen",
-            'ogDescription' => "Zie wat er komt in Monica v3: records die je zelf ontwerpt, een verbonden dagboek, een complete API en een betere mobiele ervaring. Nog steeds open source.",
-
-            'ogImage' => [
-                'eyebrow' => "Wat er komt",
-                'title' => "Monica v3:",
-                'accent' => "wat we opnieuw bouwen.",
-                'description' => "Records die je zelf ontwerpt, een verbonden dagboek, een complete API en een betere mobiele ervaring.",
-            ],
-        ],
 
         'templates' => [
             'title' => "Contactsjablonen en eigen velden — Monica",
@@ -673,7 +659,6 @@ return [
         'label' => "Hoofdmenu",
         'product' => "Product",
         'personalCrm' => "Wat is een persoonlijke CRM",
-        'v3' => "Monica v3",
         'features' => "Functies",
         'pricing' => "Prijzen",
         'blog' => "Blog",
@@ -824,103 +809,6 @@ return [
         ],
     ],
 
-    /** De /v3-pagina. `v3` hierboven is de sectie op de startpagina die ernaar linkt. */
-    'v3page' => [
-        'badge' => "Monica v3 · In ontwikkeling",
-        'timing' => "Komt voor het eind van 2026",
-        'title' => "Monica wordt herbouwd voor de komende tien jaar.",
-        'lede' => "Monica heeft duizenden mensen geholpen te onthouden wat ertoe doet bij de mensen in hun leven. Nu wordt het van de grond af herbouwd: flexibeler, privéer, makkelijker uit te breiden en beter op elk scherm.",
-        'lede2' => "Het blijft open source. En alles wat Monica in de eerste plaats de moeite waard maakte, blijft.",
-
-        'progress' => [
-            'body' => "Er valt niets aan te melden. Monica v3 wordt in de openbaarheid gebouwd, dus kom over een paar weken terug om te zien wat er veranderd is.",
-            'note' => "Geen wachtlijst, geen nieuwsbrief, geen trackingpixel.",
-        ],
-
-        'proof' => [
-            'stars' => ":count GitHub-sterren",
-            'openSource' => "Open source sinds 2017",
-            'selfHostable' => "In eigen beheer te draaien",
-        ],
-
-        'coming' => [
-            'label' => "Wat eraan komt",
-            'title' => "Er verandert veel. Monica wordt meer van jou.",
-            'body' => "Monica v3 is geen nieuw jasje. Het is een nieuw fundament, ontworpen om het product flexibeler te maken zonder het ingewikkelder te maken.",
-            'features' => [
-                [
-                    'icon' => 'panel',
-                    'title' => "Vorm Monica naar je eigen leven",
-                    'body' => "Maak de secties en velden die voor jou logisch zijn. Houd Monica eenvoudig, of bouw uitgebreide records voor de dingen die je wilt onthouden.",
-                ],
-                [
-                    'icon' => 'relationship',
-                    'title' => "Houd meer bij dan alleen mensen",
-                    'body' => "Mensen blijven het middelpunt van Monica, maar ze staan niet op zichzelf. Verbind ze met huisdieren, bedrijven, huizen, voertuigen, projecten of elk ander record dat in hun leven meetelt.",
-                ],
-                [
-                    'icon' => 'journal',
-                    'title' => "Onthoud wat er gebeurd is",
-                    'body' => "Telefoontjes, etentjes, reizen, moeilijke momenten, kleine details die het bewaren waard zijn: zet ze in een dagboek dat vanzelf aansluit op mensen, data en herinneringen.",
-                ],
-                [
-                    'icon' => 'tag',
-                    'title' => "Begin met structuren van anderen",
-                    'body' => "Installeer kant-en-klare sjablonen van de gemeenschap, pas ze vrij aan en houd volledige controle over je eigen versie.",
-                ],
-                [
-                    'icon' => 'code',
-                    'title' => "Bouw op een open fundament",
-                    'body' => "Alles wat in de interface beschikbaar is, komt ook via de API beschikbaar. Monica wordt makkelijker te integreren, te automatiseren en uit te breiden, zonder afhankelijk te zijn van verborgen of privé-endpoints.",
-                ],
-                [
-                    'icon' => 'phone',
-                    'title' => "Gebruik Monica fatsoenlijk op elk scherm",
-                    'body' => "De webapplicatie wordt vanaf het begin voor telefoons ontworpen. Native applicaties voor iOS en Android volgen daarna, gebouwd als echte applicaties en niet als een omhulsel om een website.",
-                ],
-            ],
-        ],
-
-        'principles' => [
-            'label' => "Wat niet verandert",
-            'title' => "De principes worden niet herschreven.",
-            'body' => "Monica v3 is ambitieus, maar het blijft Monica. De beloftes achter :count GitHub-sterren blijven onderdeel van het fundament.",
-            'items' => [
-                [
-                    'icon' => 'code',
-                    'title' => "Open source, en dat blijft zo",
-                    'body' => "Monica blijft volledig open source en in eigen beheer te draaien. De code kan worden gelezen, aangepast, geforkt en verbeterd, precies zoals nu.",
-                ],
-                [
-                    'icon' => 'lock',
-                    'title' => "Je gegevens blijven van jou",
-                    'body' => "Geen advertenties. Geen verkoop van persoonsgegevens. Geen model dat op je contacten getraind wordt. Je privéleven is geen verdienmodel.",
-                ],
-                [
-                    'icon' => 'download',
-                    'title' => "Exporteer alles",
-                    'body' => "Exporteer je informatie wanneer je maar wilt, inclusief de eigen structuren, secties en velden die je hebt gemaakt.",
-                ],
-                [
-                    'icon' => 'people',
-                    'title' => "Gebouwd om voor iedereen bruikbaar te zijn",
-                    'body' => "Toetsenbordnavigatie, schermlezers, vertalingen en responsieve schermindelingen zijn producteisen, geen werk dat tot later wordt uitgesteld.",
-                ],
-                [
-                    'icon' => 'arrow-right',
-                    'title' => "Bestaande gebruikers blijven niet achter",
-                    'body' => "Het doel is een duidelijk migratiepad voor bestaande Monica-accounts, inclusief contacten, notities, herinneringen en andere essentiële informatie.",
-                ],
-            ],
-        ],
-
-        'follow' => [
-            'title' => "Volg de herbouw vanaf het begin.",
-            'body' => "Monica v3 is nog in ontwikkeling en veel belangrijke keuzes worden in de openbaarheid gemaakt. Volg de repository om het werk te zien terwijl het gebeurt.",
-            'note' => "Open source · In eigen beheer te draaien · In het openbaar gebouwd",
-            'cta' => "Volg Monica op GitHub",
-        ],
-    ],
 
     /** De /prijzen-pagina. De prijzen komen uit het ontwerp; wijzig ze hier, één keer per taal. */
     // ---------------------------------------------------------------- home
@@ -1839,10 +1727,9 @@ return [
                 ['title' => "Context telt meer dan contactgegevens", 'body' => "Monica verbindt mensen met notities, activiteiten, herinneringen, belangrijke data en de banden om hen heen."],
                 ['title' => "Jij kiest wat wordt vastgelegd", 'body' => "Monica kiest bewust onthouden boven onzichtbare verrijking. Het doel is niet om elk mogelijk signaal binnen te halen."],
                 ['title' => "Eigendom hoort bij het product", 'body' => "Monica is open source, kan in eigen beheer draaien en heeft een gehoste versie voor wie geen server wil beheren."],
-                ['title' => "Andere levens vragen andere structuren", 'body' => "Monica v3 wordt gebouwd rond records en verbindingen die je meer kunt aanpassen, met dezelfde uitgangspunten van het project over privacy en eigendom."],
+                ['title' => "Andere levens vragen andere structuren", 'body' => "Met Monica stem je records en verbindingen af op je eigen leven, met dezelfde uitgangspunten van het project over privacy en eigendom."],
             ],
             'currentCta' => "Bekijk wat Monica kan onthouden",
-            'v3Cta' => "Lees over Monica v3",
             'privacyCta' => "Lees het privacybeleid van Monica",
             'finalTitle' => "Een persoonlijke CRM moet je helpen opletten en daarna uit de weg gaan.",
             'finalBody' => "Als de aanpak van Monica past bij de manier waarop je mensen wilt onthouden, kun je de gehoste dienst gebruiken of de open source toepassing zelf draaien.",
@@ -6042,7 +5929,7 @@ return [
                 ['year' => "2017", 'title' => "Gehoste Monica gaat open.", 'body' => "Wie liever geen server draait, kan er een betalen. Die inkomsten houden het project nog steeds draaiend."],
                 ['year' => "2018", 'title' => "Alexis komt erbij.", 'body' => "Eerst als bijdrager, daarna als de persoon die Monica installeerbaar, te upgraden en draaiend houdt op andermans machines."],
                 ['year' => "Later", 'title' => "Duizenden bijdragers en vertalers.", 'body' => "Monica wordt door gebruikers in tientallen talen vertaald, en gepatcht door mensen die één ding anders wilden."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Een herbouw: rustiger, sneller, makkelijker te hosten, en gebouwd op alles wat we van de eerste versie hebben geleerd."],
+                ['year' => "2026", 'title' => "De nieuwe Monica.", 'body' => "Een herbouw: rustiger, sneller, makkelijker te hosten, en gebouwd op alles wat we van de eerste versie hebben geleerd."],
             ],
         ],
 

@@ -163,7 +163,6 @@ foreach ($iterator as $file) {
         'post', 'handbookArticle', 'guide' => 'Read about the specific subject of this article',
         'blog', 'handbook', 'guides' => 'Browse editorial articles',
         'contribute' => 'Find practical ways to contribute',
-        'v3' => 'Understand the planned rebuild',
         default => 'Learn about the people and project behind Monica',
     };
     $sheets[$locale][$path] = [

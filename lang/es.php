@@ -11,7 +11,6 @@ return [
 
         'breadcrumb' => [
             'home' => "Inicio",
-            'v3' => "Monica v3",
             'pricing' => "Precios",
             'blog' => "Blog",
             'terms' => "Condiciones de uso",
@@ -320,19 +319,6 @@ return [
         'paginated' => ":title (página :page de :total)",
         'paginatedDescription' => "Explora la página :page de :total del blog de Monica: novedades, decisiones de producto y notas de quienes desarrollan Monica.",
 
-        'v3' => [
-            'title' => "Monica v3: reconstruida para los próximos diez años",
-            'description' => "Descubre la reconstrucción de Monica v3: registros propios, diario conectado, API completa y mejor experiencia móvil. Código abierto, antes de fin de 2026.",
-            'ogTitle' => "Monica v3: lo que estamos reconstruyendo",
-            'ogDescription' => "Descubre lo que llega en Monica v3: registros que diseñas tú, un diario conectado, una API completa y mejor experiencia móvil. Sigue siendo de código abierto.",
-
-            'ogImage' => [
-                'eyebrow' => "Lo que viene",
-                'title' => "Monica v3:",
-                'accent' => "lo que estamos reconstruyendo.",
-                'description' => "Registros que diseñas tú, un diario conectado, una API completa y mejor experiencia móvil.",
-            ],
-        ],
 
         // Un bloque por pestaña de funcionalidades: cada pestaña tiene su
         // propia URL, y un buscador que encuentre las tres debe poder
@@ -678,7 +664,6 @@ return [
         'label' => "Principal",
         'product' => "Producto",
         'personalCrm' => "Qué es un CRM personal",
-        'v3' => "Monica v3",
         'features' => "Funcionalidades",
         'pricing' => "Precios",
         'blog' => "Blog",
@@ -829,103 +814,6 @@ return [
         ],
     ],
 
-    /** La página /v3. La clave `v3` de arriba es la sección de la portada. */
-    'v3page' => [
-        'badge' => "Monica v3 · En desarrollo",
-        'timing' => "Antes de que acabe 2026",
-        'title' => "Monica se está reconstruyendo para los próximos diez años.",
-        'lede' => "Monica ha ayudado a miles de personas a recordar lo que importa de quienes las rodean. Ahora se está reconstruyendo desde cero: más flexible, más privada, más fácil de ampliar y mejor en cualquier pantalla.",
-        'lede2' => "Seguirá siendo de código abierto. Y todo lo que hacía que Monica mereciera la pena se queda.",
-
-        'progress' => [
-            'body' => "No hay nada a lo que apuntarse. Monica v3 se está construyendo en abierto: vuelve dentro de unas semanas para ver lo que ha cambiado.",
-            'note' => "Sin lista de lanzamiento, sin boletín, sin píxel de seguimiento.",
-        ],
-
-        'proof' => [
-            'stars' => ":count estrellas en GitHub",
-            'openSource' => "De código abierto desde 2017",
-            'selfHostable' => "Alojable por ti",
-        ],
-
-        'coming' => [
-            'label' => "Lo que viene",
-            'title' => "Cambian muchas cosas. Monica se vuelve más tuya.",
-            'body' => "Monica v3 no es un lavado de cara. Es una base nueva, pensada para que el producto sea más flexible sin volverse más complicado.",
-            'features' => [
-                [
-                    'icon' => 'panel',
-                    'title' => "Adapta Monica a tu vida",
-                    'body' => "Crea las secciones y los campos que tengan sentido para ti. Mantén Monica sencilla, o construye fichas detalladas para aquello que quieres recordar.",
-                ],
-                [
-                    'icon' => 'relationship',
-                    'title' => "Registra algo más que personas",
-                    'body' => "Las personas siguen en el centro de Monica, pero no existen de forma aislada. Conéctalas con mascotas, empresas, viviendas, vehículos, proyectos o cualquier otra ficha que cuente en su vida.",
-                ],
-                [
-                    'icon' => 'journal',
-                    'title' => "Recuerda lo que pasó",
-                    'body' => "Llamadas, comidas, viajes, momentos difíciles, pequeños detalles que merece la pena guardar: añádelos a un diario que se conecta con naturalidad a personas, fechas y recordatorios.",
-                ],
-                [
-                    'icon' => 'tag',
-                    'title' => "Empieza con estructuras hechas por otros",
-                    'body' => "Instala plantillas listas para usar creadas por la comunidad, adáptalas libremente y mantén el control completo de tu propia versión.",
-                ],
-                [
-                    'icon' => 'code',
-                    'title' => "Construye sobre una base abierta",
-                    'body' => "Todo lo que esté disponible en la interfaz lo estará también a través de la API. Monica será más fácil de integrar, automatizar y ampliar, sin depender de puntos de acceso ocultos o privados.",
-                ],
-                [
-                    'icon' => 'phone',
-                    'title' => "Usa Monica de verdad en cualquier pantalla",
-                    'body' => "La aplicación web estará diseñada para el móvil desde el principio. Después llegarán aplicaciones nativas para iOS y Android, hechas como aplicaciones de verdad y no como una web envuelta.",
-                ],
-            ],
-        ],
-
-        'principles' => [
-            'label' => "Lo que no cambia",
-            'title' => "Los principios no se están reescribiendo.",
-            'body' => "Monica v3 es ambiciosa, pero sigue siendo Monica. Los compromisos que hay detrás de :count estrellas en GitHub siguen formando parte de los cimientos.",
-            'items' => [
-                [
-                    'icon' => 'code',
-                    'title' => "De código abierto, y seguirá siéndolo",
-                    'body' => "Monica seguirá siendo totalmente de código abierto y alojable por ti. El código se podrá leer, modificar, bifurcar y mejorar, igual que hoy.",
-                ],
-                [
-                    'icon' => 'lock',
-                    'title' => "Tus datos siguen siendo tuyos",
-                    'body' => "Sin publicidad. Sin venta de datos personales. Sin ningún modelo entrenado con tus contactos. Tu vida privada no es un modelo de negocio.",
-                ],
-                [
-                    'icon' => 'download',
-                    'title' => "Expórtalo todo",
-                    'body' => "Exporta tu información cuando la necesites, incluidas las estructuras, secciones y campos personalizados que hayas creado.",
-                ],
-                [
-                    'icon' => 'people',
-                    'title' => "Hecha para que la use todo el mundo",
-                    'body' => "La navegación por teclado, los lectores de pantalla, la localización y los diseños adaptables son requisitos del producto, no trabajo aplazado para más adelante.",
-                ],
-                [
-                    'icon' => 'arrow-right',
-                    'title' => "Quienes ya usan Monica no se quedan atrás",
-                    'body' => "El objetivo es ofrecer un camino de migración claro para las cuentas de Monica existentes, incluidos contactos, notas, recordatorios y otra información esencial.",
-                ],
-            ],
-        ],
-
-        'follow' => [
-            'title' => "Sigue la reconstrucción desde el principio.",
-            'body' => "Monica v3 aún está en desarrollo y muchas decisiones importantes se toman en abierto. Sigue el repositorio para ver el trabajo según avanza.",
-            'note' => "Código abierto · Alojable por ti · Desarrollada en público",
-            'cta' => "Seguir a Monica en GitHub",
-        ],
-    ],
 
     /** La página /precios. Los precios vienen del diseño; cámbialos aquí, por locale. */
     // ---------------------------------------------------------------- home
@@ -1844,10 +1732,9 @@ return [
                 ['title' => "El contexto importa más que los datos de contacto", 'body' => "Monica conecta a las personas con notas, actividades, recordatorios, fechas importantes y los vínculos que las rodean."],
                 ['title' => "Tú eliges qué entra en el registro", 'body' => "Monica prefiere la memoria deliberada al enriquecimiento invisible. El objetivo no es tragarse todas las señales posibles."],
                 ['title' => "La propiedad es parte del producto", 'body' => "Monica es de código abierto, se puede autoalojar y ofrece una versión alojada para quien no quiera mantener un servidor."],
-                ['title' => "Vidas distintas necesitan estructuras distintas", 'body' => "Monica v3 se está construyendo alrededor de registros y conexiones más personalizables, manteniendo los principios de privacidad y propiedad del proyecto."],
+                ['title' => "Vidas distintas necesitan estructuras distintas", 'body' => "Monica te deja adaptar sus registros y conexiones a tu propia vida, manteniendo los principios de privacidad y propiedad del proyecto."],
             ],
             'currentCta' => "Ver qué puede recordar Monica",
-            'v3Cta' => "Leer sobre Monica v3",
             'privacyCta' => "Leer la política de privacidad de Monica",
             'finalTitle' => "Un CRM personal debería ayudarte a prestar atención y luego apartarse.",
             'finalBody' => "Si el enfoque de Monica encaja con la forma en que quieres recordar a la gente, puedes usar el servicio alojado o instalar tú mismo la aplicación de código abierto.",
@@ -6044,7 +5931,7 @@ return [
                 ['year' => "2017", 'title' => "Se abre Monica alojada.", 'body' => "Quien prefiere no gestionar un servidor puede pagar uno. Esos ingresos siguen sosteniendo el proyecto."],
                 ['year' => "2018", 'title' => "Se une Alexis.", 'body' => "Primero como colaborador, luego como la persona que mantiene Monica instalable, actualizable y funcionando en máquinas ajenas."],
                 ['year' => "Después", 'title' => "Miles de colaboradores y traductores.", 'body' => "Sus propios usuarios traducen Monica a decenas de idiomas, y la mejoran personas que querían que una cosa funcionara de otra manera."],
-                ['year' => "2026", 'title' => "Monica v3.", 'body' => "Una reescritura: más tranquila, más rápida, más fácil de alojar y construida sobre todo lo aprendido con la primera versión."],
+                ['year' => "2026", 'title' => "La nueva Monica.", 'body' => "Una reescritura: más tranquila, más rápida, más fácil de alojar y construida sobre todo lo aprendido con la primera versión."],
             ],
         ],
 

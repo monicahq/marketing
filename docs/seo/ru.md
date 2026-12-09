@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1087,6 +1087,101 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 
+## /ru/gaydy/how-to-build-a-personal-knowledge-base/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-build-a-personal-knowledge-base/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-build-a-personal-knowledge-base/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как создать личную базу знаний — гайд Monica |
+| Meta description | Узнайте, как упорядочить личные заметки, связать полезную информацию и создать базу знаний, которую вы действительно сможете поддерживать и использовать в повседневной жизни. |
+| H1 | Как создать личную базу знаний |
+| OG title | Как создать личную базу знаний |
+| OG description | Узнайте, как упорядочить личные заметки, связать полезную информацию и создать базу знаний, которую вы действительно сможете поддерживать и использовать в повседневной жизни. |
+| OG image | https://www.monicahq.com/og/guide-how-to-build-a-personal-knowledge-base-ru.jpg?v=d8f68290 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как создать личную базу знаний |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-connect-claude-to-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-connect-claude-to-your-personal-data/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-connect-claude-to-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как подключить Claude к вашим личным данным — гайд Monica |
+| Meta description | Узнайте, как подключить Claude к вашим контактам, заметкам, воспоминаниям и другим личным сведениям через MCP, с практическими примерами и советами о том, как сохранить контроль над своими данными. |
+| H1 | Как подключить Claude к вашим личным данным |
+| OG title | Как подключить Claude к вашим личным данным |
+| OG description | Узнайте, как подключить Claude к вашим контактам, заметкам, воспоминаниям и другим личным сведениям через MCP, с практическими примерами и советами о том, как сохранить контроль над своими данными. |
+| OG image | https://www.monicahq.com/og/guide-how-to-connect-claude-to-your-personal-data-ru.jpg?v=f2182a54 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как подключить Claude к вашим личным данным |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-create-a-home-inventory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-create-a-home-inventory/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-create-a-home-inventory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как составить опись домашнего имущества — гайд Monica |
+| Meta description | Узнайте, как составить практичную опись домашнего имущества, записать свои вещи, упорядочить чеки и фотографии и поддерживать записи в актуальном состоянии. |
+| H1 | Как составить опись домашнего имущества |
+| OG title | Как составить опись домашнего имущества |
+| OG description | Узнайте, как составить практичную опись домашнего имущества, записать свои вещи, упорядочить чеки и фотографии и поддерживать записи в актуальном состоянии. |
+| OG image | https://www.monicahq.com/og/guide-how-to-create-a-home-inventory-ru.jpg?v=0ace9892 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как составить опись домашнего имущества |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-document-your-life/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-document-your-life/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-document-your-life/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как вести записи о своей жизни, не превращая это в работу на полный день — гайд Monica |
+| Meta description | Узнайте, как практично и без перегрузки вести записи о своей жизни: от повседневных воспоминаний и отношений до важных событий, вещей и личных знаний. |
+| H1 | Как вести записи о своей жизни, не превращая это в работу на полный день |
+| OG title | Как вести записи о своей жизни, не превращая это в работу на полный день |
+| OG description | Узнайте, как практично и без перегрузки вести записи о своей жизни: от повседневных воспоминаний и отношений до важных событий, вещей и личных знаний. |
+| OG image | https://www.monicahq.com/og/guide-how-to-document-your-life-ru.jpg?v=7505f325 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как вести записи о своей жизни, не превращая это в работу на полный день |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/how-to-give-chatgpt-a-persistent-memory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-give-chatgpt-a-persistent-memory/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-give-chatgpt-a-persistent-memory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как дать ChatGPT постоянную память — гайд Monica |
+| Meta description | Узнайте, как ChatGPT запоминает информацию, как создать личную память, которая переживает отдельные разговоры, и как подключить её к вашим собственным данным. |
+| H1 | Как дать ChatGPT постоянную память |
+| OG title | Как дать ChatGPT постоянную память |
+| OG description | Узнайте, как ChatGPT запоминает информацию, как создать личную память, которая переживает отдельные разговоры, и как подключить её к вашим собственным данным. |
+| OG image | https://www.monicahq.com/og/guide-how-to-give-chatgpt-a-persistent-memory-ru.jpg?v=8f84165d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как дать ChatGPT постоянную память |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/gaydy/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1106,6 +1201,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/gaydy/how-to-organize-your-personal-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/how-to-organize-your-personal-contacts/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/how-to-organize-your-personal-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Как упорядочить личные контакты — гайд Monica |
+| Meta description | Узнайте, как упорядочить личные контакты, убрать дубликаты, запомнить важные детали и построить систему контактов, которую вы действительно сможете поддерживать. |
+| H1 | Как упорядочить личные контакты |
+| OG title | Как упорядочить личные контакты |
+| OG description | Узнайте, как упорядочить личные контакты, убрать дубликаты, запомнить важные детали и построить систему контактов, которую вы действительно сможете поддерживать. |
+| OG image | https://www.monicahq.com/og/guide-how-to-organize-your-personal-contacts-ru.jpg?v=28b696d4 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Как упорядочить личные контакты |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/gaydy/how-to-remember-birthdays-and-anniversaries/
 
 | Field | Content |
@@ -1121,6 +1235,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-ru.jpg?v=46d11824 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Как не забывать о днях рождения и годовщинах |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/personal-crm-vs-traditional-crm/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/personal-crm-vs-traditional-crm/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/personal-crm-vs-traditional-crm/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Личная CRM и традиционная CRM: в чём разница? — гайд Monica |
+| Meta description | Разберитесь, чем личная CRM отличается от традиционной, сравните их возможности и рабочие процессы и выберите подходящий способ управлять своими отношениями. |
+| H1 | Личная CRM и традиционная CRM: в чём разница? |
+| OG title | Личная CRM и традиционная CRM: в чём разница? |
+| OG description | Разберитесь, чем личная CRM отличается от традиционной, сравните их возможности и рабочие процессы и выберите подходящий способ управлять своими отношениями. |
+| OG image | https://www.monicahq.com/og/guide-personal-crm-vs-traditional-crm-ru.jpg?v=3766dffa (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Личная CRM и традиционная CRM: в чём разница? |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/gaydy/why-you-should-own-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/gaydy/why-you-should-own-your-personal-data/ |
+| Canonical | https://www.monicahq.com/ru/gaydy/why-you-should-own-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Почему вам стоит владеть своими личными данными — гайд Monica |
+| Meta description | Узнайте, что значит владеть своими личными данными, как избежать лишней зависимости от поставщиков программ и как построить практичную систему, чтобы ваши сведения оставались доступными со временем. |
+| H1 | Почему вам стоит владеть своими личными данными |
+| OG title | Почему вам стоит владеть своими личными данными |
+| OG description | Узнайте, что значит владеть своими личными данными, как избежать лишней зависимости от поставщиков программ и как построить практичную систему, чтобы ваши сведения оставались доступными со временем. |
+| OG image | https://www.monicahq.com/og/guide-why-you-should-own-your-personal-data-ru.jpg?v=07939b6e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Почему вам стоит владеть своими личными данными |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -2737,25 +2889,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList |
 | Primary keyword | условия использования Monica |
 | Secondary keywords | условия сервиса Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
-
-## /ru/v3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/v3/ |
-| Canonical | https://www.monicahq.com/ru/v3/ |
-| Search intent | Understand the planned rebuild |
-| SEO title | Monica v3: перестройка на следующие десять лет |
-| Meta description | Что нового в перестройке Monica v3: собственные записи, связанный дневник, полный API и удобная мобильная версия. Открытый код, выход до конца 2026 года. |
-| H1 | Monica перестраивают на следующие десять лет. |
-| OG title | Monica v3: что мы перестраиваем |
-| OG description | Что появится в Monica v3: записи, которые вы проектируете сами, связанный дневник, полный API и удобная мобильная версия. Код по-прежнему открыт. |
-| OG image | https://www.monicahq.com/og/v3-ru.jpg?v=3af25684 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, WebPage, BreadcrumbList |
-| Primary keyword | Monica v3 |
-| Secondary keywords | переработка Monica, новые возможности Monica |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 

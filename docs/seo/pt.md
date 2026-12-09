@@ -1,6 +1,6 @@
 # Monica SEO sheets for pt
 
-These 166 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -1258,6 +1258,101 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
 
+## /pt/guias/how-to-build-a-personal-knowledge-base/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-build-a-personal-knowledge-base/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-build-a-personal-knowledge-base/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como criar uma base de conhecimento pessoal — um guia da Monica |
+| Meta description | Aprenda a organizar suas anotações pessoais, conectar informações úteis e montar uma base de conhecimento que você consiga realmente manter e usar no dia a dia. |
+| H1 | Como criar uma base de conhecimento pessoal |
+| OG title | Como criar uma base de conhecimento pessoal |
+| OG description | Aprenda a organizar suas anotações pessoais, conectar informações úteis e montar uma base de conhecimento que você consiga realmente manter e usar no dia a dia. |
+| OG image | https://www.monicahq.com/og/guide-how-to-build-a-personal-knowledge-base-pt.jpg?v=d8b99c5f (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como criar uma base de conhecimento pessoal |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/how-to-connect-claude-to-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-connect-claude-to-your-personal-data/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-connect-claude-to-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como conectar o Claude aos seus dados pessoais — um guia da Monica |
+| Meta description | Aprenda a conectar o Claude aos seus contatos, notas, lembranças e outras informações pessoais usando o MCP, com exemplos práticos e conselhos para manter o controle dos seus dados. |
+| H1 | Como conectar o Claude aos seus dados pessoais |
+| OG title | Como conectar o Claude aos seus dados pessoais |
+| OG description | Aprenda a conectar o Claude aos seus contatos, notas, lembranças e outras informações pessoais usando o MCP, com exemplos práticos e conselhos para manter o controle dos seus dados. |
+| OG image | https://www.monicahq.com/og/guide-how-to-connect-claude-to-your-personal-data-pt.jpg?v=7684672b (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como conectar o Claude aos seus dados pessoais |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/how-to-create-a-home-inventory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-create-a-home-inventory/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-create-a-home-inventory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como criar um inventário da sua casa — um guia da Monica |
+| Meta description | Aprenda a criar um inventário prático da sua casa, documentar seus pertences, organizar recibos e fotografias e manter seus registros em dia. |
+| H1 | Como criar um inventário da sua casa |
+| OG title | Como criar um inventário da sua casa |
+| OG description | Aprenda a criar um inventário prático da sua casa, documentar seus pertences, organizar recibos e fotografias e manter seus registros em dia. |
+| OG image | https://www.monicahq.com/og/guide-how-to-create-a-home-inventory-pt.jpg?v=38ca168f (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como criar um inventário da sua casa |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/how-to-document-your-life/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-document-your-life/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-document-your-life/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como documentar a sua vida sem transformar isso num trabalho em tempo integral — um guia da Monica |
+| Meta description | Aprenda a documentar a sua vida de um jeito prático e sustentável, das lembranças do dia a dia e das relações aos acontecimentos importantes, aos bens e ao conhecimento pessoal. |
+| H1 | Como documentar a sua vida sem transformar isso num trabalho em tempo integral |
+| OG title | Como documentar a sua vida sem transformar isso num trabalho em tempo integral |
+| OG description | Aprenda a documentar a sua vida de um jeito prático e sustentável, das lembranças do dia a dia e das relações aos acontecimentos importantes, aos bens e ao conhecimento pessoal. |
+| OG image | https://www.monicahq.com/og/guide-how-to-document-your-life-pt.jpg?v=079d28e5 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como documentar a sua vida sem transformar isso num trabalho em tempo integral |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/how-to-give-chatgpt-a-persistent-memory/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-give-chatgpt-a-persistent-memory/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-give-chatgpt-a-persistent-memory/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como dar ao ChatGPT uma memória persistente — um guia da Monica |
+| Meta description | Entenda como o ChatGPT guarda informações, como criar uma memória pessoal que sobreviva a cada conversa e como conectá-la aos seus próprios dados. |
+| H1 | Como dar ao ChatGPT uma memória persistente |
+| OG title | Como dar ao ChatGPT uma memória persistente |
+| OG description | Entenda como o ChatGPT guarda informações, como criar uma memória pessoal que sobreviva a cada conversa e como conectá-la aos seus próprios dados. |
+| OG image | https://www.monicahq.com/og/guide-how-to-give-chatgpt-a-persistent-memory-pt.jpg?v=798a189a (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como dar ao ChatGPT uma memória persistente |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /pt/guias/how-to-keep-in-touch-with-friends/
 
 | Field | Content |
@@ -1277,6 +1372,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /pt/guias/how-to-organize-your-personal-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/how-to-organize-your-personal-contacts/ |
+| Canonical | https://www.monicahq.com/pt/guias/how-to-organize-your-personal-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Como organizar seus contatos pessoais — um guia da Monica |
+| Meta description | Aprenda a organizar seus contatos pessoais, remover duplicatas, lembrar os detalhes importantes e montar um sistema de contatos que você consiga realmente manter. |
+| H1 | Como organizar seus contatos pessoais |
+| OG title | Como organizar seus contatos pessoais |
+| OG description | Aprenda a organizar seus contatos pessoais, remover duplicatas, lembrar os detalhes importantes e montar um sistema de contatos que você consiga realmente manter. |
+| OG image | https://www.monicahq.com/og/guide-how-to-organize-your-personal-contacts-pt.jpg?v=1da65202 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Como organizar seus contatos pessoais |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /pt/guias/how-to-remember-birthdays-and-anniversaries/
 
 | Field | Content |
@@ -1292,6 +1406,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/guide-how-to-remember-birthdays-and-anniversaries-pt.jpg?v=d28cbde3 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
 | Primary keyword | Como lembrar aniversários e datas importantes |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/personal-crm-vs-traditional-crm/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/personal-crm-vs-traditional-crm/ |
+| Canonical | https://www.monicahq.com/pt/guias/personal-crm-vs-traditional-crm/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | CRM pessoal vs CRM tradicional: qual é a diferença? — um guia da Monica |
+| Meta description | Entenda as diferenças entre um CRM pessoal e um CRM tradicional, compare os recursos e as formas de trabalhar de cada um e escolha a melhor maneira de cuidar das suas relações. |
+| H1 | CRM pessoal vs CRM tradicional: qual é a diferença? |
+| OG title | CRM pessoal vs CRM tradicional: qual é a diferença? |
+| OG description | Entenda as diferenças entre um CRM pessoal e um CRM tradicional, compare os recursos e as formas de trabalhar de cada um e escolha a melhor maneira de cuidar das suas relações. |
+| OG image | https://www.monicahq.com/og/guide-personal-crm-vs-traditional-crm-pt.jpg?v=76ec6b91 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | CRM pessoal vs CRM tradicional: qual é a diferença? |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/guias/why-you-should-own-your-personal-data/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/guias/why-you-should-own-your-personal-data/ |
+| Canonical | https://www.monicahq.com/pt/guias/why-you-should-own-your-personal-data/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Por que você deve ser dono dos seus dados pessoais — um guia da Monica |
+| Meta description | Entenda o que significa ser dono dos seus dados pessoais, como evitar uma dependência desnecessária dos fornecedores de software e como montar um sistema prático para manter suas informações acessíveis ao longo do tempo. |
+| H1 | Por que você deve ser dono dos seus dados pessoais |
+| OG title | Por que você deve ser dono dos seus dados pessoais |
+| OG description | Entenda o que significa ser dono dos seus dados pessoais, como evitar uma dependência desnecessária dos fornecedores de software e como montar um sistema prático para manter suas informações acessíveis ao longo do tempo. |
+| OG image | https://www.monicahq.com/og/guide-why-you-should-own-your-personal-data-pt.jpg?v=91ed9871 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, Article |
+| Primary keyword | Por que você deve ser dono dos seus dados pessoais |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3117,25 +3269,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList |
 | Primary keyword | termos de uso da Monica |
 | Secondary keywords | termos do serviço Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
-
-## /pt/v3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /pt/v3/ |
-| Canonical | https://www.monicahq.com/pt/v3/ |
-| Search intent | Understand the planned rebuild |
-| SEO title | Monica v3: reconstruída para os próximos dez anos |
-| Meta description | Conheça a reconstrução da Monica v3: registros próprios, diário conectado, API completa e melhor experiência no celular. Código aberto, antes do fim de 2026. |
-| H1 | A Monica está sendo reconstruída para os próximos dez anos. |
-| OG title | Monica v3: o que estamos reconstruindo |
-| OG description | Veja o que vem na Monica v3: registros que você desenha, um diário conectado, uma API completa e melhor experiência no celular. Continua de código aberto. |
-| OG image | https://www.monicahq.com/og/v3-pt.jpg?v=9e9667f2 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, WebPage, BreadcrumbList |
-| Primary keyword | Monica v3 |
-| Secondary keywords | reconstrução da Monica, novidades da Monica |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
 
