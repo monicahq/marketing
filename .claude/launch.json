@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "production-build",
+      "runtimeExecutable": "php",
+      "runtimeArgs": ["-S", "localhost:8011", "-t", "build_production"],
+      "port": 8011
+    }
+  ]
+}
