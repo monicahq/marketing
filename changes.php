@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-09 12:31', 'summary' => 'Published the sixth guide, How to document your life without turning it into a full-time job, in every language, the first under Personal knowledge, which the Resources menu and the guides page now list.', 'pages' => ['all']],
     ['at' => '2026-12-09 12:16', 'summary' => 'Published the fifth guide, Personal CRM vs traditional CRM: what\'s the difference?, in every language, listed it on the guides page, and pointed Relationships & people in the Resources menu at it, as the newest guide of that topic.', 'pages' => ['all']],
     ['at' => '2026-12-09 00:11', 'summary' => 'Redrew every guide after the Guide Article design: a larger header with room for an illustration, the contents beside the guide following the section being read, reading progress, the Monica section on a band of its own with numbered steps, tips as cards, a FAQ that opens question by question and a checklist you can tick.', 'pages' => ['guides']],
     ['at' => '2026-12-08 23:30', 'summary' => 'Published the fourth guide, How to create a home inventory, in every language, the first under Home and possessions, which the Resources menu and the guides page now list.', 'pages' => ['all']],
