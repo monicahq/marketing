@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "samsung.vcf",
+      "size": 399,
+      "versions": [
+        "2.1"
+      ],
+      "contacts": 2,
+      "skipped": 0,
+      "warnings": 1,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 2,
+  "skipped": 0,
+  "warnings": 1,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "X-SAMSUNGADR"
+    }
+  ],
+  "diagnosticsTotal": 1
+}

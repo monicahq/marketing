@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -266,6 +266,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-ru.jpg?v=66689887 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Избранные заметки |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/keep-in-touch-board/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/keep-in-touch-board/ |
+| Canonical | https://www.monicahq.com/ru/blog/keep-in-touch-board/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Теперь вы можете рассортировать всех в хранилище по ритму на одной доске — блог Monica |
+| Meta description | Доска «Поддержание связи» в каждом хранилище: по столбцу на каждый ритм и один для людей, насчёт которых вы ещё не решили. Перетащите карточку, и Monica узнает, как часто вы хотите восстанавливать связь. |
+| H1 | Теперь вы можете рассортировать всех в хранилище по ритму на одной доске |
+| OG title | Теперь вы можете рассортировать всех в хранилище по ритму на одной доске |
+| OG description | Доска «Поддержание связи» в каждом хранилище: по столбцу на каждый ритм и один для людей, насчёт которых вы ещё не решили. Перетащите карточку, и Monica узнает, как часто вы хотите восстанавливать связь. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-board-ru.jpg?v=f8c460a1 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Теперь вы можете рассортировать всех в хранилище по ритму на одной доске |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -562,11 +581,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /ru/blog/page/2/ |
 | Canonical | https://www.monicahq.com/ru/blog/page/2/ |
 | Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 2 из 5) |
-| Meta description | Откройте страницу 2 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| SEO title | Блог Monica: новости версий и продуктовые решения (страница 2 из 6) |
+| Meta description | Откройте страницу 2 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 2 из 5) |
-| OG description | Откройте страницу 2 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| OG title | Блог Monica: новости версий и продуктовые решения (страница 2 из 6) |
+| OG description | Откройте страницу 2 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | блог Monica |
@@ -581,11 +600,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /ru/blog/page/3/ |
 | Canonical | https://www.monicahq.com/ru/blog/page/3/ |
 | Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 3 из 5) |
-| Meta description | Откройте страницу 3 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| SEO title | Блог Monica: новости версий и продуктовые решения (страница 3 из 6) |
+| Meta description | Откройте страницу 3 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 3 из 5) |
-| OG description | Откройте страницу 3 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| OG title | Блог Monica: новости версий и продуктовые решения (страница 3 из 6) |
+| OG description | Откройте страницу 3 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | блог Monica |
@@ -600,11 +619,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /ru/blog/page/4/ |
 | Canonical | https://www.monicahq.com/ru/blog/page/4/ |
 | Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 4 из 5) |
-| Meta description | Откройте страницу 4 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| SEO title | Блог Monica: новости версий и продуктовые решения (страница 4 из 6) |
+| Meta description | Откройте страницу 4 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 4 из 5) |
-| OG description | Откройте страницу 4 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| OG title | Блог Monica: новости версий и продуктовые решения (страница 4 из 6) |
+| OG description | Откройте страницу 4 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | блог Monica |
@@ -619,11 +638,30 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /ru/blog/page/5/ |
 | Canonical | https://www.monicahq.com/ru/blog/page/5/ |
 | Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 5 из 5) |
-| Meta description | Откройте страницу 5 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| SEO title | Блог Monica: новости версий и продуктовые решения (страница 5 из 6) |
+| Meta description | Откройте страницу 5 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 5 из 5) |
-| OG description | Откройте страницу 5 из 5 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| OG title | Блог Monica: новости версий и продуктовые решения (страница 5 из 6) |
+| OG description | Откройте страницу 5 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | блог Monica |
+| Secondary keywords | заметки о версиях Monica, новости Monica |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
+
+## /ru/blog/page/6/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/page/6/ |
+| Canonical | https://www.monicahq.com/ru/blog/page/6/ |
+| Search intent | Browse editorial articles |
+| SEO title | Блог Monica: новости версий и продуктовые решения (страница 6 из 6) |
+| Meta description | Откройте страницу 6 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
+| H1 | Блог |
+| OG title | Блог Monica: новости версий и продуктовые решения (страница 6 из 6) |
+| OG description | Откройте страницу 6 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
 | OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | блог Monica |
@@ -1276,6 +1314,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/instrumenty/vcard-v-csv/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/instrumenty/vcard-v-csv/ |
+| Canonical | https://www.monicahq.com/ru/instrumenty/vcard-v-csv/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Бесплатный конвертер vCard в CSV: преобразуйте файлы VCF онлайн |
+| Meta description | Преобразуйте файлы VCF и vCard в CSV для Excel, Google Sheets и импорта контактов. Бесплатно, без аккаунта, обработка на вашем устройстве. |
+| H1 | Бесплатный конвертер vCard в CSV |
+| OG title | Бесплатный конвертер vCard в CSV, на вашем устройстве — Monica |
+| OG description | Преобразуйте файлы VCF в CSV для Excel, Google Sheets, Google Contacts или Outlook. Ничего не загружается, аккаунт не нужен. |
+| OG image | https://www.monicahq.com/og/vcardToCsv-ru.jpg?v=629343ba (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | конвертер vCard в CSV |
+| Secondary keywords | перевести VCF в CSV, VCF в Excel |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 
 ## /ru/izmeneniya/
 

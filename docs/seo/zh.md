@@ -1,6 +1,6 @@
 # Monica SEO sheets for zh
 
-These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -308,6 +308,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/blog/keep-in-touch-board/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/keep-in-touch-board/ |
+| Canonical | https://www.monicahq.com/zh/blog/keep-in-touch-board/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 现在你可以在一块看板上，按频率给保险库里的每个人分类了：Monica 博客 |
+| Meta description | 每个保险库都有一块“保持联系”看板，每个频率一列，还有一列放着你还没决定的人。拖动一张卡片，Monica 就知道你想多久重新联系一次。 |
+| H1 | 现在你可以在一块看板上，按频率给保险库里的每个人分类了 |
+| OG title | 现在你可以在一块看板上，按频率给保险库里的每个人分类了 |
+| OG description | 每个保险库都有一块“保持联系”看板，每个频率一列，还有一列放着你还没决定的人。拖动一张卡片，Monica 就知道你想多久重新联系一次。 |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-board-zh.jpg?v=bcce01c3 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 现在你可以在一块看板上，按频率给保险库里的每个人分类了 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/blog/keep-in-touch/
 
 | Field | Content |
@@ -600,11 +619,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /zh/blog/page/2/ |
 | Canonical | https://www.monicahq.com/zh/blog/page/2/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 2 页，共 5 页） |
-| Meta description | 浏览 Monica 博客第 2 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| SEO title | Monica 博客：版本更新与产品决策（第 2 页，共 6 页） |
+| Meta description | 浏览 Monica 博客第 2 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 2 页，共 5 页） |
-| OG description | 浏览 Monica 博客第 2 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| OG title | Monica 博客：版本更新与产品决策（第 2 页，共 6 页） |
+| OG description | 浏览 Monica 博客第 2 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica 博客 |
@@ -619,11 +638,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /zh/blog/page/3/ |
 | Canonical | https://www.monicahq.com/zh/blog/page/3/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 3 页，共 5 页） |
-| Meta description | 浏览 Monica 博客第 3 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| SEO title | Monica 博客：版本更新与产品决策（第 3 页，共 6 页） |
+| Meta description | 浏览 Monica 博客第 3 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 3 页，共 5 页） |
-| OG description | 浏览 Monica 博客第 3 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| OG title | Monica 博客：版本更新与产品决策（第 3 页，共 6 页） |
+| OG description | 浏览 Monica 博客第 3 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica 博客 |
@@ -638,11 +657,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /zh/blog/page/4/ |
 | Canonical | https://www.monicahq.com/zh/blog/page/4/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 4 页，共 5 页） |
-| Meta description | 浏览 Monica 博客第 4 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| SEO title | Monica 博客：版本更新与产品决策（第 4 页，共 6 页） |
+| Meta description | 浏览 Monica 博客第 4 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 4 页，共 5 页） |
-| OG description | 浏览 Monica 博客第 4 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| OG title | Monica 博客：版本更新与产品决策（第 4 页，共 6 页） |
+| OG description | 浏览 Monica 博客第 4 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica 博客 |
@@ -657,11 +676,30 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /zh/blog/page/5/ |
 | Canonical | https://www.monicahq.com/zh/blog/page/5/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 5 页，共 5 页） |
-| Meta description | 浏览 Monica 博客第 5 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| SEO title | Monica 博客：版本更新与产品决策（第 5 页，共 6 页） |
+| Meta description | 浏览 Monica 博客第 5 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 5 页，共 5 页） |
-| OG description | 浏览 Monica 博客第 5 页，共 5 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| OG title | Monica 博客：版本更新与产品决策（第 5 页，共 6 页） |
+| OG description | 浏览 Monica 博客第 5 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica 博客 |
+| Secondary keywords | Monica 版本说明, Monica 产品更新 |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/blog/page/6/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/page/6/ |
+| Canonical | https://www.monicahq.com/zh/blog/page/6/ |
+| Search intent | Browse editorial articles |
+| SEO title | Monica 博客：版本更新与产品决策（第 6 页，共 6 页） |
+| Meta description | 浏览 Monica 博客第 6 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
+| H1 | 博客 |
+| OG title | Monica 博客：版本更新与产品决策（第 6 页，共 6 页） |
+| OG description | 浏览 Monica 博客第 6 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
 | OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica 博客 |
@@ -3288,6 +3326,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList |
 | Primary keyword | Monica 使用条款 |
 | Secondary keywords | Monica 服务条款 |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/tools/vcard-to-csv/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/tools/vcard-to-csv/ |
+| Canonical | https://www.monicahq.com/zh/tools/vcard-to-csv/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | 免费 vCard 转 CSV 转换器：在线转换 VCF 文件 |
+| Meta description | 把 VCF 和 vCard 文件转换成 CSV，用于 Excel、Google Sheets 和联系人导入。免费，无需账号，在你的设备上处理。 |
+| H1 | 免费的 vCard 转 CSV 转换器 |
+| OG title | 免费的 vCard 转 CSV 转换器，在你的设备上完成 — Monica |
+| OG description | 把 VCF 文件转换成 CSV，用于 Excel、Google Sheets、Google Contacts 或 Outlook。不上传任何内容，也无需账号。 |
+| OG image | https://www.monicahq.com/og/vcardToCsv-zh.jpg?v=8bdbf757 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard 转 CSV 工具 |
+| Secondary keywords | VCF 转 CSV, VCF 转 Excel |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 

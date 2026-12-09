@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "partial-dates.vcf",
+      "size": 1018,
+      "versions": [
+        "3.0",
+        "4.0"
+      ],
+      "contacts": 15,
+      "skipped": 0,
+      "warnings": 3,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 15,
+  "skipped": 0,
+  "warnings": 3,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "date-unreadable",
+      "fileIndex": 0,
+      "recordIndex": 10,
+      "property": "BDAY"
+    },
+    {
+      "severity": "warning",
+      "code": "date-unreadable",
+      "fileIndex": 0,
+      "recordIndex": 12,
+      "property": "BDAY"
+    },
+    {
+      "severity": "warning",
+      "code": "date-unreadable",
+      "fileIndex": 0,
+      "recordIndex": 14,
+      "property": "BDAY"
+    }
+  ],
+  "diagnosticsTotal": 3
+}

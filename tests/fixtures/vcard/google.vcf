@@ -1,0 +1,24 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Lucie Okafor
+N:Okafor;Lucie;;;
+EMAIL;TYPE=INTERNET;TYPE=HOME:lucie@example.com
+EMAIL;TYPE=INTERNET;TYPE=WORK:l.okafor@work.example
+TEL;TYPE=CELL:+44 7700 900123
+TEL;TYPE=WORK:+44 20 7946 0958
+ADR;TYPE=HOME:;;12 Baker Street;London;;NW1 6XE;United Kingdom
+ORG:Contoso
+TITLE:Engineer
+BDAY:--06-21
+item1.URL:http\://lucie.example
+item1.X-ABLabel:BLOG
+NOTE:First line\nSecond line
+CATEGORIES:myContacts,Book club
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Jordan García
+N:García;Jordan;;;
+EMAIL;TYPE=INTERNET:jordan@example.com
+CATEGORIES:myContacts
+END:VCARD

@@ -1,0 +1,4 @@
+Name Prefix,First Name,Middle Name,Last Name,Name Suffix,Nickname,E-mail 1 - Label,E-mail 1 - Value,E-mail 2 - Label,E-mail 2 - Value,Phone 1 - Label,Phone 1 - Value,Phone 2 - Label,Phone 2 - Value,Address 1 - Label,Address 1 - Country,Address 1 - Street,Address 1 - Extended Address,Address 1 - City,Address 1 - Region,Address 1 - Postal Code,Address 1 - PO Box,Organization Name,Organization Title,Organization Department,Birthday,Website 1 - Label,Website 1 - Value,Notes,Labels
+,Lucie,,Okafor,,,Home,lucie@example.com,Work,l.okafor@work.example,Mobile,+44 7700 900123,Work,+44 20 7946 0958,Home,United Kingdom,12 Baker Street,,London,,NW1 6XE,,Contoso,Engineer,,--06-21,BLOG,http://lucie.example,"First line
+Second line",myContacts ::: Book club
+,Jordan,,García,,,Other,jordan@example.com,,,,,,,,,,,,,,,,,,,,,,myContacts

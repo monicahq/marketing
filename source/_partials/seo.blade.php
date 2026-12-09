@@ -240,6 +240,29 @@
     }
 
     /**
+     * The free vCard to CSV converter is an application of its own, which
+     * runs in the browser and costs nothing. No rating: there is no review
+     * data to give one.
+     */
+    if ($page->page === 'vcardToCsv') {
+        $structuredData['@graph'][] = [
+            '@type' => 'WebApplication',
+            '@id' => $canonical . '#app',
+            'name' => $page->t('meta.breadcrumb.vcardToCsv'),
+            'url' => $canonical,
+            'description' => $description,
+            'applicationCategory' => 'UtilitiesApplication',
+            'operatingSystem' => 'Web',
+            'browserRequirements' => 'Requires JavaScript',
+            'inLanguage' => $page->languageTag(),
+            'isAccessibleForFree' => true,
+            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => $page->plans['currency']],
+            'mainEntityOfPage' => ['@id' => $webPage],
+            'publisher' => ['@id' => $organization],
+        ];
+    }
+
+    /**
      * Editorial pages identify their author and modification date. Posts and
      * guides have a publication date; the handbook does not invent one from
      * its last update. Translated articles declare their actual language.

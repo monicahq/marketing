@@ -4,7 +4,9 @@
 # steps with an upload on the end.
 #
 # The build is the check. A missing translation key and a dead link both throw
-# during a production build, so a failure never reaches the deploy step. See
+# during a production build, so a failure never reaches the deploy step. The
+# type check and the unit tests run before it, the browser tests after it, and
+# any of them failing stops the deploy too. See
 # bootstrap.php and scripts/links/check.php.
 name: CI
 
@@ -28,7 +30,7 @@ concurrency:
 
 jobs:
   build:
-    name: ${{ case(github.event_name == 'pull_request', 'Build and check links', 'Build and deploy') }}
+    name: ${{ case(github.event_name == 'pull_request', 'Test, build and check links', 'Test, build and deploy') }}
     runs-on: ubuntu-latest
 
     permissions:
@@ -59,6 +61,14 @@ jobs:
       - name: Install node dependencies
         run: npm ci
 
+      # The converter's engine and its configuration files. Fast and needing
+      # nothing built, so they run first and fail a pull request early.
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
       - name: Build the site
         # Only lifts the GitHub API rate limit for the star count, which is
         # shared with everything else on this runner's IP. A failed call falls
@@ -66,6 +76,24 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run build
+
+      # In the three engines the site supports, against the build_production/
+      # just written, so what is tested is exactly what the next step uploads,
+      # and a failure here stops the deploy. Browsers are installed with their
+      # system libraries, which the runner image does not carry.
+      - name: Install the test browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Browser tests
+        run: npm run test:e2e
+
+      - name: Upload the browser test traces
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: playwright-traces
+          path: test-results/
+          retention-days: 7
 
       - name: Deploy to Cloudflare Pages
         # Cloudflare builds nothing: a Pages build image has no PHP, so it

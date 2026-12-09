@@ -22,3 +22,8 @@
 # logs
 npm-debug.log*
 hot
+
+# browser tests
+/test-results/
+/playwright-report/
+/tests/fixtures/vcard/generated/

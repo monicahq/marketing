@@ -23,6 +23,9 @@ export default defineConfig(({ command }) => ({
     // loads fine. Only on `build`: the dev server is addressed by origin
     // alone, so a base there would break every module URL.
     base: command === 'build' ? '/assets/build/' : '/',
+    // The converter's worker (source/_assets/js/tools/vcard-to-csv/worker.ts)
+    // is a module worker, built as its own file and fetched only when used.
+    worker: { format: 'es' },
     plugins: [
         ...(command === 'build' ? withoutJigsawBuild : (plugins) => plugins)(
             jigsaw({

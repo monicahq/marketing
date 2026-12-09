@@ -1,0 +1,4 @@
+﻿First Name,Last Name,Middle Name,Name Prefix,Name Suffix,Full Name,Nickname,Email 1,Email 1 Type,Phone 1,Phone 1 Type,Phone 2,Phone 2 Type,Phone 3,Phone 3 Type,Company,Department,Job Title,Role,Birthday,Anniversary,Address 1 Type,Address 1 PO Box,Address 1 Extended,Address 1 Street,Address 1 City,Address 1 Region,Address 1 Postal Code,Address 1 Country,Notes,Categories,UID
+Jürgen,Müller,,,,Jürgen Müller,,juergen@example.com,home,'+49 151 23456789,"cell, pref",'+49 30 1234567,home,'+49 30 7654321,"work, fax",,,,,1985-07-09,,home,,,Straße des 17. Juni 1,Berlin,,10623,Deutschland,"Erste Zeile
+Zweite Zeile mit einem sehr langen Text, der umgebrochen wurde.",,
+Kenji,Nakamura,,,,Kenji Nakamura,,,,090-1234-5678,cell,,,,,,,,,,,,,,,,,,,,,

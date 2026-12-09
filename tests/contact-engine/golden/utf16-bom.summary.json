@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "utf16-bom.vcf",
+      "size": 330,
+      "versions": [
+        "3.0"
+      ],
+      "contacts": 2,
+      "skipped": 0,
+      "warnings": 0,
+      "failed": false,
+      "encoding": "utf-16le"
+    }
+  ],
+  "contacts": 2,
+  "skipped": 0,
+  "warnings": 0,
+  "diagnostics": [],
+  "diagnosticsTotal": 0
+}

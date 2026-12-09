@@ -66,6 +66,11 @@
                 ['label' => $page->t('footer.compareFolk'), 'href' => $page->route('compareFolk')],
                 ['label' => $page->t('footer.compareMesh'), 'href' => $page->route('compareMesh')],
             ],
+        ], [
+            'label' => $page->t('footer.toolsLabel'),
+            'links' => [
+                ['label' => $page->t('footer.vcardToCsv'), 'href' => $page->route('vcardToCsv')],
+            ],
         ]],
     ];
 

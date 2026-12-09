@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "outlook-21-qp.vcf",
+      "size": 727,
+      "versions": [
+        "2.1"
+      ],
+      "contacts": 1,
+      "skipped": 0,
+      "warnings": 3,
+      "failed": false,
+      "encoding": "windows-1252"
+    }
+  ],
+  "contacts": 1,
+  "skipped": 0,
+  "warnings": 3,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "LABEL"
+    },
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "X-MS-OL-DEFAULT-POSTAL-ADDRESS"
+    },
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "X-MS-OL-DESIGN"
+    }
+  ],
+  "diagnosticsTotal": 3
+}

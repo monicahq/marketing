@@ -1486,6 +1486,26 @@ return [
         // is the protocol's name in every language, so the slug is too.
         'mcpServer' => ['en' => 'mcp', 'fr' => 'mcp', 'de' => 'mcp', 'es' => 'mcp', 'pt' => 'mcp', 'nl' => 'mcp', 'zh' => 'mcp', 'ru' => 'mcp'],
 
+        // Free tools, useful without an account. `tools` is only the prefix
+        // they nest under, like `features`: there is no index page yet, so it
+        // is `pageless`, and bootstrap.php sends each locale's prefix to the
+        // converter with a 301.
+        'tools' => ['en' => 'tools', 'fr' => 'outils', 'de' => 'werkzeuge', 'es' => 'herramientas', 'pt' => 'ferramentas', 'nl' => 'tools', 'zh' => 'tools', 'ru' => 'instrumenty'],
+
+        // "Free vCard to CSV converter": reads contact files in the reader's
+        // browser and writes a CSV, with nothing uploaded. Its slug is
+        // translated after the prefix, as a feature page's is.
+        'vcardToCsv' => [
+            'en' => 'tools/vcard-to-csv',
+            'fr' => 'outils/vcard-en-csv',
+            'de' => 'werkzeuge/vcard-zu-csv',
+            'es' => 'herramientas/vcard-a-csv',
+            'pt' => 'ferramentas/vcard-para-csv',
+            'nl' => 'tools/vcard-naar-csv',
+            'zh' => 'tools/vcard-to-csv',
+            'ru' => 'instrumenty/vcard-v-csv',
+        ],
+
         // How the project is run and why, as its maintainer writes it down.
         // Built from $handbookSlugs above, which names the locales its
         // articles are written in. The header and the footer link to it
@@ -1502,7 +1522,7 @@ return [
      * Route keys with no page behind them. The sitemap skips them, because a
      * sitemap entry is a promise that the URL answers.
      */
-    'pageless' => ['features'],
+    'pageless' => ['features', 'tools'],
 
     // ------------------------------------------------------------------ llms
 
@@ -1525,6 +1545,7 @@ return [
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
+        'Tools' => ['vcardToCsv'],
         'Handbook' => ['handbook'],
         'Guides' => ['guides'],
         'Blog' => ['blog'],
@@ -1589,6 +1610,7 @@ return [
         'guides' => '2026-12-09',
         'support' => '2026-11-20',
         'sales' => '2026-11-24',
+        'vcardToCsv' => '2026-12-09',
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',

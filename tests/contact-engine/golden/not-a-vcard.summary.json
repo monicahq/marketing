@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "not-a-vcard.vcf",
+      "size": 63,
+      "versions": [],
+      "contacts": 0,
+      "skipped": 0,
+      "warnings": 0,
+      "failed": true,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "file-not-vcard",
+      "fileIndex": 0
+    }
+  ],
+  "diagnosticsTotal": 1
+}

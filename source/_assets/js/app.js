@@ -9,8 +9,9 @@
  *                 instead of tearing the document down, so the stylesheet, the
  *                 webfont and this script survive the navigation.
  *   Alpine        the billing toggle, on the pricing page and the homepage,
- *                 and the pricing page's calculator and FAQ filters. Nothing
- *                 else.
+ *                 the pricing page's calculator and FAQ filters, and the
+ *                 vCard to CSV converter, whose code is loaded only on its
+ *                 own page (see the end of this file). Nothing else.
  *
  * Besides those, a few small listeners in plain JavaScript: the header menus,
  * the support address, the screenshot lightbox and a guide's reading
@@ -182,6 +183,39 @@ Alpine.data('pricingFaq', (state) => ({
  * watching there and initialises the new tree. Calling `Alpine.initTree` on top
  * of that would bind every directive twice. (A project using Turbo's morph
  * refreshes does need the hook, because morph patches nodes in place.) */
+/* The vCard to CSV converter (_partials/vcard-to-csv/) is the one page whose
+ * script would weigh on every other, so it is not in this file. Its markup
+ * carries `x-ignore`, which makes Alpine skip it, and `data-vcard-converter`.
+ * On a page that has one, its controller is imported (a file of its own,
+ * fetched only here), registered, and the section handed to Alpine. Its
+ * worker, which holds the parser, is a third file, fetched only when a
+ * reader adds a file.
+ *
+ * On `turbo:load`, which also fires for the first page, because a Turbo
+ * visit can bring the converter in without a new document. This is the one
+ * `initTree` on the site, and it binds nothing twice: Alpine's observer
+ * skipped the section because of `x-ignore`. */
+document.addEventListener('turbo:load', async () => {
+    const converters = document.querySelectorAll('[data-vcard-converter][x-ignore]');
+
+    if (converters.length === 0) {
+        return;
+    }
+
+    const { vcardConverter } = await import('./tools/vcard-to-csv/controller');
+    Alpine.data('vcardConverter', vcardConverter);
+
+    for (const converter of converters) {
+        if (converter.isConnected && converter.hasAttribute('x-ignore')) {
+            // `x-ignore` leaves a flag on the element that outlives the
+            // attribute, and `initTree` would still skip it.
+            converter.removeAttribute('x-ignore');
+            delete converter._x_ignore;
+            Alpine.initTree(converter);
+        }
+    }
+});
+
 Alpine.start();
 
 /* The features and docs menus in the header and the language menus in the header and the footer are

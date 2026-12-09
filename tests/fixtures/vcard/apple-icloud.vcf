@@ -1,0 +1,57 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 18.2//EN
+N:Martin;Alice;Claire;;
+FN:Alice Martin
+NICKNAME:Ali
+ORG:Northwind Studio;Design\, Research;
+TITLE:Lead designer
+EMAIL;type=INTERNET;type=HOME;type=pref:alice@example.com
+EMAIL;type=INTERNET;type=WORK:alice@work.example
+item1.EMAIL;type=INTERNET:alice.studio@example.org
+item1.X-ABLabel:Studio
+TEL;type=CELL;type=VOICE;type=pref:+1 (514) 555-0101
+TEL;type=HOME;type=VOICE:514-555-0102
+item2.TEL:514-555-0199
+item2.X-ABLabel:_$!<Other>!$_
+item3.ADR;type=HOME;type=pref:;;123 Rue Saint-Denis;Montréal;QC;H2X 3K8;Canada
+item3.X-ABADR:ca
+item4.URL;type=pref:https\://alice.example
+item4.X-ABLabel:_$!<HomePage>!$_
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-03-14
+item5.X-ABDATE;type=pref:2015-06-20
+item5.X-ABLabel:_$!<Anniversary>!$_
+NOTE:Met at the design meetup.\nLikes \"long\" walks\; tea\, not coffee.
+PHOTO;ENCODING=b;TYPE=JPEG:AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKiss
+ AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Nj
+ c4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1u
+ b3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6ChoqOkpa
+ anqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna29zd
+ 3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/wABAgMEBQYHCAkKCwwNDg8QERITFB
+ UWFxgZGhscHR4fICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj9AQUJDREVGR0hJSktM
+ TU5PUFFSU1RVVldYWVpbXF1eX2BhYmNkZWZnaGlqa2xtbm9wcXJzdHV2d3h5ent8fX5/gIGCg4
+ SFhoeIiYqLjI2Oj5CRkpOUlZaXmJmam5ydnp+goaKjpKWmp6ipqqusra6vsLGys7S1tre4ubq7
+ vL2+v8DBwsPExcbHyMnKy8zNzs/Q0dLT1NXW19jZ2tvc3d7f4OHi4+Tl5ufo6err7O3u7/Dx8v
+ P09fb3+Pn6+/z9/v8AAQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkq
+ KywtLi8wMTIzNDU2Nzg5Ojs8PT4/QEFCQ0RFRkdISUpLTE1OT1BRUlNUVVZXWFlaW1xdXl9gYW
+ JjZGVmZ2hpamtsbW5vcHFyc3R1dnd4eXp7fH1+f4CBgoOEhYaHiImKi4yNjo+QkZKTlJWWl5iZ
+ mpucnZ6foKGio6SlpqeoqaqrrK2ur7CxsrO0tba3uLm6u7y9vr/AwcLDxMXGx8jJysvMzc7P0N
+ HS09TV1tfY2drb3N3e3+Dh4uPk5ebn6Onq6+zt7u/w8fLz9PX29/j5+vv8/f7/
+X-SOCIALPROFILE;type=twitter:x-apple:alicemartin
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Dubois;Théo;;;
+FN:Théo Dubois
+EMAIL;type=INTERNET;type=HOME:theo@example.com
+TEL;type=IPHONE;type=CELL;type=VOICE:+33 6 12 34 56 78
+BDAY:1990-11-02
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:Northwind Studio
+ORG:Northwind Studio;
+X-ABShowAs:COMPANY
+TEL;type=WORK;type=VOICE:+1 514 555 0150
+END:VCARD

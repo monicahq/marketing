@@ -1,0 +1,30 @@
+Some text an exporter wrote before the first card.
+BEGIN:VCARD
+VERSION:3.0
+FN:Camille Laurent
+EMAIL:camille@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Diego Costa
+EMAIL:diego@example.com
+BEGIN:VCARD
+VERSION:3.0
+FN:Elif Andersen
+this line has no colon
+:no name here
+TEL:+45 12 34 56 78
+X-CUSTOM-FIELD:something
+X-CUSTOM-FIELD:something else
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Hana Tanaka
+EMAIL:hana@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Unfinished Card

@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "latin1-no-charset.vcf",
+      "size": 103,
+      "versions": [
+        "3.0"
+      ],
+      "contacts": 1,
+      "skipped": 0,
+      "warnings": 1,
+      "failed": false,
+      "encoding": "windows-1252"
+    }
+  ],
+  "contacts": 1,
+  "skipped": 0,
+  "warnings": 1,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "encoding-assumed",
+      "fileIndex": 0
+    }
+  ],
+  "diagnosticsTotal": 1
+}
