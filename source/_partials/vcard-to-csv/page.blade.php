@@ -22,3 +22,4 @@
 @include('_partials.vcard-to-csv.privacy')
 @include('_partials.faq', ['title' => $copy['faq']['title'], 'items' => $copy['faq']['items'], 'container' => 'max-w-[1088px] px-4 md:px-6'])
 @include('_partials.tool-related', ['related' => $copy['related'], 'route' => 'csvToVcard'])
+@include('_partials.tool-related', ['related' => $copy['viewer'], 'route' => 'vcardViewer', 'id' => 'tool-viewer'])

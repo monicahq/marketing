@@ -3,7 +3,8 @@
  * tests/fixtures/vcard/generated/synthetic-<count>.vcf, plus photo-large.vcf
  * (a few cards carrying multi-megabyte photos), and
  * tests/fixtures/csv/generated/synthetic-<count>.csv for the CSV to vCard
- * converter. Gitignored, because they are large and this script makes the
+ * converter, and tests/fixtures/viewer/generated/synthetic-viewer-<count>.vcf
+ * for the vCard viewer's browser tests. Gitignored, because they are large and this script makes the
  * same bytes every time from the same seed.
  *
  *     node scripts/fixtures/synthetic.mjs            # 100, 1000, 10000, 50000
@@ -18,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const out = join(root, 'tests/fixtures/vcard/generated');
 const csvOut = join(root, 'tests/fixtures/csv/generated');
+const viewerOut = join(root, 'tests/fixtures/viewer/generated');
 
 const FIRST = ['Alice', 'Théo', 'Lucie', 'Jordan', 'Amara', 'Kenji', 'Sofia', 'Mateo', 'Noor', 'Ingrid', 'Ravi', 'Zoé', 'Mei', 'Lukas', 'Camille', 'Hana', 'Diego', 'Elif', 'Aisha', 'Yuki'];
 const LAST = ['Martin', 'Nakamura', 'Okafor', 'García', 'Dubois', 'Lindqvist', 'Haddad', 'Kowalski', 'Moreau', 'Patel', 'Rossi', 'Silva', 'Novak', 'Fischer', 'Chen', 'Mensah'];
@@ -129,5 +131,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     for (const count of counts.length > 0 ? counts : [1000, 10000, 50000]) {
         writeFileSync(join(csvOut, `synthetic-${count}.csv`), syntheticCsv(count));
         console.log(`synthetic-${count}.csv`);
+    }
+
+    mkdirSync(viewerOut, { recursive: true });
+
+    for (const count of counts.length > 0 ? counts : [1000, 5000, 50000]) {
+        writeFileSync(join(viewerOut, `synthetic-viewer-${count}.vcf`), synthetic(count));
+        console.log(`synthetic-viewer-${count}.vcf`);
     }
 }

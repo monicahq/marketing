@@ -1519,6 +1519,19 @@ return [
             'ru' => 'instrumenty/csv-v-vcard',
         ],
 
+        // "Free vCard viewer", the third: opens VCF files in the reader's
+        // browser to read them, without converting or importing anything.
+        'vcardViewer' => [
+            'en' => 'tools/vcard-viewer',
+            'fr' => 'outils/visionneuse-vcard',
+            'de' => 'werkzeuge/vcard-viewer',
+            'es' => 'herramientas/visor-vcard',
+            'pt' => 'ferramentas/visualizador-vcard',
+            'nl' => 'tools/vcard-viewer',
+            'zh' => 'tools/vcard-viewer',
+            'ru' => 'instrumenty/prosmotr-vcard',
+        ],
+
         // How the project is run and why, as its maintainer writes it down.
         // Built from $handbookSlugs above, which names the locales its
         // articles are written in. The header and the footer link to it
@@ -1558,7 +1571,7 @@ return [
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
-        'Tools' => ['vcardToCsv', 'csvToVcard'],
+        'Tools' => ['vcardToCsv', 'csvToVcard', 'vcardViewer'],
         'Handbook' => ['handbook'],
         'Guides' => ['guides'],
         'Blog' => ['blog'],
@@ -1625,6 +1638,7 @@ return [
         'sales' => '2026-11-24',
         'vcardToCsv' => '2026-12-09',
         'csvToVcard' => '2026-12-09',
+        'vcardViewer' => '2026-12-09',
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',

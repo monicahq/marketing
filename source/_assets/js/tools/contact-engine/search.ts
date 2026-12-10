@@ -29,6 +29,7 @@ export function matches(contact: Contact, query: string): boolean {
     return digits.length >= 3 && contact.phones.some((phone) => phone.value.replace(/\D/g, '').includes(digits));
 }
 
-function fold(text: string): string {
+/** Lower case without accents: "Zoé" and "ZOE" both give "zoe". */
+export function fold(text: string): string {
     return text.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase();
 }

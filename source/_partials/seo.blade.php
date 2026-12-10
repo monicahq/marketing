@@ -240,11 +240,11 @@
     }
 
     /**
-     * Each free converter is an application of its own, which runs in the
+     * Each free tool is an application of its own, which runs in the
      * browser and costs nothing. No rating: there is no review data to give
      * one.
      */
-    if (in_array($page->page, ['vcardToCsv', 'csvToVcard'], true)) {
+    if (in_array($page->page, ['vcardToCsv', 'csvToVcard', 'vcardViewer'], true)) {
         $structuredData['@graph'][] = [
             '@type' => 'WebApplication',
             '@id' => $canonical . '#app',

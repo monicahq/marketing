@@ -1,0 +1,356 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 18.1//EN
+N:Martin;Alice;Claire;;
+FN:Alice Martin
+NICKNAME:Ali
+ORG:Studio North;Design
+TITLE:Lead designer
+EMAIL;type=INTERNET;type=HOME;type=pref:alice.martin@example.com
+EMAIL;type=INTERNET;type=WORK:alice@studionorth.example
+item1.TEL;type=pref:+1 514-555-0101
+item1.X-ABLabel:_$!<Mobile>!$_
+TEL;type=WORK;type=VOICE:+1 514-555-0144
+ADR;type=HOME;type=pref:;;4410 Av. du Parc;Montréal;QC;H2V 4E7;Canada
+item2.URL:https://alicemartin.example/portfolio
+item2.X-ABLabel:Portfolio
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-03-12
+item3.X-ABRELATEDNAMES:Théo Martin
+item3.X-ABLabel:_$!<Brother>!$_
+NOTE:Met at Camille’s wedding in Lyon.\nPrefers a text to a call.\nAllergic to peanuts.
+CATEGORIES:Friends,Montréal
+X-SPOTIFY-PROFILE:alice.m
+X-SOCIALPROFILE;type=mastodon:https://social.example/@alicem
+UID:5B1E4B39-91F3-4D7E-A2C8-0F6B3D9E1001
+REV:2026-10-02T09:14:00Z
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Nakamura;Kenji;;;
+FN:Kenji Nakamura
+ORG:Harbor & Pine
+TITLE:Architect
+EMAIL;type=INTERNET;type=WORK:kenji@harborpine.example
+TEL;type=CELL:+1 416-555-0163
+PHOTO;VALUE=uri:https://photos.example.com/kenji-nakamura.jpg
+UID:5B1E6A28-91F3-4D7E-A2C8-0F6B3D9E1002
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Okafor;Jordan;;;
+FN:Jordan Okafor
+ORG:Kettle Labs
+EMAIL;type=INTERNET;type=WORK:jordan.okafor@example.com
+TEL;type=CELL:+1 503-555-0172
+BDAY:1987-14-03
+UID:5B1E8917-91F3-4D7E-A2C8-0F6B3D9E1003
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Haddad;Amara;;;
+FN:Amara Haddad
+ORG:Open Orchard
+TITLE:Teacher
+EMAIL;type=INTERNET;type=HOME:amara.haddad@example.com
+TEL;type=CELL:+1 514-555-0139
+UID:5B1EA806-91F3-4D7E-A2C8-0F6B3D9E1004
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+EMAIL;type=INTERNET:deliveries@kettlelabs.example
+TEL;type=WORK:+1 503-555-0198
+UID:5B1EC6F5-91F3-4D7E-A2C8-0F6B3D9E1005
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Bernard;Lucie;;;
+FN:Lucie Bernard
+EMAIL;type=INTERNET;type=HOME:lucie.bernard@example.com
+TEL;type=CELL:+1 514-555-0143
+ADR;type=HOME:;;625 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B1EE5E4-91F3-4D7E-A2C8-0F6B3D9E1006
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Rossi;Mateo;;;
+FN:Mateo Rossi
+ORG:Open Orchard
+TITLE:Writer
+EMAIL;type=INTERNET;type=HOME:mateo.rossi@example.com
+UID:5B1F04D3-91F3-4D7E-A2C8-0F6B3D9E1007
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Patel;Noor;;;
+FN:Noor Patel
+TEL;type=CELL:+1 514-555-0184
+BDAY:1971-06-09
+UID:5B1F23C2-91F3-4D7E-A2C8-0F6B3D9E1008
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:García;Sofia;;;
+FN:Sofia García
+EMAIL;type=INTERNET;type=HOME:sofia.garcia@example.com
+PHOTO;ENCODING=b;TYPE=SVG:PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==
+UID:5B1F42B1-91F3-4D7E-A2C8-0F6B3D9E1009
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Kowalski;Ravi;;;
+FN:Ravi Kowalski
+EMAIL;type=INTERNET;type=HOME:ravi.kowalski@example.com
+TEL;type=CELL:+1 514-555-0134
+UID:5B1F61A0-91F3-4D7E-A2C8-0F6B3D9E1010
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Laurent;Zoé;;;
+FN:Zoé Laurent
+ORG:Open Orchard
+TITLE:Designer
+EMAIL;type=INTERNET;type=HOME:zoe.laurent@example.com
+TEL;type=CELL:+1 514-555-0192
+BDAY:1976-04-11
+UID:5B1F808F-91F3-4D7E-A2C8-0F6B3D9E1011
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Lindqvist;Ingrid;;;
+FN:Ingrid Lindqvist
+TEL;type=HOME:+46 8 555 012 34
+URL;type=WORK:https://cedarbooks.example/events/autumn-reading-series/2026/community-garden-evening?ref=newsletter
+NOTE:Looks after the community garden on Rue Saint-Denis and keeps the key to the shed. Ask
+  her before borrowing the long ladder.
+UID:5B1F9F7E-91F3-4D7E-A2C8-0F6B3D9E1012
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Mensah;Oluwaseun;;;
+FN:Oluwaseun Mensah
+ORG:Kettle Labs
+TITLE:Engineer
+EMAIL;type=INTERNET;type=HOME:oluwaseun.mensah@example.com
+TEL;type=CELL:+1 514-555-0186
+UID:5B1FBE6D-91F3-4D7E-A2C8-0F6B3D9E1013
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Chen;Mei;;;
+FN:Mei Chen
+EMAIL;type=INTERNET;type=HOME:mei.chen@example.com
+TEL;type=CELL:+1 514-555-0173
+UID:5B1FDD5C-91F3-4D7E-A2C8-0F6B3D9E1014
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Leroy;Sam;;;
+FN:Sam Leroy
+EMAIL;type=INTERNET;type=HOME:sam.leroy@example.com
+UID:5B1FFC4B-91F3-4D7E-A2C8-0F6B3D9E1015
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Fischer;Lukas;;;
+FN:Lukas Fischer
+ORG:Harbor & Pine
+TITLE:Writer
+EMAIL;type=INTERNET;type=WORK:lukas@work.example
+TEL;type=HOME:+1 514-555-0246
+BDAY:1963-12-07
+UID:5B201B3A-91F3-4D7E-A2C8-0F6B3D9E1016
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Andersen;Camille;;;
+FN:Camille Andersen
+ORG:Kettle Labs
+TITLE:Engineer
+EMAIL;type=INTERNET;type=HOME:camille.andersen@example.com
+UID:5B203A29-91F3-4D7E-A2C8-0F6B3D9E1017
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Tanaka;Hana;;;
+FN:Hana Tanaka
+EMAIL;type=INTERNET;type=HOME:hana.tanaka@example.com
+EMAIL;type=INTERNET;type=WORK:hana@work.example
+TEL;type=CELL:+1 514-555-0116
+TEL;type=HOME:+1 514-555-0264
+BDAY:1989-06-20
+ADR;type=HOME:;;803 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B205918-91F3-4D7E-A2C8-0F6B3D9E1018
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Costa;Diego;;;
+FN:Diego Costa
+ORG:Harbor & Pine
+TITLE:Accountant
+EMAIL;type=INTERNET;type=HOME:diego.costa@example.com
+TEL;type=CELL:+1 514-555-0191
+ADR;type=HOME:;;820 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B207807-91F3-4D7E-A2C8-0F6B3D9E1019
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Παππά;Ελένη;;;
+FN:Ελένη Παππά
+EMAIL;type=INTERNET;type=HOME:eleni.pappa@example.gr
+TEL;type=CELL:+30 691 555 0134
+BDAY:1992-08-30
+UID:5B2096F6-91F3-4D7E-A2C8-0F6B3D9E1020
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Novak;Elif;;;
+FN:Elif Novak
+ORG:Open Orchard
+TITLE:Product manager
+EMAIL;type=INTERNET;type=HOME:elif.novak@example.com
+TEL;type=CELL:+1 514-555-0128
+BDAY:1990-09-20
+UID:5B20B5E5-91F3-4D7E-A2C8-0F6B3D9E1021
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Silva;Tomás;;;
+FN:Tomás Silva
+ORG:Studio North
+TITLE:Accountant
+EMAIL;type=INTERNET;type=HOME:tomas.silva@example.com
+TEL;type=HOME:+1 514-555-0288
+UID:5B20D4D4-91F3-4D7E-A2C8-0F6B3D9E1022
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Ibrahim;Aisha;;;
+FN:Aisha Ibrahim
+EMAIL;type=INTERNET;type=HOME:aisha.ibrahim@example.com
+TEL;type=CELL:+1 514-555-0174
+BDAY:1969-05-25
+UID:5B20F3C3-91F3-4D7E-A2C8-0F6B3D9E1023
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Moreau;Pierre;;;
+FN:Pierre Moreau
+ORG:Bluefield Health
+TITLE:Writer
+EMAIL;type=INTERNET;type=HOME:pierre.moreau@example.com
+TEL;type=CELL:+1 514-555-0127
+UID:5B2112B2-91F3-4D7E-A2C8-0F6B3D9E1024
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Weber;Yuki;;;
+FN:Yuki Weber
+TEL;type=CELL:+1 514-555-0167
+TEL;type=HOME:+1 514-555-0254
+UID:5B2131A1-91F3-4D7E-A2C8-0F6B3D9E1025
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Dubois;Nadia;;;
+FN:Nadia Dubois
+EMAIL;type=INTERNET;type=HOME:nadia.dubois@example.com
+EMAIL;type=INTERNET;type=WORK:nadia@work.example
+TEL;type=CELL:+1 514-555-0124
+UID:5B215090-91F3-4D7E-A2C8-0F6B3D9E1026
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Leroy;Sam;;;
+FN:Sam Leroy
+ORG:Open Orchard
+EMAIL;type=INTERNET;type=WORK:s.leroy@openorchard.example
+TEL;type=WORK:+33 1 55 50 12 30
+UID:5B216F7F-91F3-4D7E-A2C8-0F6B3D9E1027
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Garnier;Léa;;;
+FN:Léa Garnier
+EMAIL;type=INTERNET;type=HOME:lea.garnier@example.com
+TEL;type=CELL:+1 514-555-0112
+ADR;type=HOME:;;660 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B218E6E-91F3-4D7E-A2C8-0F6B3D9E1028
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Benali;Omar;;;
+FN:Omar Benali
+ORG:Atelier Lune
+TITLE:Engineer
+EMAIL;type=INTERNET;type=HOME:omar.benali@example.com
+EMAIL;type=INTERNET;type=WORK:omar@work.example
+TEL;type=CELL:+1 514-555-0183
+UID:5B21AD5D-91F3-4D7E-A2C8-0F6B3D9E1029
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Olsen;Freya;;;
+FN:Freya Olsen
+EMAIL;type=INTERNET;type=HOME:freya.olsen@example.com
+TEL;type=CELL:+1 514-555-0174
+BDAY:1965-01-04
+ADR;type=HOME:;;18 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B21CC4C-91F3-4D7E-A2C8-0F6B3D9E1030
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Berg;Jonas;;;
+FN:Jonas Berg
+EMAIL;type=INTERNET;type=WORK:jonas@work.example
+TEL;type=CELL:+1 514-555-0127
+BDAY:1978-12-12
+UID:5B21EB3B-91F3-4D7E-A2C8-0F6B3D9E1031
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Fabre;Inès;;;
+FN:Inès Fabre
+EMAIL;type=INTERNET;type=HOME:ines.fabre@example.com
+TEL;type=CELL:+1 514-555-0130
+ADR;type=HOME:;;842 Rue Rachel E;Montréal;QC;H2J 2H8;Canada
+UID:5B220A2A-91F3-4D7E-A2C8-0F6B3D9E1032
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Diallo;Malik;;;
+FN:Malik Diallo
+EMAIL;type=INTERNET;type=HOME:malik.diallo@example.com
+EMAIL;type=INTERNET;type=WORK:malik@work.example
+TEL;type=CELL:+1 514-555-0125
+TEL;type=HOME:+1 514-555-0234
+UID:5B222919-91F3-4D7E-A2C8-0F6B3D9E1033
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Vogel;Clara;;;
+FN:Clara Vogel
+ORG:Open Orchard
+TITLE:Designer
+EMAIL;type=INTERNET;type=HOME:clara.vogel@example.com
+TEL;type=CELL:+1 514-555-0110
+BDAY:1969-12-22
+UID:5B224808-91F3-4D7E-A2C8-0F6B3D9E1034
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Mehta;Arjun;;;
+FN:Arjun Mehta
+ORG:Cedar Books
+TITLE:Accountant
+EMAIL;type=INTERNET;type=HOME:arjun.mehta@example.com
+TEL;type=CELL:+1 514-555-0140
+UID:5B2266F7-91F3-4D7E-A2C8-0F6B3D9E1035
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Ferreira;Rosa;;;
+FN:Rosa Ferreira
+EMAIL;type=INTERNET;type=HOME:rosa.ferreira@example.com
+TEL;type=CELL:+1 514-555-0174
+UID:5B2285E6-91F3-4D7E-A2C8-0F6B3D9E1036
+END:VCARD

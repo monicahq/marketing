@@ -1,0 +1,19 @@
+﻿BEGIN:VCARD
+VERSION:3.0
+FN:Élise Fabre
+N:Fabre;Élise;;;
+TEL;type=CELL:06 12 34 56 78
+EMAIL:elise@example.fr
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:山田 太郎
+N:山田;太郎;;;
+NOTE:𠀋 is a four-byte character.
+TEL:+81 3-5555-0101
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+FN:Zoë Ångström
+EMAIL:zoe@example.se
+END:VCARD
