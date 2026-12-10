@@ -86,6 +86,13 @@ This file lists the marketing site in English. Every page also exists in {!! $la
 The product documentation (installing and self-hosting Monica, using it, the API and the MCP server) lives with the application, and has its own llms.txt:
 
 - [Monica documentation](https://my.monicahq.com/llms.txt): Everything about installing, self-hosting and using Monica, and its API and MCP server.
+
+## MCP server
+
+Monica has a built-in remote MCP server. An MCP client connects to it at this URL, with OAuth sign-in or a Monica API key; a self-hosted instance serves the same server at /mcp on its own host:
+
+- [Monica MCP server]({!! $page->t('mcpServer.endpoint') !!}): The hosted server's endpoint, over Streamable HTTP.
+- [MCP server documentation]({!! $page->links['mcp'] !!}): How to connect a client, the tools it offers, and authentication.
 @foreach ($sections as $section => $lines)
 
 ## {!! $section !!}
