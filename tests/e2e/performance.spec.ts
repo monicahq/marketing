@@ -35,9 +35,10 @@ test('10,000 contacts are ready within 5 seconds, without freezing the page', as
     // The worker does the reading; the page only draws twenty rows. 50 ms is
     // the budget on a developer's machine. A shared CI runner, with other
     // tests in other workers, stretches drawing those rows past it now and
-    // then, so CI allows 150 ms: still far under the seconds a parse on the
-    // main thread would take, which is the regression this guards against.
-    const budget = process.env['CI'] ? 150 : 50;
+    // then, so CI allows 400 ms (150 ms still failed at 160 to 262 ms with
+    // nothing on the page changed): still far under the seconds a parse on
+    // the main thread would take, which is the regression this guards against.
+    const budget = process.env['CI'] ? 400 : 50;
     expect(await page.evaluate(() => (window as unknown as { longest: number }).longest)).toBeLessThan(budget);
 });
 

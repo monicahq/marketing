@@ -51,6 +51,8 @@ export function vcardMerger(copy: Copy) {
     let previewId = 0;
     let buildId = 0;
     let reading: File[] = [];
+    // Files chosen while others are still being read, added once they are.
+    let queued: File[] = [];
     let built: { blob: Blob; revision: number } | null = null;
     let searchTimer: ReturnType<typeof setTimeout> | undefined;
     let input: HTMLInputElement | null = null;
@@ -117,6 +119,7 @@ export function vcardMerger(copy: Copy) {
             clearTimeout(searchTimer);
             files.clear();
             meta.clear();
+            queued = [];
         },
 
         // ----- Copy ------------------------------------------------------------
@@ -208,7 +211,13 @@ export function vcardMerger(copy: Copy) {
         },
 
         add(chosen: File[]) {
-            if (chosen.length === 0 || this.phase === 'reading' || this.phase === 'building') {
+            if (chosen.length === 0 || this.phase === 'building') {
+                return;
+            }
+
+            if (this.phase === 'reading') {
+                queued = [...queued, ...chosen];
+
                 return;
             }
 
@@ -809,6 +818,12 @@ export function vcardMerger(copy: Copy) {
                         if (reply.refused === undefined) {
                             this.changed();
                         }
+
+                        // A cancel drops what was waiting too; otherwise the
+                        // files chosen meanwhile are read next, in order.
+                        const next = reply.cancelled === true ? [] : queued;
+                        queued = [];
+                        this.add(next);
                     } else {
                         // A remove or a move: the worker's order is the page's already.
                         this.sources = reply.sources;

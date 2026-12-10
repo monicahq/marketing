@@ -33,7 +33,7 @@ test('10,000 rows are ready within 5 seconds, without freezing the page', async 
     await expect(page.getByRole('button', { name: /^Download vCard, 10,000 contacts/ })).toBeVisible();
 
     // The same budget as the first converter's, for the same reason.
-    const budget = process.env['CI'] ? 150 : 50;
+    const budget = process.env['CI'] ? 400 : 50;
     expect(await page.evaluate(() => (window as unknown as { longest: number }).longest)).toBeLessThan(budget);
 });
 
