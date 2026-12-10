@@ -18,6 +18,12 @@ export interface ContentLine {
     value: string;
     /** 1-based, the line the property starts on in its file. */
     line: number;
+    /**
+     * The value's length in the file, when it was too long to keep and
+     * `value` is empty: only a binary value kept by the viewer can be
+     * (contact-engine/split.ts, `BINARY_LIMIT`).
+     */
+    droppedLength?: number;
 }
 
 export interface TypedValue<T> {
@@ -107,17 +113,27 @@ export type DiagnosticCode =
     | 'label-dropped'
     | 'property-unsupported'
     | 'mapping-collision'
-    | 'type-without-value';
+    | 'type-without-value'
+    // The vCard viewer's (specs/010-vcard-viewer/data-model.md).
+    | 'record-no-name'
+    | 'version-unknown'
+    | 'photo-remote'
+    | 'photo-unsupported'
+    | 'photo-too-large'
+    | 'range-unreliable';
 
 /** Never carries a value from the file: only where, and what kind of problem. */
 export interface Diagnostic {
-    severity: 'error' | 'warning';
+    /** `info` is the viewer's: something worth knowing that is not a problem. */
+    severity: 'error' | 'warning' | 'info';
     code: DiagnosticCode;
     fileIndex: number;
     recordIndex?: number;
     property?: string;
     /** 0-based, a CSV column: the CSV to vCard converter's issues name one. */
     column?: number;
+    /** 1-based, the line of the file: the vCard viewer's diagnostics name one. */
+    line?: number;
 }
 
 export interface FileSummary {

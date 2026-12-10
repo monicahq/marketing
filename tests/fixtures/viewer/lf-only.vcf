@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Line Feed
+EMAIL:lf@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Second Card
+END:VCARD

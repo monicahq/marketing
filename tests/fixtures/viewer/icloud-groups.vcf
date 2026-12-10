@@ -1,0 +1,38 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 18.1//EN
+N:Martin;Alice;Claire;;
+FN:Alice Martin
+NICKNAME:Ali
+ORG:Studio North;Design
+TITLE:Lead designer
+EMAIL;type=INTERNET;type=HOME;type=pref:alice.martin@example.com
+EMAIL;type=INTERNET;type=WORK:alice@studionorth.example
+item1.TEL;type=pref:+1 514-555-0101
+item1.X-ABLabel:_$!<Mobile>!$_
+TEL;type=WORK;type=VOICE:+1 514-555-0144
+IMPP;X-SERVICE-TYPE=Skype;type=HOME:skype:alice.martin
+ADR;type=HOME;type=pref:;;4410 Av. du Parc;Montréal;QC;H2V 4E7;Canada
+item2.URL:https://alicemartin.example/portfolio
+item2.X-ABLabel:Portfolio
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-03-12
+item3.X-ABRELATEDNAMES:Théo Martin
+item3.X-ABLabel:_$!<Brother>!$_
+NOTE:Met at Camille’s wedding in Lyon.\nPrefers a text to a call.\nAllergi
+ c to peanuts.
+CATEGORIES:Friends,Montréal
+X-SOCIALPROFILE;type=mastodon:https://social.example/@alicem
+PHOTO;ENCODING=b;TYPE=PNG:iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAA
+ EUlEQVR4nGM4URGAFTEMLQkAMRFkARSGGiwAAAAASUVORK5CYII=
+UID:5B1E2C4A-91F3-4D7E-A2C8-0F6B3D9E1001
+REV:2026-10-02T09:14:00Z
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+FN:Kenji Nakamura
+N:Nakamura;Kenji;;;
+RELATED;TYPE=spouse:urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af
+LABEL;TYPE=work:1 Harbour St\nToronto
+ANNIVERSARY:20150620
+UID:urn:uuid:5b1e2c4a-0002
+END:VCARD

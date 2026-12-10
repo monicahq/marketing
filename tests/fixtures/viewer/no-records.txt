@@ -1,0 +1,3 @@
+This is a shopping list, not an address book.
+Milk
+Bread

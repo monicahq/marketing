@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:<img src=x onerror="window.__pwned=1">
+NOTE:<script>window.__pwned=1</script>
+EMAIL;TYPE="<b onmouseover=x>":canary-mail@example.com
+URL:javascript:window.__pwned=1
+X-CANARY:canary-value-7731
+END:VCARD

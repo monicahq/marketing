@@ -1,6 +1,6 @@
 # Free tools
 
-The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. There are two, sharing one engine: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`) and its inverse, the CSV to vCard converter (route key `csvToVcard`, `/en/tools/csv-to-vcard/`).
+The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. There are three, sharing one engine: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`), its inverse, the CSV to vCard converter (route key `csvToVcard`, `/en/tools/csv-to-vcard/`), and the vCard viewer (route key `vcardViewer`, `/en/tools/vcard-viewer/`), which reads VCF files without converting anything.
 
 ## The vCard to CSV converter
 
@@ -82,3 +82,26 @@ It reads CSV files, matches their columns to vCard fields, and writes one `.vcf`
 - **Dates are never guessed.** `1990-04-03` is always read; `03/04/1990` waits for the reader to choose day first or month first.
 - `tests/contact-engine/golden-vcard/` holds each CSV fixture written in each version, read back with ical.js; `roundtrip.test.ts` takes every vCard fixture through Standard CSV and back.
 - Known gap: the imports into iCloud, Google Contacts, Outlook and Android (`specs/009-csv-to-vcard/import-check.md`) are still to be checked by hand.
+
+## The vCard viewer
+
+It opens VCF files to read them: a list to search, sort and filter, and each record in three views (Overview, Properties, Raw vCard), in the reader's browser under the same rules as the converters. It writes nothing of its own: a record is downloaded as its own bytes, cut from the reader's file. Its specification, research (R1 to R13) and tasks are in `specs/010-vcard-viewer/`.
+
+| What | Where |
+| :--- | :--- |
+| Where each card starts and ends in the text, binary values kept on request | `contact-engine/split.ts` (`ranges`, `binary: 'keep'`) |
+| Character offsets to byte offsets, per encoding | `contact-engine/ranges.ts` |
+| A record, its properties and its diagnostics | `contact-engine/viewer/record.ts` |
+| Photos: the bytes' own signature, header dimensions, the limits | `contact-engine/viewer/photo.ts` |
+| Search, filters and sort over the index | `contact-engine/viewer/query.ts` |
+| The files of a session, their records and limits | `contact-engine/viewer/session.ts` |
+| The Overview's sections, the record sent to the page | `contact-engine/viewer/overview.ts`, `detail.ts` |
+| The worker, the page side (`Alpine.data('vcardViewer')`) | `vcard-viewer/` |
+| The markup, the copy, the samples | `source/_partials/vcard-viewer/`, `vcardViewer` in `lang/`, `source/assets/tools/viewer-*.vcf` |
+
+- **The bytes are the file's.** A download is `File.slice()` over the record's byte range, so a record is saved exactly as written. Where the encoding makes the offsets uncertain (Shift_JIS and the other multi-byte legacy encodings), the download is disabled and says why, rather than writing a near copy.
+- **Nothing is fetched from a file.** A photo given as a web address is described, never loaded. An embedded one is shown only when its own bytes are a JPEG, PNG, GIF or WebP within 5 MB and 16 megapixels, whatever its TYPE claims, so an SVG never reaches the page.
+- **A broken record stays visible.** A card without END:VCARD is listed as unreadable, with its text in Raw vCard; the next card is still read.
+- **The page keeps only the `File` objects and the photos' object URLs**, both dropped when a file is removed or the viewer cleared. The contacts live in the worker, terminated on clear and when the page goes away.
+- The sample is two files, fetched from this site only when the reader asks for it.
+- Known gap: the illustration beside the headline is a reserved empty space until its panda is drawn.

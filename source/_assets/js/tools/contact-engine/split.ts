@@ -16,7 +16,32 @@ export interface RawCard {
     nested: string[];
     /** The card never reached END:VCARD: another card began, or the file ended. */
     unterminated: boolean;
+    /**
+     * Only with `ranges`: where the card is in the text, in characters, from
+     * the start of its BEGIN:VCARD line to the end of its END:VCARD line's
+     * line break (or to where the next card begins, when it never ended).
+     */
+    range?: { start: number; end: number };
 }
+
+export interface SplitOptions {
+    /** Give each card its `range` (the vCard viewer's raw view and download). */
+    ranges?: boolean;
+    /**
+     * `skip` (the converters'): binary values are passed over unread and
+     * listed in `binary`. `keep` (the viewer's): they become content lines
+     * like any other, up to `BINARY_LIMIT`.
+     */
+    binary?: 'skip' | 'keep';
+}
+
+/**
+ * The longest binary value kept, in characters of its encoded text. Past it
+ * the line keeps only its length (`droppedLength`): 7 MiB of base64 is a
+ * little over 5 MiB of image, the viewer's largest photo, so nothing it could
+ * show is dropped.
+ */
+export const BINARY_LIMIT = 7 * 1024 * 1024;
 
 export interface SplitResult {
     cards: RawCard[];
@@ -50,9 +75,19 @@ const PROGRESS_STEP = 256 * 1024;
  * Binary values are skipped line by line, without being joined, so a card
  * carrying a 5 MB photo costs the time it takes to look at its line starts.
  */
-export function splitCards(text: string, onProgress?: (characters: number) => void): SplitResult {
-    const lines = text.split(/\r\n|\r|\n/);
+export function splitCards(text: string, onProgress?: (characters: number) => void, options: SplitOptions = {}): SplitResult {
+    const { lines, starts } = options.ranges === true ? linesWithStarts(text) : { lines: text.split(/\r\n|\r|\n/), starts: null };
+    const keepBinary = options.binary === 'keep';
     const cards: RawCard[] = [];
+    const push = (card: RawCard, beginLine: number, endOffset: number) => {
+        if (starts !== null) {
+            card.range = { start: starts[beginLine] ?? 0, end: endOffset };
+        }
+
+        cards.push(card);
+    };
+    // Where line `i` begins, or the end of the text past the last line.
+    const offset = (i: number): number => starts?.[i] ?? text.length;
     let found = false;
     let open: { recordIndex: number; start: number } | null = null;
     let nesting = 0;
@@ -83,7 +118,7 @@ export function splitCards(text: string, onProgress?: (characters: number) => vo
             found = true;
 
             if (open !== null) {
-                cards.push(readCard(lines, open.start, i, open.recordIndex, true));
+                push(readCard(lines, open.start, i, open.recordIndex, true, keepBinary), open.start - 1, offset(i));
             }
 
             open = { recordIndex: ++records, start: i + 1 };
@@ -95,7 +130,7 @@ export function splitCards(text: string, onProgress?: (characters: number) => vo
         }
 
         if (END.test(line)) {
-            cards.push(readCard(lines, open.start, i, open.recordIndex, false));
+            push(readCard(lines, open.start, i, open.recordIndex, false, keepBinary), open.start - 1, offset(i + 1));
             open = null;
             continue;
         }
@@ -107,7 +142,7 @@ export function splitCards(text: string, onProgress?: (characters: number) => vo
     }
 
     if (open !== null) {
-        cards.push(readCard(lines, open.start, lines.length, open.recordIndex, true));
+        push(readCard(lines, open.start, lines.length, open.recordIndex, true, keepBinary), open.start - 1, text.length);
     }
 
     onProgress?.(text.length);
@@ -115,7 +150,7 @@ export function splitCards(text: string, onProgress?: (characters: number) => vo
     return { cards, found };
 }
 
-function readCard(lines: string[], start: number, end: number, recordIndex: number, unterminated: boolean): RawCard {
+function readCard(lines: string[], start: number, end: number, recordIndex: number, unterminated: boolean, keepBinary = false): RawCard {
     let version: string | undefined;
 
     for (let i = start; i < end; i++) {
@@ -129,9 +164,26 @@ function readCard(lines: string[], start: number, end: number, recordIndex: numb
 
     const legacy = version === '2.1';
     const card: RawCard = { recordIndex, version, lines: [], unreadable: 0, binary: [], nested: [], unterminated };
-    let current: { text: string; line: number } | null = null;
+    // `binary` is set on a binary value kept by the viewer: its text grows
+    // only up to BINARY_LIMIT, and `skipped` counts what was left out.
+    let current: { text: string; line: number; binary?: { kept: number; skipped: number } } | null = null;
     let skippingBinary = false;
     let nesting = 0;
+
+    const appendBinary = (part: string) => {
+        const binary = current?.binary;
+
+        if (current === null || binary === undefined) {
+            return;
+        }
+
+        if (binary.skipped === 0 && binary.kept + part.length <= BINARY_LIMIT) {
+            binary.kept += part.length;
+            current.text += part;
+        } else {
+            binary.skipped += part.length;
+        }
+    };
 
     const flush = () => {
         if (current === null) {
@@ -143,6 +195,11 @@ function readCard(lines: string[], start: number, end: number, recordIndex: numb
         if (parsed === null) {
             card.unreadable++;
         } else {
+            if (current.binary !== undefined && current.binary.skipped > 0) {
+                parsed.droppedLength = parsed.value.length + current.binary.skipped;
+                parsed.value = '';
+            }
+
             card.lines.push(parsed);
         }
 
@@ -175,6 +232,8 @@ function readCard(lines: string[], start: number, end: number, recordIndex: numb
 
             if (current === null) {
                 card.unreadable++;
+            } else if (current.binary !== undefined) {
+                appendBinary(raw.trim());
             } else {
                 current.text += legacy ? raw : raw.slice(1);
             }
@@ -187,10 +246,22 @@ function readCard(lines: string[], start: number, end: number, recordIndex: numb
             continue;
         }
 
+        if (current?.binary !== undefined && legacy && BASE64_LINE.test(raw.trim())) {
+            appendBinary(raw.trim());
+            continue;
+        }
+
         flush();
         skippingBinary = false;
 
         const name = propertyName(raw);
+
+        if (name !== null && BINARY.has(name) && keepBinary) {
+            const colon = header(raw).length + 1;
+            current = { text: raw.slice(0, colon), line: i + 1, binary: { kept: 0, skipped: 0 } };
+            appendBinary(raw.slice(colon));
+            continue;
+        }
 
         if (name !== null && BINARY.has(name)) {
             card.binary.push(name);
@@ -239,4 +310,23 @@ function header(raw: string): string {
     }
 
     return raw;
+}
+
+/** The text's lines, as `split` gives them, with the offset each one starts at. */
+function linesWithStarts(text: string): { lines: string[]; starts: number[] } {
+    const lines: string[] = [];
+    const starts: number[] = [];
+    const breaks = /\r\n|\r|\n/g;
+    let from = 0;
+
+    for (let match = breaks.exec(text); match !== null; match = breaks.exec(text)) {
+        starts.push(from);
+        lines.push(text.slice(from, match.index));
+        from = match.index + match[0].length;
+    }
+
+    starts.push(from);
+    lines.push(text.slice(from));
+
+    return { lines, starts };
 }

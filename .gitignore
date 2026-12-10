@@ -28,3 +28,4 @@ hot
 /playwright-report/
 /tests/fixtures/vcard/generated/
 /tests/fixtures/csv/generated/
+/tests/fixtures/viewer/generated/

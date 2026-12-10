@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Fine Contact
+EMAIL:fine@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Never Ended
+EMAIL:never@example.com
+BEGIN:VCARD
+FN:No Version
+this line has no colon
+BDAY:2023-02-30
+PHOTO;VALUE=uri:https://photos.example.com/remote.jpg
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:After The Break
+END:VCARD
