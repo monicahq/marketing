@@ -1,0 +1,20 @@
+BEGIN:VCARD
+VERSION:2.1
+N;LANGUAGE=fr-ca:Lefèvre;Zoé
+FN:Zoé Lefèvre
+ORG:Café Société;Ventes
+TITLE:Directrice
+TEL;WORK;VOICE:(418) 555-0177
+TEL;HOME;VOICE:(418) 555-0178
+TEL;CELL;VOICE:(418) 555-0179
+ADR;WORK;PREF:;;1 rue du Trésor;Québec;QC;G1R 4P5;Canada
+LABEL;WORK;PREF;ENCODING=QUOTED-PRINTABLE:1 rue du Tr=E9sor=0D=0AQu=E9bec, QC G1R 4P5
+X-MS-OL-DEFAULT-POSTAL-ADDRESS:2
+URL;WORK:http://cafe.example
+BDAY:19750412
+NOTE;ENCODING=QUOTED-PRINTABLE;CHARSET=Windows-1252:Pr=E9f=E8re le th=E9.=0D=0A=
+Rappeler en d=E9cembre.
+EMAIL;PREF;INTERNET:zoe@cafe.example
+X-MS-OL-DESIGN;CHARSET=utf-8:<card xmlns="http://schemas.microsoft.com/office/outlook/12/electronicbusinesscards"/>
+REV:20240102T120000Z
+END:VCARD

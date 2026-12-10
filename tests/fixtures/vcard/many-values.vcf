@@ -1,0 +1,36 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Chen;Mei;;;
+FN:Mei Chen
+NICKNAME:Mimi
+EMAIL;TYPE=home:mei1@example.com
+EMAIL;TYPE=work:mei2@example.com
+EMAIL;TYPE=other:mei3@example.com
+EMAIL;TYPE=home:mei4@example.com
+EMAIL;TYPE=work:mei5@example.com
+TEL;TYPE=cell:+86 10 5555 0101
+TEL;TYPE=home:+86 10 5555 0102
+TEL;TYPE=work:+86 10 5555 0103
+TEL;TYPE=home:+86 10 5555 0104
+TEL;TYPE=work:+86 10 5555 0105
+TEL;TYPE=fax,work:+86 10 5555 0106
+ADR;TYPE=home:;;1 Home Road;Beijing;;100000;China
+ADR;TYPE=work:;;2 Work Road;Beijing;;100001;China
+ADR;TYPE=home:;;3 Second Home;Shanghai;;200000;China
+ADR;TYPE=work:;;4 Second Office;Shanghai;;200001;China
+URL:https://mei.example
+URL;TYPE=work:https://work.example/mei
+URL:https://blog.example/mei
+TITLE:Founder
+TITLE:Board member
+BDAY:--12-01
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Weber;Jonas;;;
+FN:Jonas Weber
+EMAIL:jonas@example.com
+TEL;TYPE=cell:+49 170 1234567
+ADR;TYPE=home:;;Hauptstraße 5;Hamburg;;20095;Germany
+URL:https://jonas.example
+END:VCARD

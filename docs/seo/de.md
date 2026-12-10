@@ -1,6 +1,6 @@
 # Monica SEO sheets for de
 
-These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -308,6 +308,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /de/blog/keep-in-touch-board/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/keep-in-touch-board/ |
+| Canonical | https://www.monicahq.com/de/blog/keep-in-touch-board/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Du kannst jetzt alle in einem Tresor nach Rhythmus sortieren, auf einem Board — der Monica-Blog |
+| Meta description | Ein Board „In Kontakt bleiben“ in jedem Tresor, mit einer Spalte für jeden Rhythmus und einer für die Personen, bei denen du dich noch nicht entschieden hast. Zieh eine Karte, und Monica weiß, wie oft du dich wieder melden möchtest. |
+| H1 | Du kannst jetzt alle in einem Tresor nach Rhythmus sortieren, auf einem Board |
+| OG title | Du kannst jetzt alle in einem Tresor nach Rhythmus sortieren, auf einem Board |
+| OG description | Ein Board „In Kontakt bleiben“ in jedem Tresor, mit einer Spalte für jeden Rhythmus und einer für die Personen, bei denen du dich noch nicht entschieden hast. Zieh eine Karte, und Monica weiß, wie oft du dich wieder melden möchtest. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-board-de.jpg?v=4d48355d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Du kannst jetzt alle in einem Tresor nach Rhythmus sortieren, auf einem Board |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /de/blog/keep-in-touch/
 
 | Field | Content |
@@ -600,11 +619,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /de/blog/page/2/ |
 | Canonical | https://www.monicahq.com/de/blog/page/2/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 5) |
-| Meta description | Seite 2 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 6) |
+| Meta description | Seite 2 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 5) |
-| OG description | Seite 2 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 6) |
+| OG description | Seite 2 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica Blog |
@@ -619,11 +638,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /de/blog/page/3/ |
 | Canonical | https://www.monicahq.com/de/blog/page/3/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 5) |
-| Meta description | Seite 3 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 6) |
+| Meta description | Seite 3 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 5) |
-| OG description | Seite 3 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 6) |
+| OG description | Seite 3 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica Blog |
@@ -638,11 +657,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /de/blog/page/4/ |
 | Canonical | https://www.monicahq.com/de/blog/page/4/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 5) |
-| Meta description | Seite 4 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 6) |
+| Meta description | Seite 4 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 5) |
-| OG description | Seite 4 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 6) |
+| OG description | Seite 4 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica Blog |
@@ -657,11 +676,30 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /de/blog/page/5/ |
 | Canonical | https://www.monicahq.com/de/blog/page/5/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 5) |
-| Meta description | Seite 5 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 6) |
+| Meta description | Seite 5 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 5) |
-| OG description | Seite 5 von 5 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 6) |
+| OG description | Seite 5 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica Blog |
+| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
+## /de/blog/page/6/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/page/6/ |
+| Canonical | https://www.monicahq.com/de/blog/page/6/ |
+| Search intent | Browse editorial articles |
+| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 6 von 6) |
+| Meta description | Seite 6 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
+| H1 | Blog |
+| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 6 von 6) |
+| OG description | Seite 6 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
 | OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica Blog |
@@ -3288,6 +3326,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList |
 | Primary keyword | Monica Vertrieb |
 | Secondary keywords | Monica Vertrieb kontaktieren, Monica Demo |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
+## /de/werkzeuge/vcard-zu-csv/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/werkzeuge/vcard-zu-csv/ |
+| Canonical | https://www.monicahq.com/de/werkzeuge/vcard-zu-csv/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Kostenloser vCard-zu-CSV-Konverter: VCF-Dateien online umwandeln |
+| Meta description | Wandeln Sie VCF- und vCard-Dateien in CSV für Excel, Google Sheets und Kontaktimporte um. Kostenlos, ohne Konto und direkt auf Ihrem Gerät verarbeitet. |
+| H1 | Kostenloser vCard-zu-CSV-Konverter |
+| OG title | Kostenloser vCard-zu-CSV-Konverter, auf Ihrem Gerät — Monica |
+| OG description | Wandeln Sie VCF-Dateien in CSV für Excel, Google Sheets, Google Contacts oder Outlook um. Es wird nichts hochgeladen und kein Konto benötigt. |
+| OG image | https://www.monicahq.com/og/vcardToCsv-de.jpg?v=f4869113 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard zu CSV Konverter |
+| Secondary keywords | VCF in CSV umwandeln, VCF in Excel |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
 

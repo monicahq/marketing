@@ -1,0 +1,19 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:individual
+UID:urn:uuid:8a1b2c3d-4e5f-4a6b-9c8d-7e6f5a4b3c2d
+FN:Ingrid Lindqvist
+N:Lindqvist;Ingrid;Maria,Sofia;;PhD
+ORG:Example University;Faculty of Science;Department of Physics
+TITLE:Professor
+ROLE:Supervisor
+EMAIL;TYPE=work;PREF=1:ingrid@uni.example
+TEL;TYPE=work,voice;VALUE=uri:tel:+46-8-123-456-78
+ADR;TYPE=work:;Room 4.12;Box 1,Kungsgatan 5;Stockholm;;111 43;Sweden
+ADR;TYPE=home:PO Box 77;;;Uppsala;;751 05;Sweden
+NOTE:This note is long enough to be folded by a careful writer who respec
+ ts the seventy-five octet limit, and it contains åäö across the fold: å
+ ä ö.
+GENDER:F
+GEO:geo:59.3293,18.0686
+END:VCARD

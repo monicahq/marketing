@@ -1,6 +1,6 @@
 # Monica SEO sheets for pt
 
-These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -285,6 +285,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-inline-notes-pt.jpg?v=6ff0dc6c (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Chegaram as notas favoritas |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /pt/blog/keep-in-touch-board/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/blog/keep-in-touch-board/ |
+| Canonical | https://www.monicahq.com/pt/blog/keep-in-touch-board/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Agora você pode organizar todo mundo em um cofre por ritmo, em um só quadro — o blog da Monica |
+| Meta description | Um quadro Manter contato em cada cofre, com uma coluna para cada ritmo e uma para as pessoas sobre quem você ainda não decidiu. Arraste um cartão, e a Monica sabe com que frequência você quer retomar o contato. |
+| H1 | Agora você pode organizar todo mundo em um cofre por ritmo, em um só quadro |
+| OG title | Agora você pode organizar todo mundo em um cofre por ritmo, em um só quadro |
+| OG description | Um quadro Manter contato em cada cofre, com uma coluna para cada ritmo e uma para as pessoas sobre quem você ainda não decidiu. Arraste um cartão, e a Monica sabe com que frequência você quer retomar o contato. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-board-pt.jpg?v=3288ff4f (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Agora você pode organizar todo mundo em um cofre por ritmo, em um só quadro |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -581,11 +600,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /pt/blog/page/2/ |
 | Canonical | https://www.monicahq.com/pt/blog/page/2/ |
 | Search intent | Browse editorial articles |
-| SEO title | Blog da Monica: novidades e decisões de produto (página 2 de 5) |
-| Meta description | Explore a página 2 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| SEO title | Blog da Monica: novidades e decisões de produto (página 2 de 6) |
+| Meta description | Explore a página 2 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | H1 | Blog |
-| OG title | Blog da Monica: novidades e decisões de produto (página 2 de 5) |
-| OG description | Explore a página 2 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| OG title | Blog da Monica: novidades e decisões de produto (página 2 de 6) |
+| OG description | Explore a página 2 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | OG image | https://www.monicahq.com/og/blog-pt.jpg?v=f24a6aba (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | blog da Monica |
@@ -600,11 +619,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /pt/blog/page/3/ |
 | Canonical | https://www.monicahq.com/pt/blog/page/3/ |
 | Search intent | Browse editorial articles |
-| SEO title | Blog da Monica: novidades e decisões de produto (página 3 de 5) |
-| Meta description | Explore a página 3 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| SEO title | Blog da Monica: novidades e decisões de produto (página 3 de 6) |
+| Meta description | Explore a página 3 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | H1 | Blog |
-| OG title | Blog da Monica: novidades e decisões de produto (página 3 de 5) |
-| OG description | Explore a página 3 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| OG title | Blog da Monica: novidades e decisões de produto (página 3 de 6) |
+| OG description | Explore a página 3 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | OG image | https://www.monicahq.com/og/blog-pt.jpg?v=f24a6aba (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | blog da Monica |
@@ -619,11 +638,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /pt/blog/page/4/ |
 | Canonical | https://www.monicahq.com/pt/blog/page/4/ |
 | Search intent | Browse editorial articles |
-| SEO title | Blog da Monica: novidades e decisões de produto (página 4 de 5) |
-| Meta description | Explore a página 4 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| SEO title | Blog da Monica: novidades e decisões de produto (página 4 de 6) |
+| Meta description | Explore a página 4 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | H1 | Blog |
-| OG title | Blog da Monica: novidades e decisões de produto (página 4 de 5) |
-| OG description | Explore a página 4 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| OG title | Blog da Monica: novidades e decisões de produto (página 4 de 6) |
+| OG description | Explore a página 4 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | OG image | https://www.monicahq.com/og/blog-pt.jpg?v=f24a6aba (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | blog da Monica |
@@ -638,11 +657,30 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /pt/blog/page/5/ |
 | Canonical | https://www.monicahq.com/pt/blog/page/5/ |
 | Search intent | Browse editorial articles |
-| SEO title | Blog da Monica: novidades e decisões de produto (página 5 de 5) |
-| Meta description | Explore a página 5 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| SEO title | Blog da Monica: novidades e decisões de produto (página 5 de 6) |
+| Meta description | Explore a página 5 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | H1 | Blog |
-| OG title | Blog da Monica: novidades e decisões de produto (página 5 de 5) |
-| OG description | Explore a página 5 de 5 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| OG title | Blog da Monica: novidades e decisões de produto (página 5 de 6) |
+| OG description | Explore a página 5 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| OG image | https://www.monicahq.com/og/blog-pt.jpg?v=f24a6aba (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | blog da Monica |
+| Secondary keywords | notas de versão da Monica, novidades da Monica |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
+
+## /pt/blog/page/6/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/blog/page/6/ |
+| Canonical | https://www.monicahq.com/pt/blog/page/6/ |
+| Search intent | Browse editorial articles |
+| SEO title | Blog da Monica: novidades e decisões de produto (página 6 de 6) |
+| Meta description | Explore a página 6 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
+| H1 | Blog |
+| OG title | Blog da Monica: novidades e decisões de produto (página 6 de 6) |
+| OG description | Explore a página 6 de 6 do blog da Monica: novidades, decisões de produto e notas de quem desenvolve a Monica. |
 | OG image | https://www.monicahq.com/og/blog-pt.jpg?v=f24a6aba (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | blog da Monica |
@@ -1217,6 +1255,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, AboutPage, BreadcrumbList |
 | Primary keyword | equipe da Monica |
 | Secondary keywords | criadores da Monica, colaboradores da Monica |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
+
+## /pt/ferramentas/vcard-para-csv/
+
+| Field | Content |
+| --- | --- |
+| Slug | /pt/ferramentas/vcard-para-csv/ |
+| Canonical | https://www.monicahq.com/pt/ferramentas/vcard-para-csv/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Conversor de vCard para CSV grátis: converta arquivos VCF online |
+| Meta description | Converta arquivos VCF e vCard em CSV para Excel, Google Sheets e importação de contatos. Grátis, sem conta e processado no seu dispositivo. |
+| H1 | Conversor de vCard para CSV grátis |
+| OG title | Conversor de vCard para CSV grátis, no seu dispositivo — Monica |
+| OG description | Converta arquivos VCF em CSV para Excel, Google Sheets, Google Contacts ou Outlook. Nada é enviado e não é preciso ter conta. |
+| OG image | https://www.monicahq.com/og/vcardToCsv-pt.jpg?v=88eb6dfb (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | conversor de vCard para CSV |
+| Secondary keywords | converter VCF para CSV, VCF para Excel |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/pt.php; retain the existing H1. |
 

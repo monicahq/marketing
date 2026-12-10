@@ -1,0 +1,5 @@
+﻿First Name,Last Name,Middle Name,Name Prefix,Name Suffix,Full Name,Nickname,Email 1,Email 1 Type,Email 2,Email 2 Type,Email 3,Email 3 Type,Phone 1,Phone 1 Type,Phone 2,Phone 2 Type,Phone 3,Phone 3 Type,Website 1,Website 1 Type,Company,Department,Job Title,Role,Birthday,Anniversary,Address 1 Type,Address 1 PO Box,Address 1 Extended,Address 1 Street,Address 1 City,Address 1 Region,Address 1 Postal Code,Address 1 Country,Notes,Categories,UID
+Alice,Martin,Claire,,,Alice Martin,Ali,alice@example.com,"home, pref",alice@work.example,work,alice.studio@example.org,Studio,'+1 (514) 555-0101,"cell, voice, pref",514-555-0102,"home, voice",514-555-0199,Other,https://alice.example,"HomePage, pref",Northwind Studio,"Design, Research",Lead designer,,'--03-14,2015-06-20,"home, pref",,,123 Rue Saint-Denis,Montréal,QC,H2X 3K8,Canada,"Met at the design meetup.
+Likes \""long\"" walks; tea, not coffee.",,
+Théo,Dubois,,,,Théo Dubois,,theo@example.com,home,,,,,'+33 6 12 34 56 78,"iphone, cell, voice",,,,,,,,,,,1990-11-02,,,,,,,,,,,,
+,,,,,Northwind Studio,,,,,,,,'+1 514 555 0150,"work, voice",,,,,,,Northwind Studio,,,,,,,,,,,,,,,,

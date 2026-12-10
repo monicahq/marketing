@@ -1,0 +1,4 @@
+﻿First Name,Last Name,Middle Name,Name Prefix,Name Suffix,Full Name,Nickname,Email 1,Email 1 Type,Email 2,Email 2 Type,Phone 1,Phone 1 Type,Phone 2,Phone 2 Type,Website 1,Website 1 Type,Company,Department,Job Title,Role,Birthday,Anniversary,Address 1 Type,Address 1 PO Box,Address 1 Extended,Address 1 Street,Address 1 City,Address 1 Region,Address 1 Postal Code,Address 1 Country,Notes,Categories,UID
+Lucie,Okafor,,,,Lucie Okafor,,lucie@example.com,home,l.okafor@work.example,work,'+44 7700 900123,cell,'+44 20 7946 0958,work,http://lucie.example,BLOG,Contoso,,Engineer,,'--06-21,,home,,,12 Baker Street,London,,NW1 6XE,United Kingdom,"First line
+Second line","myContacts, Book club",
+Jordan,García,,,,Jordan García,,jordan@example.com,,,,,,,,,,,,,,,,,,,,,,,,,myContacts,

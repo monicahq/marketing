@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:3.0
+N:حداد;نور;;;
+FN:نور حداد
+NOTE:مرحبا، كيف حالك؟
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:כהן;דניאל;;;
+FN:דניאל כהן
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:李;雷;;;
+FN:李雷
+ORG:北京公司
+END:VCARD

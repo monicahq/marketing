@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "rtl-cjk.vcf",
+      "size": 279,
+      "versions": [
+        "3.0"
+      ],
+      "contacts": 3,
+      "skipped": 0,
+      "warnings": 0,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 3,
+  "skipped": 0,
+  "warnings": 0,
+  "diagnostics": [],
+  "diagnosticsTotal": 0
+}

@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "android.vcf",
+      "size": 1876,
+      "versions": [
+        "2.1"
+      ],
+      "contacts": 2,
+      "skipped": 0,
+      "warnings": 2,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 2,
+  "skipped": 0,
+  "warnings": 2,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "X-ANDROID-CUSTOM"
+    },
+    {
+      "severity": "warning",
+      "code": "photo-skipped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "PHOTO"
+    }
+  ],
+  "diagnosticsTotal": 2
+}

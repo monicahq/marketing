@@ -1,0 +1,37 @@
+{
+  "files": [
+    {
+      "index": 0,
+      "name": "apple-icloud.vcf",
+      "size": 2445,
+      "versions": [
+        "3.0"
+      ],
+      "contacts": 3,
+      "skipped": 0,
+      "warnings": 2,
+      "failed": false,
+      "encoding": "utf-8"
+    }
+  ],
+  "contacts": 3,
+  "skipped": 0,
+  "warnings": 2,
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "property-unmapped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "X-SOCIALPROFILE"
+    },
+    {
+      "severity": "warning",
+      "code": "photo-skipped",
+      "fileIndex": 0,
+      "recordIndex": 1,
+      "property": "PHOTO"
+    }
+  ],
+  "diagnosticsTotal": 2
+}
