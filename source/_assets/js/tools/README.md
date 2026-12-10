@@ -1,6 +1,6 @@
 # Free tools
 
-The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. Today there is one: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`).
+The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. There are two, sharing one engine: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`) and its inverse, the CSV to vCard converter (route key `csvToVcard`, `/en/tools/csv-to-vcard/`).
 
 ## The vCard to CSV converter
 
@@ -20,7 +20,8 @@ It reads vCard files and writes a CSV, entirely in the reader's browser. Nothing
 | The formula guard and the RFC 4180 writer | `contact-engine/guard.ts`, `contact-engine/csv.ts` |
 | The batch: files, limits, preview, export | `contact-engine/batch.ts` |
 | The worker and its messages | `vcard-to-csv/worker.ts`, `handler.ts`, `protocol.ts` |
-| The page side (`Alpine.data('vcardConverter')`) | `vcard-to-csv/controller.ts`, `download.ts` |
+| The page side (`Alpine.data('vcardConverter')`) | `vcard-to-csv/controller.ts` |
+| Saving a file, for both tools | `shared/download.ts` |
 | The markup | `source/_partials/vcard-to-csv/` |
 | The copy | `vcardToCsv` in `lang/<locale>.php` |
 | The sample file | `source/assets/tools/vcard-sample.vcf` |
@@ -58,3 +59,26 @@ npm run test:e2e    # the page in Chromium, Firefox and WebKit, after npm run bu
 
 - The Google Contacts and Outlook presets need a real import into each application before they are advertised (`specs/008-vcard-to-csv/import-check.md`).
 - Outlook is checked against its English (United States) import only.
+
+## The CSV to vCard converter
+
+It reads CSV files, matches their columns to vCard fields, and writes one `.vcf`, in the reader's browser, under the same rules as the first tool. Its specification, research (R1 to R15) and tasks are in `specs/009-csv-to-vcard/`.
+
+| What | Where |
+| :--- | :--- |
+| Decoding a CSV (BOM, UTF-16, strict UTF-8, then windows-1252) | `contact-engine/decode.ts` (`decodeCsv`) |
+| Spotting a spreadsheet or a binary, guessing the delimiter | `contact-engine/csv-detect.ts` |
+| Reading records (RFC 4180, quoted line breaks) | `contact-engine/csv-read.ts` |
+| The closed list of vCard fields, the aliases, the automatic mapping, its checks | `contact-engine/mapping/` |
+| Reading a cell's type words and dates | `contact-engine/csv-values.ts` |
+| One row to one `Contact` | `contact-engine/map-row.ts` |
+| Writing vCard 2.1, 3.0 and 4.0 (folding, escaping, quoted-printable) | `contact-engine/vcard/` |
+| The batch: files, mappings, preview, export | `contact-engine/csv-batch.ts` |
+| The worker, the page side (`Alpine.data('csvConverter')`) | `csv-to-vcard/` |
+| The markup, the copy, the sample | `source/_partials/csv-to-vcard/`, `csvToVcard` in `lang/`, `source/assets/tools/csv-sample.csv` |
+
+- **A heading never becomes a property name.** A column goes to one of the fields in `mapping/registry.ts` or nowhere, and files whose headings are equal share one mapping.
+- **Nothing is left out silently.** A column with values that is not matched, a row without a name, a date that could be read two ways, a value the chosen version cannot carry: each is counted, and the download waits until the reader accepts the list. Two columns filling one single field block it.
+- **Dates are never guessed.** `1990-04-03` is always read; `03/04/1990` waits for the reader to choose day first or month first.
+- `tests/contact-engine/golden-vcard/` holds each CSV fixture written in each version, read back with ical.js; `roundtrip.test.ts` takes every vCard fixture through Standard CSV and back.
+- Known gap: the imports into iCloud, Google Contacts, Outlook and Android (`specs/009-csv-to-vcard/import-check.md`) are still to be checked by hand.

@@ -1,0 +1,7 @@
+Full Name,Notes,Email,Website
+"Gus Hale
+END:VCARD
+BEGIN:VCARD",=HYPERLINK("http://example.com"),gus@example.com;TYPE=x,"https://example.com/a
+b"
+'=Iris Vale,'@SUM(1),iris@example.com,
+Jack O'Neil,"Back\slash, comma; semicolon: colon",jack@example.com,

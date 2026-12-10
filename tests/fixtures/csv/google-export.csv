@@ -1,0 +1,4 @@
+First Name,Middle Name,Last Name,Nickname,Birthday,Notes,Labels,E-mail 1 - Label,E-mail 1 - Value,E-mail 2 - Label,E-mail 2 - Value,Phone 1 - Label,Phone 1 - Value,Address 1 - Label,Address 1 - Formatted,Address 1 - Street,Address 1 - City,Address 1 - Postal Code,Address 1 - Country,Organization Name,Organization Title,Website 1 - Label,Website 1 - Value
+Dana,,Reyes,Dee,1985-11-30,,* myContacts ::: Friends,* Home,dana@example.com,Work,dana.reyes@example.org,Mobile,+33 6 12 34 56 78,Home,"12 Rue des Lilas
+75011 Paris
+France",12 Rue des Lilas,Paris,75011,France,Studio Reyes,Founder,Profile,https://example.com/dana

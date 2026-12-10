@@ -1,0 +1,29 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Martin;Alice;;;
+FN:Alice Martin
+ORG:Example Company
+TITLE:Designer
+EMAIL:alice@example.com
+TEL;TYPE=cell:+1 514 555 0101
+TEL;TYPE=work:+1 514 555 0199
+BDAY:19900314
+NOTE:Met at the conference
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Okafor;Bruno;;;
+FN:Bruno Okafor
+EMAIL:bruno@example.org
+TEL;TYPE=cell:0612345678
+BDAY:--0702
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Dupont;Chloé;;;
+FN:Chloé Dupont
+ORG:Atelier Dupont
+TITLE:Owner
+EMAIL:chloe@example.net
+NOTE:Prefers email.\nNot before 9.
+END:VCARD

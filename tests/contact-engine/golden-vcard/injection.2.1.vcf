@@ -1,0 +1,23 @@
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN;CHARSET=UTF-8;ENCODING=QUOTED-PRINTABLE:Gus=20Hale=0D=0AEND:VCARD=0D=0AB=
+EGIN:VCARD
+EMAIL;INTERNET:gus@example.com;TYPE=x
+URL:https://example.com/ab
+NOTE:=HYPERLINK("http://example.com")
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:=Iris Vale
+EMAIL;INTERNET:iris@example.com
+NOTE:@SUM(1)
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:Jack O'Neil
+EMAIL;INTERNET:jack@example.com
+NOTE:Back\slash, comma; semicolon: colon
+END:VCARD

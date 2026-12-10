@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:Nadia "Nad" Kova
+ORG:Kova, Ltd
+NOTE;CHARSET=UTF-8;ENCODING=QUOTED-PRINTABLE:First=20line=0D=0ASecond=20lin=
+e,=20with=20a=20comma;=20and=20a=20semicolon
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:Omar Diallo
+ORG:Diallo SARL
+END:VCARD

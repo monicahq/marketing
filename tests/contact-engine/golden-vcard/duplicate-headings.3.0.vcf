@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:Mara Silva
+EMAIL;TYPE=INTERNET:mara@example.com
+EMAIL;TYPE=INTERNET:mara.silva@example.org
+END:VCARD

@@ -1,0 +1,9 @@
+First Name,Last Name,Email,Work Email,Mobile,Home Phone,Company,Job Title,Street,City,Postal Code,Country,Birthday,Notes
+Alice,Martin,alice@example.com,alice@work.example,514-555-0101,,Northwind Studio,Lead designer,12 Rue Saint-Denis,Montréal,H2X 3K8,Canada,1989-03-14,"Met at the design conference.
+Loves bouldering."
+Théo,Dubois,theo@example.com,,+33 6 55 50 12 34,,,,,Lyon,,France,1990-11-02,
+Hana,Tanaka,hana@example.jp,,,+81 3 5550 0199,Kumo Books,Editor,,Tokyo,,Japan,04/07/1985,Prefers email to calls
+Jonas,Weber,,jonas.weber@work.example,+49 30 5550 4410,,Weber & Söhne,Founder,Hauptstraße 5,Berlin,10115,Germany,,
+Lucía,García,lucia@example.es,,+34 655 50 12 12,,,,,Sevilla,,Spain,--06-21,"Birthday dinner, every June"
+Chidi,Okafor,chidi@example.com,,+234 803 555 0142,,,,,Lagos,,Nigeria,1993-08-30,
+,,,info@acme.example,,+1 555 0100,Acme Widgets,,,,,,,

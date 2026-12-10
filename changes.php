@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-10 00:43', 'summary' => 'Added a free CSV to vCard converter that matches the columns of a spreadsheet to contact fields and writes one VCF file in the browser, in every language, linked it from the Resources menu and the footer, and linked the two converters to each other.', 'pages' => ['csvToVcard', 'vcardToCsv', 'all']],
     ['at' => '2026-12-09 23:21', 'summary' => 'Added a free vCard to CSV converter that reads contact files in the browser, for a spreadsheet, Google Contacts or Outlook, in every language, and linked it from the Resources menu and the footer.', 'pages' => ['vcardToCsv', 'all']],
     ['at' => '2026-12-09 20:56', 'summary' => 'Brought the footer up to date: a Features section with People, Possessions and Knowledge above Developers, which now also links to the API and MCP page, the self-hosting guide and the issue tracker, plus Guides under Company, a sign-in link under Product, and the Monica mark leading back to the homepage.', 'pages' => ['all']],
     ['at' => '2026-12-09 20:33', 'summary' => 'Published a post on the Keep in touch board, where everybody in a vault is sorted by how often you want to reconnect, in every language, and linked it with the post on Keep in touch.', 'pages' => ['blog']],

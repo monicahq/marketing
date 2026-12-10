@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Lee;Kim;;;
+FN:Kim Lee
+EMAIL;TYPE=home;PREF=1:kim@example.com
+EMAIL;TYPE=work:kim.lee@example.org
+EMAIL:kim@example.net
+TEL;TYPE=cell:+82 2 555 0101
+TEL;TYPE=work,voice:+82 2 555 0199
+ADR;TYPE=home:;;1 Main Street;Seoul;;04524;South Korea
+ADR;TYPE=work:;;2 Office Road;Busan;;;
+URL;TYPE=work:https://example.com/kim
+CATEGORIES:Friends\, Climbing
+END:VCARD

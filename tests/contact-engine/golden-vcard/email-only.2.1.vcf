@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:finn@example.com
+EMAIL;INTERNET:finn@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:+1 555 0100
+TEL:+1 555 0100
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:;;;;
+FN:Acme Widgets
+ORG:Acme Widgets
+END:VCARD

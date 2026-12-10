@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:Nadia "Nad" Kova
+ORG:Kova\, Ltd
+NOTE:First line\nSecond line\, with a comma; and a semicolon
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:Omar Diallo
+ORG:Diallo SARL
+END:VCARD

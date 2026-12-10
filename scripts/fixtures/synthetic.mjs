@@ -1,8 +1,10 @@
 /**
- * Writes synthetic vCard files for the converter's performance tests:
+ * Writes synthetic files for the converters' performance tests:
  * tests/fixtures/vcard/generated/synthetic-<count>.vcf, plus photo-large.vcf
- * (a few cards carrying multi-megabyte photos). Gitignored, because they are
- * large and this script makes the same bytes every time from the same seed.
+ * (a few cards carrying multi-megabyte photos), and
+ * tests/fixtures/csv/generated/synthetic-<count>.csv for the CSV to vCard
+ * converter. Gitignored, because they are large and this script makes the
+ * same bytes every time from the same seed.
  *
  *     node scripts/fixtures/synthetic.mjs            # 100, 1000, 10000, 50000
  *     node scripts/fixtures/synthetic.mjs 2500       # just that count
@@ -15,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const out = join(root, 'tests/fixtures/vcard/generated');
+const csvOut = join(root, 'tests/fixtures/csv/generated');
 
 const FIRST = ['Alice', 'Théo', 'Lucie', 'Jordan', 'Amara', 'Kenji', 'Sofia', 'Mateo', 'Noor', 'Ingrid', 'Ravi', 'Zoé', 'Mei', 'Lukas', 'Camille', 'Hana', 'Diego', 'Elif', 'Aisha', 'Yuki'];
 const LAST = ['Martin', 'Nakamura', 'Okafor', 'García', 'Dubois', 'Lindqvist', 'Haddad', 'Kowalski', 'Moreau', 'Patel', 'Rossi', 'Silva', 'Novak', 'Fischer', 'Chen', 'Mensah'];
@@ -61,6 +64,42 @@ export function synthetic(count, seed = 11) {
     return cards.join('\r\n') + '\r\n';
 }
 
+/**
+ * A CSV of `count` rows in the headings people's spreadsheets use, several
+ * emails and phones on some rows, a note with a line break on a few.
+ */
+export function syntheticCsv(count, seed = 13) {
+    const r = random(seed);
+    const pick = (list) => list[Math.floor(r() * list.length)];
+    const digits = (n) => Array.from({ length: n }, () => Math.floor(r() * 10)).join('');
+    const rows = ['First Name,Last Name,Email,Work Email,Mobile,Home Phone,Company,City,Birthday,Notes'];
+
+    for (let i = 1; i <= count; i++) {
+        const first = pick(FIRST);
+        const last = pick(LAST);
+        const slug = `${first}.${last}.${i}`.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+        const birthday = r() < 0.7 ? `${1950 + Math.floor(r() * 55)}-${String(1 + Math.floor(r() * 12)).padStart(2, '0')}-${String(1 + Math.floor(r() * 28)).padStart(2, '0')}` : '';
+        const note = r() < 0.2 ? `"Met in ${pick(CITY)}, talked about books.\nCall back in spring."` : '';
+
+        rows.push(
+            [
+                first,
+                last,
+                `${slug}@example.com`,
+                r() < 0.5 ? `${slug}@work.example` : '',
+                `+1 555 ${digits(3)} ${digits(4)}`,
+                r() < 0.4 ? `+1 555 ${digits(3)} ${digits(4)}` : '',
+                r() < 0.3 ? 'Example Company' : '',
+                pick(CITY),
+                birthday,
+                note,
+            ].join(','),
+        );
+    }
+
+    return rows.join('\r\n') + '\r\n';
+}
+
 /** Three cards, each with a photo of about `megabytes`, folded at 75 columns. */
 export function largePhotos(megabytes = 4) {
     const r = random(7);
@@ -84,4 +123,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
 
     writeFileSync(join(out, 'photo-large.vcf'), largePhotos());
     console.log('photo-large.vcf');
+
+    mkdirSync(csvOut, { recursive: true });
+
+    for (const count of counts.length > 0 ? counts : [1000, 10000, 50000]) {
+        writeFileSync(join(csvOut, `synthetic-${count}.csv`), syntheticCsv(count));
+        console.log(`synthetic-${count}.csv`);
+    }
 }
