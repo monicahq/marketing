@@ -46,11 +46,12 @@ $english = [
     'handbook' => ['Monica handbook', ['Monica project principles', 'running Monica'], ['independent open source project']],
     'guides' => ['Monica guides', ['practical guides to relationships', 'personal organization guides'], ['remember birthdays', 'keep in touch with friends']],
     'vcardToCsv' => ['vCard to CSV converter', ['convert VCF to CSV', 'VCF to Excel'], ['vCard to Google Contacts CSV', 'vCard to Outlook CSV', 'convert contacts without uploading']],
+    'csvToVcard' => ['CSV to vCard converter', ['convert CSV to VCF', 'Excel to vCard'], ['import CSV contacts to iPhone', 'CSV to VCF for Google Contacts', 'convert contacts without uploading']],
 ];
 
 // Each line follows the route order below. These terms describe the existing
 // translated content; they do not add product claims to it.
-$keys = ['home', 'pricing', 'personalCrm', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides', 'vcardToCsv'];
+$keys = ['home', 'pricing', 'personalCrm', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides', 'vcardToCsv', 'csvToVcard'];
 $localized = [
     'fr' => <<<'TERMS'
 CRM personnel|base de données personnelle|CRM personnel open source
@@ -95,6 +96,7 @@ Monica contre Mesh|alternative à Clay.earth|alternative à Mesh
 modifications du site Monica|journal du site Monica
 guides Monica|guides pratiques sur les relations|se souvenir des anniversaires
 convertisseur vCard en CSV|convertir VCF en CSV|VCF vers Excel
+convertisseur CSV en vCard|convertir CSV en VCF|Excel vers vCard
 TERMS,
     'de' => <<<'TERMS'
 persönliches CRM|persönliche Datenbank|Open-Source-CRM
@@ -139,6 +141,7 @@ Monica gegen Mesh|Clay.earth Alternative|Mesh Alternative
 Änderungen der Monica-Website|Änderungsprotokoll der Website
 Monica Ratgeber|praktische Ratgeber für Beziehungen|an Geburtstage denken
 vCard zu CSV Konverter|VCF in CSV umwandeln|VCF in Excel
+CSV zu vCard Konverter|CSV in VCF umwandeln|Excel in vCard
 TERMS,
     'es' => <<<'TERMS'
 CRM personal|base de datos personal|CRM personal de código abierto
@@ -183,6 +186,7 @@ Monica frente a Mesh|alternativa a Clay.earth|alternativa a Mesh
 cambios del sitio de Monica|registro de cambios del sitio
 guías de Monica|guías prácticas sobre relaciones|recordar cumpleaños
 convertidor de vCard a CSV|convertir VCF a CSV|VCF a Excel
+convertidor de CSV a vCard|convertir CSV a VCF|Excel a vCard
 TERMS,
     'pt' => <<<'TERMS'
 CRM pessoal|banco de dados pessoal|CRM pessoal de código aberto
@@ -227,6 +231,7 @@ Monica versus Mesh|alternativa ao Clay.earth|alternativa ao Mesh
 alterações do site da Monica|registro de alterações do site
 guias da Monica|guias práticos sobre relacionamentos|lembrar aniversários
 conversor de vCard para CSV|converter VCF para CSV|VCF para Excel
+conversor de CSV para vCard|converter CSV para VCF|Excel para vCard
 TERMS,
     'nl' => <<<'TERMS'
 persoonlijk CRM|persoonlijke database|open source persoonlijk CRM
@@ -271,6 +276,7 @@ Monica versus Mesh|alternatief voor Clay.earth|alternatief voor Mesh
 wijzigingen aan de Monica-website|wijzigingslogboek van de site
 gidsen van Monica|praktische gidsen over relaties|verjaardagen onthouden
 vCard naar CSV converter|VCF naar CSV omzetten|VCF naar Excel
+CSV naar vCard converter|CSV naar VCF omzetten|Excel naar vCard
 TERMS,
     'zh' => <<<'TERMS'
 个人 CRM|个人数据库|开源个人 CRM
@@ -315,6 +321,7 @@ Monica 对比 Mesh|Clay.earth 替代品|Mesh 替代品
 Monica 网站更新记录|Monica 网站改动
 Monica 指南|人际关系实用指南|记住生日
 vCard 转 CSV 工具|VCF 转 CSV|VCF 转 Excel
+CSV 转 vCard 工具|CSV 转 VCF|Excel 转 vCard
 TERMS,
     'ru' => <<<'TERMS'
 персональная CRM|личная база данных|персональная CRM с открытым кодом
@@ -359,6 +366,7 @@ Monica и Mesh|альтернатива Clay.earth|альтернатива Mesh
 изменения сайта Monica|журнал изменений сайта
 гайды Monica|практические гайды об отношениях|как не забывать дни рождения
 конвертер vCard в CSV|перевести VCF в CSV|VCF в Excel
+конвертер CSV в vCard|перевести CSV в VCF|Excel в vCard
 TERMS,
 ];
 

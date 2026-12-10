@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+N:王;小明;;;
+FN:王小明
+NOTE:喜欢喝茶 🍵 and long notes that go on and on and on so that the 
+ folded line needs more than seventy five bytes 日本語テキスト
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:;;;;
+FN:سارة أحمد
+NOTE:ملاحظة
+END:VCARD

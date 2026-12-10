@@ -32,3 +32,19 @@ export function guardCell(value: string, plain?: 'phone' | 'date'): string {
 
     return TRIGGER.test(value) || CONTROL.test(value) ? `'${value}` : value;
 }
+
+/**
+ * The guard undone, for the CSV to vCard converter reading a file the vCard
+ * to CSV converter wrote (specs/009-csv-to-vcard/research.md R7): an
+ * apostrophe is removed only where `guardCell` would have put one, so an
+ * apostrophe a person typed ("'til Tuesday") stays.
+ */
+export function unguardCell(value: string): string {
+    if (!value.startsWith("'")) {
+        return value;
+    }
+
+    const rest = value.slice(1);
+
+    return TRIGGER.test(rest) || CONTROL.test(rest) ? rest : value;
+}

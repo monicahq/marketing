@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Lee;Kim;;;
+FN:Kim Lee
+EMAIL;INTERNET;HOME;PREF:kim@example.com
+EMAIL;INTERNET;WORK:kim.lee@example.org
+EMAIL;INTERNET:kim@example.net
+TEL;CELL:+82 2 555 0101
+TEL;WORK;VOICE:+82 2 555 0199
+ADR;HOME:;;1 Main Street;Seoul;;04524;South Korea
+ADR;WORK:;;2 Office Road;Busan;;;
+URL;WORK:https://example.com/kim
+END:VCARD

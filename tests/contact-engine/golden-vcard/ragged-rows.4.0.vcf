@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Lind;Rosa;;;
+FN:Rosa Lind
+EMAIL:rosa@example.com
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Ortiz;Sam;;;
+FN:Sam Ortiz
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Ng;Tess;;;
+FN:Tess Ng
+EMAIL:tess@example.com
+END:VCARD

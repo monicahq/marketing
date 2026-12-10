@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Brontë;Zoë;;;
+FN:Zoë Brontë
+EMAIL;TYPE=INTERNET:zoe@example.com
+END:VCARD

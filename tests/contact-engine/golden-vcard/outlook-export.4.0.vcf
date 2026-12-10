@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Novak;Evan;;Dr.;Jr.
+FN:Dr. Evan Novak Jr.
+ORG:Northwind Traders;Research
+TITLE:Chemist
+EMAIL:evan.novak@example.com
+EMAIL:evan@example.org
+TEL;TYPE=work:(206) 555-0100
+TEL;TYPE=home:(253) 555-0142
+TEL;TYPE=cell:(206) 555-0177
+ADR;TYPE=work:;;1 Harbour Way;Seattle;WA;98101;United States
+ADR;TYPE=home:;;22 Elm Street;Tacoma;;98402;
+URL:https://example.com
+END:VCARD

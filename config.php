@@ -1506,6 +1506,19 @@ return [
             'ru' => 'instrumenty/vcard-v-csv',
         ],
 
+        // "Free CSV to vCard converter", the first one's inverse: reads a
+        // spreadsheet's rows in the reader's browser and writes one .vcf.
+        'csvToVcard' => [
+            'en' => 'tools/csv-to-vcard',
+            'fr' => 'outils/csv-en-vcard',
+            'de' => 'werkzeuge/csv-zu-vcard',
+            'es' => 'herramientas/csv-a-vcard',
+            'pt' => 'ferramentas/csv-para-vcard',
+            'nl' => 'tools/csv-naar-vcard',
+            'zh' => 'tools/csv-to-vcard',
+            'ru' => 'instrumenty/csv-v-vcard',
+        ],
+
         // How the project is run and why, as its maintainer writes it down.
         // Built from $handbookSlugs above, which names the locales its
         // articles are written in. The header and the footer link to it
@@ -1545,7 +1558,7 @@ return [
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
-        'Tools' => ['vcardToCsv'],
+        'Tools' => ['vcardToCsv', 'csvToVcard'],
         'Handbook' => ['handbook'],
         'Guides' => ['guides'],
         'Blog' => ['blog'],
@@ -1611,10 +1624,11 @@ return [
         'support' => '2026-11-20',
         'sales' => '2026-11-24',
         'vcardToCsv' => '2026-12-09',
+        'csvToVcard' => '2026-12-09',
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',
-        'changes' => '2026-12-09',
+        'changes' => '2026-12-10',
         'signIn' => '2026-11-24',
     ],
 

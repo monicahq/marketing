@@ -12,7 +12,7 @@
     $all = array_merge(...array_values($groups));
     $defaults = ['firstName', 'lastName', 'fullName', 'emails', 'phones', 'birthday', 'company', 'addresses', 'notes'];
     $options = $converter['options'];
-    $label = 'mb-1.5 text-xs font-medium text-text-soft';
+    $fieldLabel = 'mb-1.5 text-xs font-medium text-text-soft';
 @endphp
 
 <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-8 border-t border-border px-5 py-6">
@@ -36,7 +36,7 @@
 
         <div x-show="isStandard()" class="flex flex-col gap-5">
             <div>
-                <p id="vcard-delimiter" class="{{ $label }}">{{ $options['delimiter'] }}</p>
+                <p id="vcard-delimiter" class="{{ $fieldLabel }}">{{ $options['delimiter'] }}</p>
                 <div role="group" aria-labelledby="vcard-delimiter" class="inline-flex gap-0.5 rounded-lg border border-border bg-hover p-0.75">
                     @foreach ([',' => 'comma', ';' => 'semicolon'] as $character => $name)
                         <button

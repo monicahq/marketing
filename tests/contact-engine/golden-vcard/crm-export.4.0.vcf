@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:4.0
+N:;;;;
+FN:Fatima Haddad
+ORG:Haddad & Sons
+EMAIL:f.haddad@example.org
+TEL;TYPE=cell:+44 7700 900123
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:;;;;
+FN:George Lin
+ORG:Lin Studio
+EMAIL:george@example.com
+END:VCARD

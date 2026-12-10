@@ -27,3 +27,4 @@ hot
 /test-results/
 /playwright-report/
 /tests/fixtures/vcard/generated/
+/tests/fixtures/csv/generated/

@@ -91,7 +91,23 @@ export type DiagnosticCode =
     | 'photo-skipped'
     | 'property-unmapped'
     | 'date-unreadable'
-    | 'version-missing';
+    | 'version-missing'
+    // The CSV to vCard converter's (specs/009-csv-to-vcard/data-model.md).
+    | 'file-not-csv'
+    | 'file-spreadsheet'
+    | 'csv-unterminated-quote'
+    | 'csv-quote-malformed'
+    | 'delimiter-uncertain'
+    | 'row-too-wide'
+    | 'row-too-short'
+    | 'too-many-rows'
+    | 'row-no-identity'
+    | 'date-ambiguous'
+    | 'date-partial-unsupported'
+    | 'label-dropped'
+    | 'property-unsupported'
+    | 'mapping-collision'
+    | 'type-without-value';
 
 /** Never carries a value from the file: only where, and what kind of problem. */
 export interface Diagnostic {
@@ -100,6 +116,8 @@ export interface Diagnostic {
     fileIndex: number;
     recordIndex?: number;
     property?: string;
+    /** 0-based, a CSV column: the CSV to vCard converter's issues name one. */
+    column?: number;
 }
 
 export interface FileSummary {
@@ -190,3 +208,133 @@ export const LIMITS = {
     contacts: 50_000,
     columns: 500,
 } as const;
+
+/*
+ * The CSV to vCard converter (specs/009-csv-to-vcard/data-model.md). The
+ * contacts it writes are the same `Contact` the vCard reader produces, so the
+ * two converters meet in the middle and a file can go round the circle.
+ */
+
+export type CsvDelimiter = ',' | ';' | '\t';
+
+/** Western European is windows-1252: browsers read ISO-8859-1 as the same thing. */
+export type CsvEncoding = 'utf-8' | 'utf-16le' | 'utf-16be' | 'windows-1252';
+
+export interface CsvOptions {
+    delimiter: CsvDelimiter;
+    encoding: CsvEncoding;
+    hasHeader: boolean;
+}
+
+/** A logical record: a quoted cell may hold line breaks, so it can span lines. */
+export interface CsvRecord {
+    /** 1-based, counting every record of the file, blank ones and the header included. */
+    recordIndex: number;
+    /** 1-based, the physical line the record starts on. */
+    line: number;
+    cells: string[];
+}
+
+export interface CsvColumn {
+    /** 0-based. Columns are always addressed by position, never by heading. */
+    index: number;
+    /** As written, or `Column N` (translated by the page) when the file has no header. */
+    heading: string;
+}
+
+export interface CsvFileSummary {
+    /** Stable for the life of the batch. */
+    index: number;
+    name: string;
+    size: number;
+    /** Nothing could be read from it: not a CSV, a spreadsheet, refused by a limit, or stopped. */
+    failed: boolean;
+    options: CsvOptions;
+    detected: CsvOptions;
+    /** Data rows, the header and blank records not counted. */
+    rows: number;
+    blank: number;
+    /** Rows that become contacts under the current mapping and options. */
+    contacts: number;
+    skipped: number;
+    warnings: number;
+    columns: CsvColumn[];
+    /** Equal for files whose headings are equal, so they share one mapping. */
+    schemaKey: string;
+    /** The first rows as read, the header included, for the raw table under the CSV settings. */
+    sample: string[][];
+    /** Per column, its first value that is not empty, shortened: the mapping shows it beside the heading. */
+    examples: string[];
+}
+
+/** Every destination a column can have. The select lists these and nothing else. */
+export const TARGET_KEYS = [
+    'givenName',
+    'familyName',
+    'additionalName',
+    'namePrefix',
+    'nameSuffix',
+    'fullName',
+    'nickname',
+    'email',
+    'emailType',
+    'phone',
+    'phoneType',
+    'addressPoBox',
+    'addressExtended',
+    'addressStreet',
+    'addressLocality',
+    'addressRegion',
+    'addressPostalCode',
+    'addressCountry',
+    'addressType',
+    'url',
+    'urlType',
+    'company',
+    'department',
+    'title',
+    'role',
+    'birthday',
+    'anniversary',
+    'note',
+    'category',
+    'uid',
+] as const;
+
+export type TargetKey = (typeof TARGET_KEYS)[number];
+
+export type FixedType = 'home' | 'work' | 'cell' | 'fax';
+
+export interface MappingTarget {
+    key: TargetKey;
+    /** 1-based, on the targets of emails, phones, addresses and websites only. */
+    group?: number;
+    /** A type for a value whose group has no type column, or whose type cell is empty. */
+    fixedType?: FixedType;
+}
+
+export interface ColumnMapping {
+    column: number;
+    /** `ignore` is "Do not import", chosen; null is not assigned yet. */
+    target: MappingTarget | 'ignore' | null;
+    origin: 'automatic' | 'manual';
+}
+
+export interface Mapping {
+    schemaKey: string;
+    columns: ColumnMapping[];
+}
+
+export type VCardVersion = '2.1' | '3.0' | '4.0';
+
+export type DateFormat = 'iso' | 'dmy' | 'mdy';
+
+export interface VCardOptions {
+    version: VCardVersion;
+    /** How a date written with slashes or dots is read: never guessed. */
+    dateFormat: DateFormat;
+    /** Whether a row with only an email or a phone is named after it. */
+    nameFallback: boolean;
+}
+
+export const DEFAULT_VCARD_OPTIONS: VCardOptions = { version: '3.0', dateFormat: 'iso', nameFallback: false };

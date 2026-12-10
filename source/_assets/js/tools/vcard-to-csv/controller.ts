@@ -1,6 +1,6 @@
 import type { BatchSummary, Preview } from '../contact-engine/batch';
 import { DEFAULT_FIELDS, FIELD_KEYS, type Diagnostic, type ExportOptions, type FieldKey, type FileSummary, type Profile } from '../contact-engine/types';
-import { saveFile } from './download';
+import { saveFile } from '../shared/download';
 import type { Reply, Request } from './protocol';
 
 /**
@@ -24,6 +24,7 @@ type Phase = 'empty' | 'parsing' | 'ready' | 'done';
 type Tone = 'danger' | 'warning' | 'neutral';
 
 const SAMPLE = '/assets/tools/vcard-sample.vcf';
+const CSV_TYPE = 'text/csv;charset=utf-8';
 
 export function vcardConverter(copy: Copy) {
     const locale = document.documentElement.lang || 'en';
@@ -307,7 +308,7 @@ export function vcardConverter(copy: Copy) {
 
         download() {
             if (lastFile !== null) {
-                saveFile(lastFile.bytes, lastFile.filename);
+                saveFile(lastFile.bytes, lastFile.filename, CSV_TYPE);
                 this.live = this.t('live.downloaded');
 
                 return;
@@ -500,7 +501,7 @@ export function vcardConverter(copy: Copy) {
                 case 'export':
                     if (reply.id === exportId) {
                         lastFile = { bytes: reply.bytes, filename: reply.filename };
-                        saveFile(reply.bytes, reply.filename);
+                        saveFile(reply.bytes, reply.filename, CSV_TYPE);
                         this.downloaded = { filename: reply.filename, rows: reply.rows, columns: reply.columns };
                         this.phase = 'done';
                         this.live = this.t('live.downloaded');

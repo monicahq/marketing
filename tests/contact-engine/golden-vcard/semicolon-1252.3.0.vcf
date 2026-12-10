@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lefèvre;Hélène;;;
+FN:Hélène Lefèvre
+EMAIL;TYPE=INTERNET:helene@example.fr
+ADR:;;;Besançon;;;
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Mercier;Joël;;;
+FN:Joël Mercier
+EMAIL;TYPE=INTERNET:joel@example.fr
+ADR:;;;Orléans;;;
+END:VCARD

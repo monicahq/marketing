@@ -240,15 +240,15 @@
     }
 
     /**
-     * The free vCard to CSV converter is an application of its own, which
-     * runs in the browser and costs nothing. No rating: there is no review
-     * data to give one.
+     * Each free converter is an application of its own, which runs in the
+     * browser and costs nothing. No rating: there is no review data to give
+     * one.
      */
-    if ($page->page === 'vcardToCsv') {
+    if (in_array($page->page, ['vcardToCsv', 'csvToVcard'], true)) {
         $structuredData['@graph'][] = [
             '@type' => 'WebApplication',
             '@id' => $canonical . '#app',
-            'name' => $page->t('meta.breadcrumb.vcardToCsv'),
+            'name' => $page->t('meta.breadcrumb.' . $page->page),
             'url' => $canonical,
             'description' => $description,
             'applicationCategory' => 'UtilitiesApplication',
