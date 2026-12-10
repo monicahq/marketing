@@ -3,12 +3,17 @@
  * tests/fixtures/vcard/generated/synthetic-<count>.vcf, plus photo-large.vcf
  * (a few cards carrying multi-megabyte photos), and
  * tests/fixtures/csv/generated/synthetic-<count>.csv for the CSV to vCard
- * converter, and tests/fixtures/viewer/generated/synthetic-viewer-<count>.vcf
- * for the vCard viewer's browser tests. Gitignored, because they are large and this script makes the
+ * converter. Gitignored, because they are large and this script makes the
  * same bytes every time from the same seed.
  *
  *     node scripts/fixtures/synthetic.mjs            # 100, 1000, 10000, 50000
  *     node scripts/fixtures/synthetic.mjs 2500       # just that count
+ *     node scripts/fixtures/synthetic.mjs --viewer   # the viewer's files only
+ *
+ * `--viewer` writes tests/fixtures/viewer/generated/synthetic-viewer-<count>.vcf
+ * (1000, 5000, 50000) for checking the vCard viewer by hand. They are left out
+ * of the default run, which the browser tests start on CI, because no test
+ * reads them and writing them there slows the tests running beside it.
  *
  * Every name, address and number is made up.
  */
@@ -115,8 +120,21 @@ export function largePhotos(megabytes = 4) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+    const viewer = process.argv.includes('--viewer');
+    const counts = process.argv.slice(2).filter((arg) => arg !== '--viewer').map(Number);
+
+    if (viewer) {
+        mkdirSync(viewerOut, { recursive: true });
+
+        for (const count of counts.length > 0 ? counts : [1000, 5000, 50000]) {
+            writeFileSync(join(viewerOut, `synthetic-viewer-${count}.vcf`), synthetic(count));
+            console.log(`synthetic-viewer-${count}.vcf`);
+        }
+
+        process.exit(0);
+    }
+
     mkdirSync(out, { recursive: true });
-    const counts = process.argv.slice(2).map(Number);
 
     for (const count of counts.length > 0 ? counts : [100, 1000, 10000, 50000]) {
         writeFileSync(join(out, `synthetic-${count}.vcf`), synthetic(count));
@@ -133,10 +151,4 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
         console.log(`synthetic-${count}.csv`);
     }
 
-    mkdirSync(viewerOut, { recursive: true });
-
-    for (const count of counts.length > 0 ? counts : [1000, 5000, 50000]) {
-        writeFileSync(join(viewerOut, `synthetic-viewer-${count}.vcf`), synthetic(count));
-        console.log(`synthetic-viewer-${count}.vcf`);
-    }
 }

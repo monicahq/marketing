@@ -24,7 +24,8 @@ test('downloads one record as exactly the bytes of the file', async ({ page }) =
     await row(page, /山田 太郎/).click();
 
     const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download vCard' }).click()]);
-    expect(file.suggestedFilename()).toBe('山田 太郎.vcf');
+    // WebKit writes a space in a suggested name as an underscore.
+    expect(file.suggestedFilename()).toMatch(/^山田[ _]太郎\.vcf$/);
     const bytes = readFileSync(await file.path());
     const source = fixture('bom-crlf-multibyte.vcf');
     expect(source.includes(bytes)).toBe(true);
