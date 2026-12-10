@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Martin;Alice;;;
+FN:Alice Martin
+EMAIL;TYPE=INTERNET,HOME:alice.martin@example.com
+UID:alice-0001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Dubois;Théo;;;
+FN:Théo Dubois
+TEL;TYPE=CELL:514-555-0110
+END:VCARD

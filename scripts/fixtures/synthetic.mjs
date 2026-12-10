@@ -9,11 +9,16 @@
  *     node scripts/fixtures/synthetic.mjs            # 100, 1000, 10000, 50000
  *     node scripts/fixtures/synthetic.mjs 2500       # just that count
  *     node scripts/fixtures/synthetic.mjs --viewer   # the viewer's files only
+ *     node scripts/fixtures/synthetic.mjs --merger   # the merger's files only
  *
  * `--viewer` writes tests/fixtures/viewer/generated/synthetic-viewer-<count>.vcf
  * (1000, 5000, 50000) for checking the vCard viewer by hand. They are left out
  * of the default run, which the browser tests start on CI, because no test
  * reads them and writing them there slows the tests running beside it.
+ *
+ * `--merger` writes tests/fixtures/merger/generated/merger-<total>-<n>.vcf,
+ * three files per total (5000 and 50000), for checking the vCard merger by
+ * hand. Left out of the default run for the same reason.
  *
  * Every name, address and number is made up.
  */
@@ -25,6 +30,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const out = join(root, 'tests/fixtures/vcard/generated');
 const csvOut = join(root, 'tests/fixtures/csv/generated');
 const viewerOut = join(root, 'tests/fixtures/viewer/generated');
+const mergerOut = join(root, 'tests/fixtures/merger/generated');
 
 const FIRST = ['Alice', 'Théo', 'Lucie', 'Jordan', 'Amara', 'Kenji', 'Sofia', 'Mateo', 'Noor', 'Ingrid', 'Ravi', 'Zoé', 'Mei', 'Lukas', 'Camille', 'Hana', 'Diego', 'Elif', 'Aisha', 'Yuki'];
 const LAST = ['Martin', 'Nakamura', 'Okafor', 'García', 'Dubois', 'Lindqvist', 'Haddad', 'Kowalski', 'Moreau', 'Patel', 'Rossi', 'Silva', 'Novak', 'Fischer', 'Chen', 'Mensah'];
@@ -121,7 +127,24 @@ export function largePhotos(megabytes = 4) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const viewer = process.argv.includes('--viewer');
-    const counts = process.argv.slice(2).filter((arg) => arg !== '--viewer').map(Number);
+    const merger = process.argv.includes('--merger');
+    const counts = process.argv.slice(2).filter((arg) => !arg.startsWith('--')).map(Number);
+
+    if (merger) {
+        mkdirSync(mergerOut, { recursive: true });
+
+        for (const total of counts.length > 0 ? counts : [5000, 50000]) {
+            // Three files, as a reader with an old phone, a new one and a work account would have.
+            const parts = [Math.floor(total / 2), Math.floor(total / 3)];
+            parts.push(total - parts[0] - parts[1]);
+            parts.forEach((count, index) => {
+                writeFileSync(join(mergerOut, `merger-${total}-${index + 1}.vcf`), synthetic(count, 17 + index));
+                console.log(`merger-${total}-${index + 1}.vcf`);
+            });
+        }
+
+        process.exit(0);
+    }
 
     if (viewer) {
         mkdirSync(viewerOut, { recursive: true });

@@ -33,7 +33,7 @@
 
     // The pages this menu leads to, so its button reads as the current
     // section on any of them, as a plain nav link does.
-    $resourcesCurrent = in_array($page->page, ['guides', 'guide', 'vcardToCsv', 'csvToVcard', 'vcardViewer', ...$comparisons], true);
+    $resourcesCurrent = in_array($page->page, ['guides', 'guide', 'vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger', ...$comparisons], true);
 
     $tile = 'grid size-9 flex-none place-items-center rounded-lg border border-border text-text-soft';
     $label = 'text-caption font-semibold tracking-[0.06em] text-text-muted uppercase';
@@ -137,7 +137,7 @@
                      them, so each is linked by name. --}}
                 <span class="{{ $label }} mt-5">{{ $resourcesMenu['tools']['label'] }}</span>
                 <ul class="m-0 mt-2 flex list-none flex-col gap-0.5 p-0">
-                    @foreach (['vcardToCsv', 'csvToVcard', 'vcardViewer'] as $tool)
+                    @foreach (['vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger'] as $tool)
                         <li>
                             <a href="{{ $page->route($tool) }}" class="{{ $row }} min-h-10 justify-between text-body font-medium">
                                 {{ $resourcesMenu['tools'][$tool] }}

@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-10 02:15', 'summary' => 'Added a free vCard merger that combines several VCF files into one in the browser, keeping every contact as written or converting them all to one version, in every language, and linked it from the other tools, the Resources menu and the footer.', 'pages' => ['vcardMerger', 'vcardToCsv', 'csvToVcard', 'vcardViewer', 'all']],
     ['at' => '2026-12-10 01:29', 'summary' => 'Added a free vCard viewer that opens VCF files in the browser to search, filter and read every contact, custom fields included, and save one record exactly as written, in every language, and linked it from the Resources menu, the footer and both converters.', 'pages' => ['vcardViewer', 'vcardToCsv', 'csvToVcard', 'all']],
     ['at' => '2026-12-10 00:43', 'summary' => 'Added a free CSV to vCard converter that matches the columns of a spreadsheet to contact fields and writes one VCF file in the browser, in every language, linked it from the Resources menu and the footer, and linked the two converters to each other.', 'pages' => ['csvToVcard', 'vcardToCsv', 'all']],
     ['at' => '2026-12-09 23:21', 'summary' => 'Added a free vCard to CSV converter that reads contact files in the browser, for a spreadsheet, Google Contacts or Outlook, in every language, and linked it from the Resources menu and the footer.', 'pages' => ['vcardToCsv', 'all']],
