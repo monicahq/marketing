@@ -72,6 +72,7 @@
                 ['label' => $page->t('footer.vcardToCsv'), 'href' => $page->route('vcardToCsv')],
                 ['label' => $page->t('footer.csvToVcard'), 'href' => $page->route('csvToVcard')],
                 ['label' => $page->t('footer.vcardViewer'), 'href' => $page->route('vcardViewer')],
+                ['label' => $page->t('footer.vcardMerger'), 'href' => $page->route('vcardMerger')],
             ],
         ]],
     ];

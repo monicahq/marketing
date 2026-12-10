@@ -1,0 +1,26 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Alice Martin
+N:Martin;Alice;;;
+EMAIL;TYPE=INTERNET;TYPE=HOME:alice@example.com
+TEL;TYPE=CELL:+1 514-555-0101
+NOTE:Met at the climbing gym
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Noor Haddad
+N:Haddad;Noor;;;
+EMAIL;TYPE=INTERNET;TYPE=WORK:noor@haddad.example
+TEL;TYPE=WORK:+44 20 7946 0958
+BDAY:1991-11-02
+CATEGORIES:myContacts
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Sofía Ramírez
+N:Ramírez;Sofía;;;
+TEL;TYPE=CELL:+34 612 555 019
+URL:https\://sofia.example.es
+CATEGORIES:myContacts
+END:VCARD

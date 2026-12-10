@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Okafor;Chidi
+FN:Chidi Okafor
+ORG:Contoso Ltd.;Finance
+TITLE:Controller
+TEL;WORK;VOICE:+1 425 555 0187
+EMAIL;PREF;INTERNET:chidi.okafor@contoso.example
+END:VCARD
+BEGIN:VCARD
+VERSION:2.1
+N:Lindqvist;Maja
+FN:Maja Lindqvist
+ORG:Contoso Ltd.;Design
+TEL;CELL;VOICE:+46 70 555 01 23
+NOTE;ENCODING=QUOTED-PRINTABLE:Prefers calls after 10=0D=0Aon Mondays
+END:VCARD
+BEGIN:VCARD
+N:Reception
+TEL;WORK;VOICE:+1 425 555 0100
+END:VCARD

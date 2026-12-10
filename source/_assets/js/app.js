@@ -184,7 +184,7 @@ Alpine.data('pricingFaq', (state) => ({
  * of that would bind every directive twice. (A project using Turbo's morph
  * refreshes does need the hook, because morph patches nodes in place.) */
 /* The free tools (_partials/vcard-to-csv/, _partials/csv-to-vcard/ and
- * _partials/vcard-viewer/) are the pages whose script would weigh on every other, so it is not in this
+ * _partials/vcard-viewer/, _partials/vcard-merger/) are the pages whose script would weigh on every other, so it is not in this
  * file. Their markup carries `x-ignore`, which makes Alpine skip it, and a
  * data attribute naming the converter. On a page that has one, its
  * controller is imported (a file of its own, fetched only there),
@@ -200,6 +200,7 @@ const converterControllers = {
     'data-vcard-converter': async () => ['vcardConverter', (await import('./tools/vcard-to-csv/controller')).vcardConverter],
     'data-csv-converter': async () => ['csvConverter', (await import('./tools/csv-to-vcard/controller')).csvConverter],
     'data-vcard-viewer': async () => ['vcardViewer', (await import('./tools/vcard-viewer/controller')).vcardViewer],
+    'data-vcard-merger': async () => ['vcardMerger', (await import('./tools/vcard-merger/controller')).vcardMerger],
 };
 
 document.addEventListener('turbo:load', async () => {

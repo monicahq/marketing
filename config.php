@@ -1532,6 +1532,19 @@ return [
             'ru' => 'instrumenty/prosmotr-vcard',
         ],
 
+        // "Free vCard merger", the fourth: combines several VCF files into
+        // one in the reader's browser, every record kept, duplicates too.
+        'vcardMerger' => [
+            'en' => 'tools/vcard-merger',
+            'fr' => 'outils/fusion-vcard',
+            'de' => 'werkzeuge/vcard-zusammenfuehren',
+            'es' => 'herramientas/unir-vcard',
+            'pt' => 'ferramentas/juntar-vcard',
+            'nl' => 'tools/vcard-samenvoegen',
+            'zh' => 'tools/vcard-merger',
+            'ru' => 'instrumenty/obedinenie-vcard',
+        ],
+
         // How the project is run and why, as its maintainer writes it down.
         // Built from $handbookSlugs above, which names the locales its
         // articles are written in. The header and the footer link to it
@@ -1571,7 +1584,7 @@ return [
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
         'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
-        'Tools' => ['vcardToCsv', 'csvToVcard', 'vcardViewer'],
+        'Tools' => ['vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger'],
         'Handbook' => ['handbook'],
         'Guides' => ['guides'],
         'Blog' => ['blog'],
@@ -1639,6 +1652,7 @@ return [
         'vcardToCsv' => '2026-12-09',
         'csvToVcard' => '2026-12-09',
         'vcardViewer' => '2026-12-09',
+        'vcardMerger' => '2026-12-10',
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',

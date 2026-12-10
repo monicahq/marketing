@@ -1,0 +1,29 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Okafor;Amara
+FN:Amara Okafor
+TEL;CELL;PREF:+1 514 555 0199
+NOTE;ENCODING=QUOTED-PRINTABLE;CHARSET=UTF-8:Caf=C3=A9 on Tuesdays=0D=0AThen lunch
+LABEL;HOME;ENCODING=QUOTED-PRINTABLE:12 Rue des Lilas=0D=0ALyon
+ADR;HOME:;;12 Rue des Lilas;Lyon;;69001;France
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Lindqvist;Ingrid;;;
+FN:Ingrid Lindqvist
+item1.EMAIL;TYPE=INTERNET:ingrid@example.com
+item1.X-ABLabel:school
+X-SOCIALPROFILE;TYPE=mastodon:https://example.social/@ingrid
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-03-12
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+KIND:individual
+FN:Ravi Patel
+N:Patel;Ravi;;;
+GENDER:M
+ANNIVERSARY:20150612
+BDAY:--0312
+EMAIL;TYPE=work;PREF=1:ravi@example.com
+TEL;VALUE=uri;TYPE=cell:tel:+1-514-555-0142
+END:VCARD

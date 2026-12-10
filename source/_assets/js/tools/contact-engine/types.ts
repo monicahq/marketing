@@ -120,7 +120,10 @@ export type DiagnosticCode =
     | 'photo-remote'
     | 'photo-unsupported'
     | 'photo-too-large'
-    | 'range-unreliable';
+    | 'range-unreliable'
+    // The vCard merger's (specs/011-vcard-merger/data-model.md).
+    | 'encoding-mixed'
+    | 'property-lost';
 
 /** Never carries a value from the file: only where, and what kind of problem. */
 export interface Diagnostic {

@@ -244,7 +244,7 @@
      * browser and costs nothing. No rating: there is no review data to give
      * one.
      */
-    if (in_array($page->page, ['vcardToCsv', 'csvToVcard', 'vcardViewer'], true)) {
+    if (in_array($page->page, ['vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger'], true)) {
         $structuredData['@graph'][] = [
             '@type' => 'WebApplication',
             '@id' => $canonical . '#app',

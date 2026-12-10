@@ -1,0 +1,23 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Martin;Alice;;;
+FN:Alice Martin
+item1.TEL;type=CELL:+1 514 555 0101
+item1.X-ABLabel:_$!<Mobile>!$_
+EMAIL;type=INTERNET;type=HOME:alice@example.com
+BDAY;X-APPLE-OMIT-YEAR=1604:1604-03-14
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Watanabe;Kenji;;;
+FN:Kenji Watanabe
+TEL;type=CELL:+81 90 5555 0142
+ORG:Northwind Studio;
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Dubois;Théo;;;
+FN:Théo Dubois
+EMAIL;type=INTERNET:theo.dubois@example.fr
+ADR;type=HOME:;;12 rue des Lilas;Lyon;;69003;France
+END:VCARD

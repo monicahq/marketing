@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:<img src=x onerror=alert(1)>
+NOTE:<script>alert(2)</script>
+END:VCARD

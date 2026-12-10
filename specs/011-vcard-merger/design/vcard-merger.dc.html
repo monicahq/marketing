@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/tokens/shape.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/tokens/motion.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/base.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/components.css">
+  <link rel="stylesheet" href="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/styles.css">
+  <script src="_ds/monica-design-system-775829c6-137c-4315-9e1b-8644d7459794/_ds_bundle.js"></script>
+  <script src="./image-slot.js"></script>
+  <title>Free vCard Merger – Combine Multiple VCF Files Online | Monica</title>
+  <style>body{margin:0;background:#fff}a{color:var(--text-link);text-decoration-color:var(--hairline-strong);text-underline-offset:3px}a:hover{color:var(--text-link-hover);text-decoration-color:currentColor}summary::-webkit-details-marker{display:none}@keyframes mnIndet{0%{left:-35%}100%{left:100%}}@media (prefers-reduced-motion:reduce){.mn-indet{animation:none!important;left:0!important;width:100%!important;opacity:.45}}</style>
+</helmet>
+<div class="{{ themeClass }}" style="min-height:100vh;background:var(--page);color:var(--body);font-family:var(--font-sans);font-size:14px;line-height:1.6;-webkit-font-smoothing:antialiased">
+
+  <header style="position:sticky;top:0;z-index:20;height:56px;background:color-mix(in srgb, var(--topbar) 85%, transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--topbar-hairline)">
+    <div style="max-width:1088px;margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;gap:32px">
+      <a href="#" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none">
+        <x-import component-from-global-scope="MonicaDesignSystem_775829.Logo" src="assets/logo.svg" size="{{ 26 }}" hint-size="30px,26px"></x-import>
+        <span style="font-weight:600;font-size:15px;letter-spacing:-0.01em">Monica</span>
+      </a>
+      <nav aria-label="Main" style="flex:1 1 0;min-width:0;height:56px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;font-size:13.5px;font-weight:500">
+        <a href="#" style="color:var(--body);text-decoration:none;line-height:56px">Features</a>
+        <a href="#" style="color:var(--body);text-decoration:none;line-height:56px">Pricing</a>
+        <a href="#" aria-current="page" style="color:var(--ink);text-decoration:none;line-height:56px">Free tools</a>
+        <a href="#" style="color:var(--body);text-decoration:none;line-height:56px">Blog</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px;flex:none">
+        <button type="button" onClick="{{ toggleTheme }}" aria-label="{{ themeLabel }}" style="width:36px;height:36px;display:grid;place-items:center;border:0;background:transparent;color:var(--body);border-radius:6px;cursor:pointer" style-hover="background:var(--hover)">
+          <x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="{{ themeIcon }}" size="{{ 16 }}" hint-size="16px,16px"></x-import>
+        </button>
+        <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" variant="primary" size="small" href="#" hint-size="96px,32px">Get started</x-import>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div style="max-width:1088px;margin:0 auto;padding:0 24px">
+      <nav aria-label="Breadcrumb" style="padding-top:28px;font-size:12.5px;color:var(--muted)">
+        <ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px">
+          <li><a href="#" style="color:var(--muted)">Free tools</a></li>
+          <li aria-hidden="true" style="color:var(--muted-soft)">/</li>
+          <li aria-current="page" style="color:var(--ink-soft)">vCard Merger</li>
+        </ol>
+      </nav>
+
+      <section style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px;padding:40px 0 36px">
+        <div style="flex:1 1 520px;min-width:0;max-width:640px">
+          <p style="margin:0 0 14px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Free tool</p>
+          <h1 style="margin:0;font-size:clamp(32px,5vw,46px);line-height:1.08;font-weight:600;letter-spacing:-0.035em;color:var(--ink);text-wrap:balance">Free vCard Merger</h1>
+          <p style="margin:18px 0 0;font-size:17px;line-height:1.55;color:var(--body);text-wrap:pretty;max-width:520px">Combine multiple VCF files into one address book. Free, private, and entirely on your device.</p>
+          <ul style="list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:13px;color:var(--ink-soft)">
+            <li style="display:flex;align-items:center;gap:7px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="lock" size="{{ 15 }}" hint-size="15px,15px"></x-import>Nothing is uploaded</li>
+            <li style="display:flex;align-items:center;gap:7px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="profile" size="{{ 15 }}" hint-size="15px,15px"></x-import>No account needed</li>
+            <li style="display:flex;align-items:center;gap:7px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="layers" size="{{ 15 }}" hint-size="15px,15px"></x-import>Every contact is kept, duplicates included</li>
+          </ul>
+        </div>
+        <sc-if value="{{ showIllustration }}" hint-placeholder-val="{{ true }}">
+          <div aria-hidden="true" style="flex:0 0 auto;width:220px;height:176px;max-width:100%">
+            <image-slot id="panda-merger-hero" shape="rounded" radius="8" fit="contain" placeholder="Panda stacking several address books into one (transparent PNG, light and dark variants)" style="width:220px;height:176px"></image-slot>
+          </div>
+        </sc-if>
+      </section>
+
+      <section aria-labelledby="tool-title" style="background:var(--canvas);border:1px solid var(--hairline);border-radius:8px;box-shadow:0 1px 2px rgb(0 0 0 / 0.04), 0 24px 48px -32px var(--pop-shadow)">
+        <h2 id="tool-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Merger</h2>
+        <input ref="{{ inputRef }}" type="file" multiple="multiple" accept=".vcf,.vcard,text/vcard,text/x-vcard" onChange="{{ onPick }}" aria-label="Choose vCard files" tabindex="-1" style="display:none">
+        <div aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{{ liveMessage }}</div>
+
+        <sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:20px">
+            <div onDragOver="{{ onDragOver }}" onDragLeave="{{ onDragLeave }}" onDrop="{{ onDrop }}" style="min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:40px 24px;border-radius:8px;border:1.5px {{ dropBorderStyle }} {{ dropBorder }};background:{{ dropBg }};transition:background 150ms cubic-bezier(0.22,1,0.36,1), border-color 150ms cubic-bezier(0.22,1,0.36,1)">
+              <div aria-hidden="true" style="position:relative;width:96px;height:68px;margin-bottom:18px">
+                <div style="position:absolute;left:0;top:14px;width:48px;height:42px;border-radius:6px;border:1px solid var(--hairline);background:var(--card);transform:rotate(-8deg)"></div>
+                <div style="position:absolute;right:0;top:14px;width:48px;height:42px;border-radius:6px;border:1px solid var(--hairline);background:var(--card);transform:rotate(8deg)"></div>
+                <div style="position:absolute;left:20px;top:4px;width:56px;height:56px;border-radius:6px;border:1px solid var(--hairline-strong);background:var(--canvas);box-shadow:0 1px 2px rgb(0 0 0 / 0.04);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 10px;box-sizing:border-box">
+                  <div style="display:flex;align-items:center;gap:6px"><div style="width:10px;height:10px;border-radius:9999px;background:var(--hairline-strong)"></div><div style="height:4px;flex:1;border-radius:4px;background:var(--ink-soft)"></div></div>
+                  <div style="display:flex;align-items:center;gap:6px"><div style="width:10px;height:10px;border-radius:9999px;background:var(--hairline-strong)"></div><div style="height:4px;flex:1;border-radius:4px;background:var(--ink-soft)"></div></div>
+                  <div style="display:flex;align-items:center;gap:6px"><div style="width:10px;height:10px;border-radius:9999px;background:var(--hairline-strong)"></div><div style="height:4px;width:60%;border-radius:4px;background:var(--hairline-strong)"></div></div>
+                </div>
+              </div>
+              <p style="margin:0;font-size:18px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)">{{ dropTitle }}</p>
+              <p style="margin:0 0 18px;font-size:13.5px;color:var(--muted)">Choose at least two .vcf or .vcard files</p>
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="primary" on-click="{{ browse }}" hint-size="120px,36px">Browse files</x-import>
+              <p style="margin:16px 0 0;font-size:12.5px;color:var(--muted)">Up to 50 files, 50 MB in total. Duplicate contacts are kept.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:16px 4px 0">
+              <p style="margin:0;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-soft)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="lock" size="{{ 15 }}" hint-size="15px,15px"></x-import>Your contacts never leave your device.</p>
+              <p style="margin:0;font-size:13px;color:var(--muted)">No files to hand? <button type="button" onClick="{{ loadSample }}" style="font:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--hairline-strong);text-underline-offset:3px" style-hover="text-decoration-color:currentColor">Try it with three example files</button></p>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ isParsing }}" hint-placeholder-val="{{ false }}">
+          <div role="status" style="min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 24px;text-align:center">
+            <p style="margin:0;font-size:18px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)">Reading your files</p>
+            <p style="margin:0;font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums">{{ progressLabel }}</p>
+            <div style="width:min(360px,100%);display:flex;justify-content:center;margin:6px 0 8px">{{ parseBar }}</div>
+            <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ cancelParse }}" hint-size="72px,32px">Cancel</x-import>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasFiles }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;border-bottom:1px solid var(--hairline)">
+            <div style="min-width:0">
+              <h3 style="margin:0;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Your files</h3>
+              <p style="margin:2px 0 0;font-size:13px;color:var(--muted)">Combined in this order. Drag a file or use the arrows to change it.</p>
+            </div>
+            <sc-if value="{{ notConfirming }}" hint-placeholder-val="{{ true }}">
+              <div style="display:flex;gap:8px">
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ browse }}" hint-size="130px,32px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="plus" size="{{ 15 }}" hint-size="15px,15px"></x-import>Add more files</x-import>
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="ghost" size="small" on-click="{{ askClear }}" hint-size="72px,32px">Clear all</x-import>
+              </div>
+            </sc-if>
+            <sc-if value="{{ confirmClear }}" hint-placeholder-val="{{ false }}">
+              <div role="group" aria-label="Confirm clearing" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+                <span style="font-size:13px;color:var(--ink-soft)">{{ clearQuestion }}</span>
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ reset }}" hint-size="90px,32px">Clear all</x-import>
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="ghost" size="small" on-click="{{ keepFiles }}" hint-size="80px,32px">Keep files</x-import>
+              </div>
+            </sc-if>
+          </div>
+
+          <sc-if value="{{ hasNotice }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:16px 20px 0">
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="{{ noticeTone }}" title="{{ noticeTitle }}" hint-size="100%,64px">{{ noticeBody }}</x-import>
+            </div>
+          </sc-if>
+
+          <ol onDragOver="{{ onListDragOver }}" onDrop="{{ onListDrop }}" style="list-style:none;margin:0;padding:6px 0">
+            <sc-for list="{{ files }}" as="f" hint-placeholder-count="3">
+              <li draggable="true" onDragStart="{{ f.onDragStart }}" onDragOver="{{ f.onDragOver }}" onDrop="{{ f.onDrop }}" onDragEnd="{{ f.onDragEnd }}" style="padding:2px 12px;box-shadow:{{ f.dropLine }};opacity:{{ f.opacity }}">
+                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding:8px 8px;border-radius:6px">
+                  <span aria-hidden="true" title="Drag to reorder" style="flex:none;color:var(--muted-soft);display:flex;cursor:grab"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="grip" size="{{ 16 }}" hint-size="16px,16px"></x-import></span>
+                  <span style="flex:none;width:18px;text-align:right;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums">{{ f.pos }}</span>
+                  <div aria-hidden="true" style="flex:none;width:36px;height:36px;border-radius:6px;background:var(--card);border:1px solid var(--hairline);display:grid;place-items:center;color:var(--ink-soft)">
+                    <x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="file" size="{{ 16 }}" hint-size="16px,16px"></x-import>
+                  </div>
+                  <div style="flex:1 1 200px;min-width:0">
+                    <p title="{{ f.name }}" style="margin:0;font-size:13.5px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ f.name }}</p>
+                    <p style="margin:0;font-size:12.5px;color:var(--muted)">{{ f.meta }}</p>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                    <sc-if value="{{ f.failed }}" hint-placeholder-val="{{ false }}">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Badge" tone="danger" icon="close" hint-size="110px,22px">Could not be read</x-import>
+                    </sc-if>
+                    <sc-if value="{{ f.hasMalformed }}" hint-placeholder-val="{{ false }}">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Badge" tone="warning" hint-size="80px,22px">{{ f.malformedLabel }}</x-import>
+                    </sc-if>
+                    <sc-if value="{{ f.hasWarnings }}" hint-placeholder-val="{{ false }}">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Badge" tone="neutral" hint-size="80px,22px">{{ f.warningLabel }}</x-import>
+                    </sc-if>
+                    <sc-if value="{{ f.isDup }}" hint-placeholder-val="{{ false }}">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Badge" tone="neutral" hint-size="110px,22px">Possible repeat</x-import>
+                    </sc-if>
+                    <button type="button" onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 8px;border:0;background:transparent;border-radius:6px;font:500 12.5px var(--font-sans);color:var(--ink-soft);cursor:pointer" style-hover="background:var(--hover);color:var(--ink)">Details<x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="{{ f.chevron }}" size="{{ 15 }}" hint-size="15px,15px"></x-import></button>
+                    <div style="display:flex;gap:2px">
+                      <button type="button" onClick="{{ f.up }}" disabled="{{ f.isFirst }}" aria-label="{{ f.upLabel }}" style="width:32px;height:32px;display:grid;place-items:center;border:0;background:transparent;color:var(--muted);border-radius:6px;cursor:pointer;opacity:{{ f.upOpacity }}" style-hover="background:var(--hover);color:var(--ink)"><span style="display:flex;transform:rotate(180deg)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="chevron-down" size="{{ 15 }}" hint-size="15px,15px"></x-import></span></button>
+                      <button type="button" onClick="{{ f.down }}" disabled="{{ f.isLast }}" aria-label="{{ f.downLabel }}" style="width:32px;height:32px;display:grid;place-items:center;border:0;background:transparent;color:var(--muted);border-radius:6px;cursor:pointer;opacity:{{ f.downOpacity }}" style-hover="background:var(--hover);color:var(--ink)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="chevron-down" size="{{ 15 }}" hint-size="15px,15px"></x-import></button>
+                      <button type="button" onClick="{{ f.remove }}" aria-label="{{ f.removeLabel }}" style="width:32px;height:32px;display:grid;place-items:center;border:0;background:transparent;color:var(--muted);border-radius:6px;cursor:pointer" style-hover="background:var(--hover);color:var(--ink)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="close" size="{{ 15 }}" hint-size="15px,15px"></x-import></button>
+                    </div>
+                  </div>
+                </div>
+                <sc-if value="{{ f.isDup }}" hint-placeholder-val="{{ false }}">
+                  <p style="margin:0 0 8px 112px;font-size:12.5px;color:var(--muted);text-wrap:pretty">{{ f.dupNote }}</p>
+                </sc-if>
+                <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+                  <div style="margin:2px 8px 10px 112px;padding:12px 14px;border-radius:8px;background:var(--card);border:1px solid var(--hairline)">
+                    <dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px 20px">
+                      <sc-for list="{{ f.details }}" as="d" hint-placeholder-count="4">
+                        <div><dt style="font-size:12px;color:var(--muted)">{{ d.label }}</dt><dd style="margin:0;font-size:13px;color:var(--ink-soft)">{{ d.value }}</dd></div>
+                      </sc-for>
+                    </dl>
+                    <sc-if value="{{ f.hasIssues }}" hint-placeholder-val="{{ false }}">
+                      <ul style="list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--hairline);display:flex;flex-direction:column;gap:8px">
+                        <sc-for list="{{ f.issues }}" as="i" hint-placeholder-count="2">
+                          <li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13px;color:var(--body)">
+                            <x-import component-from-global-scope="MonicaDesignSystem_775829.Badge" tone="{{ i.tone }}" hint-size="70px,20px">{{ i.sev }}</x-import>
+                            <span style="font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums">{{ i.where }}</span>
+                            <span style="flex:1 1 220px;min-width:0">{{ i.msg }}</span>
+                          </li>
+                        </sc-for>
+                      </ul>
+                    </sc-if>
+                  </div>
+                </sc-if>
+              </li>
+            </sc-for>
+            <li style="padding:4px 20px 10px">
+              <button type="button" onClick="{{ browse }}" onDragOver="{{ onDragOver }}" onDragLeave="{{ onDragLeave }}" onDrop="{{ onDrop }}" style="width:100%;min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;border:1.5px {{ dropBorderStyle }} {{ dropBorder }};background:{{ dropBg }};font:500 13px var(--font-sans);color:var(--ink-soft);cursor:pointer" style-hover="background:var(--hover);color:var(--ink)">
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="plus" size="{{ 15 }}" hint-size="15px,15px"></x-import>{{ addMoreLabel }}
+              </button>
+            </li>
+          </ol>
+
+          <div style="border-top:1px solid var(--hairline);padding:20px">
+            <dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px 24px">
+              <sc-for list="{{ metrics }}" as="m" hint-placeholder-count="4">
+                <div style="min-width:0">
+                  <dt style="font-size:12.5px;color:var(--muted)">{{ m.label }}</dt>
+                  <dd style="margin:2px 0 0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
+                    <span style="font-size:20px;font-weight:600;letter-spacing:-0.02em;color:{{ m.color }};font-variant-numeric:tabular-nums">{{ m.value }}</span>
+                    <span style="font-size:12.5px;color:var(--muted)">{{ m.note }}</span>
+                  </dd>
+                </div>
+              </sc-for>
+            </dl>
+            <p style="margin:16px 0 0;display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--ink-soft)"><span style="flex:none;display:flex;padding-top:2px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="info" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>Duplicate contacts are kept. This tool combines files, not people.</p>
+          </div>
+
+          <sc-if value="{{ showOneFile }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 20px 20px">
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="neutral" title="{{ oneFileTitle }}" hint-size="100%,64px">{{ oneFileBody }}</x-import>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ showSkip }}" hint-placeholder-val="{{ false }}">
+            <div style="padding:0 20px 20px">
+              <div style="border:1px solid var(--hairline);border-radius:8px;overflow:hidden">
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="warning" title="{{ skipTitle }}" hint-size="100%,64px">The tool does not repair or guess missing parts. Open Details on a file to see which records and why.</x-import>
+                <div style="padding:12px 16px;border-top:1px solid var(--hairline);background:var(--card)">
+                  <x-import component-from-global-scope="MonicaDesignSystem_775829.Checkbox" id="ack-skip" checked="{{ ackSkip }}" on-change="{{ toggleAckSkip }}" hint-size="100%,24px">{{ skipAckLabel }}</x-import>
+                </div>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ hasReadable }}" hint-placeholder-val="{{ true }}">
+            <div style="border-top:1px solid var(--hairline);padding:24px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px">
+              <div style="min-width:0;display:flex;flex-direction:column;gap:24px">
+                <fieldset style="border:0;margin:0;padding:0;min-width:0">
+                  <legend style="padding:0;margin-bottom:12px;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Output</legend>
+                  <div style="display:flex;flex-direction:column;gap:8px">
+                    <label style="display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:8px;border:1px solid {{ preserveBorder }};background:{{ preserveBg }};cursor:pointer" style-hover="background:var(--hover)">
+                      <input type="radio" name="mode" value="preserve" checked="{{ isPreserve }}" onChange="{{ pickPreserve }}" style="margin:3px 0 0;accent-color:var(--primary);width:16px;height:16px;flex:none">
+                      <span style="display:flex;flex-direction:column;gap:2px;min-width:0">
+                        <span style="font-size:13.5px;font-weight:600;color:var(--ink)">Preserve original versions</span>
+                        <span style="font-size:12.5px;color:var(--muted);line-height:1.45">Each contact stays exactly as it was written. Best fidelity. Some apps do not import a file that mixes versions.</span>
+                        <sc-if value="{{ isPreserve }}" hint-placeholder-val="{{ true }}">
+                          <span style="margin-top:6px;font-size:12.5px;color:var(--ink-soft)">{{ preserveOut }}</span>
+                        </sc-if>
+                      </span>
+                    </label>
+                    <label style="display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:8px;border:1px solid {{ normalizeBorder }};background:{{ normalizeBg }};cursor:pointer" style-hover="background:var(--hover)">
+                      <input type="radio" name="mode" value="normalize" checked="{{ isNormalize }}" onChange="{{ pickNormalize }}" style="margin:3px 0 0;accent-color:var(--primary);width:16px;height:16px;flex:none">
+                      <span style="display:flex;flex-direction:column;gap:2px;min-width:0">
+                        <span style="font-size:13.5px;font-weight:600;color:var(--ink)">Convert to one version</span>
+                        <span style="font-size:12.5px;color:var(--muted);line-height:1.45">Every contact is rewritten in the same vCard version and UTF-8, for apps that need a uniform file.</span>
+                      </span>
+                    </label>
+                  </div>
+                  <sc-if value="{{ isNormalize }}" hint-placeholder-val="{{ false }}">
+                    <div style="margin:12px 0 0 2px">
+                      <p id="ver-label" style="margin:0 0 6px;font-size:12px;font-weight:500;color:var(--ink-soft)">Target version</p>
+                      <div role="radiogroup" aria-labelledby="ver-label" style="display:inline-flex;padding:3px;gap:2px;border-radius:8px;background:var(--hover);border:1px solid var(--hairline)">
+                        <sc-for list="{{ versions }}" as="v" hint-placeholder-count="3">
+                          <button type="button" role="radio" aria-checked="{{ v.on }}" disabled="{{ v.disabled }}" onClick="{{ v.pick }}" style="min-height:32px;min-width:56px;padding:0 14px;border-radius:6px;border:0;font:500 13px var(--font-sans);cursor:{{ v.cursor }};color:{{ v.color }};background:{{ v.bg }};box-shadow:{{ v.shadow }};text-decoration:{{ v.deco }}">{{ v.label }}</button>
+                        </sc-for>
+                      </div>
+                      <p style="margin:6px 0 0;font-size:12.5px;color:var(--muted)">2.1 is not available yet: conversion to it has not been verified. Files already in 2.1 can still be preserved.</p>
+                    </div>
+                  </sc-if>
+                </fieldset>
+
+                <sc-if value="{{ preserveBlocked }}" hint-placeholder-val="{{ false }}">
+                  <div style="display:flex;flex-direction:column;gap:10px">
+                    <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="danger" title="These files cannot be combined as they are" hint-size="100%,72px">{{ encodingBody }}</x-import>
+                    <div><x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ pickNormalize }}" hint-size="170px,32px">Convert to one version</x-import></div>
+                  </div>
+                </sc-if>
+
+                <sc-if value="{{ hasLosses }}" hint-placeholder-val="{{ false }}">
+                  <div style="border:1px solid var(--hairline);border-radius:8px;overflow:hidden">
+                    <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="warning" title="{{ lossTitle }}" hint-size="100%,64px">These properties will not be in your file. Everything else is converted.</x-import>
+                    <div style="max-height:200px;overflow:auto;border-top:1px solid var(--hairline)">
+                      <table style="width:100%;border-collapse:collapse;font-size:12.5px">
+                        <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Properties lost in conversion</caption>
+                        <thead><tr style="text-align:left;background:var(--card)">
+                          <th scope="col" style="padding:6px 12px;font-weight:500;color:var(--muted);border-bottom:1px solid var(--hairline)">File</th>
+                          <th scope="col" style="padding:6px 12px;font-weight:500;color:var(--muted);border-bottom:1px solid var(--hairline)">Record</th>
+                          <th scope="col" style="padding:6px 12px;font-weight:500;color:var(--muted);border-bottom:1px solid var(--hairline)">Property</th>
+                          <th scope="col" style="padding:6px 12px;font-weight:500;color:var(--muted);border-bottom:1px solid var(--hairline)">Why</th>
+                        </tr></thead>
+                        <tbody>
+                          <sc-for list="{{ losses }}" as="l" hint-placeholder-count="3">
+                            <tr>
+                              <td style="padding:6px 12px;border-bottom:1px solid var(--hairline-soft);color:var(--ink-soft);white-space:nowrap">{{ l.file }}</td>
+                              <td style="padding:6px 12px;border-bottom:1px solid var(--hairline-soft);color:var(--ink-soft);font-variant-numeric:tabular-nums">{{ l.rec }}</td>
+                              <td style="padding:6px 12px;border-bottom:1px solid var(--hairline-soft);font-family:var(--font-mono);font-size:12px;color:var(--ink-soft)">{{ l.prop }}</td>
+                              <td style="padding:6px 12px;border-bottom:1px solid var(--hairline-soft);color:var(--body)">{{ l.why }}</td>
+                            </tr>
+                          </sc-for>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div style="padding:12px 16px;border-top:1px solid var(--hairline);background:var(--card);display:flex;flex-direction:column;gap:10px">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Checkbox" id="ack-loss" checked="{{ ackLoss }}" on-change="{{ toggleAckLoss }}" hint-size="100%,24px">I understand these properties will be left out</x-import>
+                      <div><x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="ghost" size="small" on-click="{{ pickPreserve }}" hint-size="190px,32px">Keep original versions instead</x-import></div>
+                    </div>
+                  </div>
+                </sc-if>
+
+                <div>
+                  <label for="out-name" style="display:block;font-size:12px;font-weight:500;color:var(--ink-soft);margin-bottom:4px">File name</label>
+                  <div style="display:flex;align-items:stretch;height:36px;border-radius:6px;border:1px solid {{ fnameBorder }};background:var(--input);overflow:hidden;max-width:420px">
+                    <input id="out-name" type="text" value="{{ fname }}" onInput="{{ onFname }}" aria-invalid="{{ fnameInvalid }}" aria-describedby="out-name-help" spellcheck="false" style="flex:1;min-width:0;border:0;background:transparent;padding:0 10px;color:var(--ink);font:13.5px var(--font-mono);outline:none">
+                    <span aria-hidden="true" style="display:flex;align-items:center;padding:0 10px;border-left:1px solid var(--hairline);background:var(--card);font:13px var(--font-mono);color:var(--muted)">.vcf</span>
+                  </div>
+                  <sc-if value="{{ fnameInvalid }}" hint-placeholder-val="{{ false }}">
+                    <p id="out-name-help" style="margin:6px 0 0;display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--danger)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="info" size="{{ 15 }}" hint-size="15px,15px"></x-import>{{ fnameError }}</p>
+                  </sc-if>
+                  <sc-if value="{{ fnameValid }}" hint-placeholder-val="{{ true }}">
+                    <p id="out-name-help" style="margin:6px 0 0;font-size:12.5px;color:var(--muted)">Saved as {{ outName }}</p>
+                  </sc-if>
+                </div>
+              </div>
+
+              <div style="min-width:0">
+                <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 16px;margin-bottom:10px">
+                  <div>
+                    <h3 style="margin:0;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Preview</h3>
+                    <p aria-live="polite" style="margin:2px 0 0;font-size:13px;color:var(--muted)">{{ previewLabel }}</p>
+                  </div>
+                </div>
+                <label for="preview-search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search the preview</label>
+                <div style="position:relative">
+                  <span aria-hidden="true" style="position:absolute;left:10px;top:10px;color:var(--muted);display:flex"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="search" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>
+                  <input id="preview-search" type="search" value="{{ query }}" onInput="{{ onSearch }}" placeholder="Search name, email, phone or file" aria-describedby="search-help" style="box-sizing:border-box;width:100%;height:36px;padding:0 10px 0 32px;border-radius:6px;border:1px solid var(--hairline-strong);background:var(--input);color:var(--ink);font:13.5px var(--font-sans);outline:none" style-focus="border-color:var(--focus);box-shadow:0 0 0 3px color-mix(in srgb, var(--focus-ring) 20%, transparent)">
+                </div>
+                <p id="search-help" style="margin:6px 0 10px;font-size:12.5px;color:var(--muted)">Search only filters this preview. Every contact is in your file.</p>
+                <ol aria-label="Contacts in export order" style="list-style:none;margin:0;padding:4px;border:1px solid var(--hairline);border-radius:8px;max-height:420px;overflow:auto">
+                  <sc-for list="{{ rows }}" as="r" hint-placeholder-count="8">
+                    <li style="display:flex;align-items:center;gap:10px;padding:6px 8px;min-height:48px;border-radius:6px" style-hover="background:var(--hover)">
+                      <span style="flex:none;width:30px;text-align:right;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums">{{ r.n }}</span>
+                      <span style="flex:none;width:28px;height:28px;display:grid;place-items:center">
+                        <sc-if value="{{ r.named }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="MonicaDesignSystem_775829.AvatarInitials" name="{{ r.name }}" size="{{ 28 }}" hint-size="28px,28px"></x-import></sc-if>
+                        <sc-if value="{{ r.unnamed }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="width:28px;height:28px;border-radius:9999px;border:1px dashed var(--hairline-strong);background:var(--card);display:grid;place-items:center;color:var(--muted)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="profile" size="{{ 15 }}" hint-size="15px,15px"></x-import></span></sc-if>
+                      </span>
+                      <span style="flex:1;min-width:0;display:flex;flex-direction:column">
+                        <span style="font-size:13.5px;font-weight:{{ r.weight }};color:{{ r.nameColor }};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ r.name }}</span>
+                        <span style="font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ r.sub }}</span>
+                      </span>
+                      <span title="{{ r.file }}" style="flex:0 1 auto;max-width:34%;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ r.file }}</span>
+                      <sc-if value="{{ r.warn }}" hint-placeholder-val="{{ false }}">
+                        <span title="{{ r.warnLabel }}" style="flex:none;display:flex;color:var(--warning)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="info" size="{{ 15 }}" hint-size="15px,15px"></x-import><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">{{ r.warnLabel }}</span></span>
+                      </sc-if>
+                    </li>
+                  </sc-for>
+                  <sc-if value="{{ hasMore }}" hint-placeholder-val="{{ false }}">
+                    <li style="padding:6px 4px">
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ showMore }}" hint-size="100%,32px">{{ moreLabel }}</x-import>
+                    </li>
+                  </sc-if>
+                  <sc-if value="{{ noMatches }}" hint-placeholder-val="{{ false }}">
+                    <li style="padding:36px 16px;text-align:center">
+                      <p style="margin:0;font-size:14px;font-weight:600;color:var(--ink)">No contact in the preview matches</p>
+                      <p style="margin:4px 0 14px;font-size:13px;color:var(--muted);text-wrap:pretty">{{ noMatchBody }}</p>
+                      <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" size="small" on-click="{{ clearSearch }}" hint-size="110px,32px">Clear search</x-import>
+                    </li>
+                  </sc-if>
+                </ol>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ showFooter }}" hint-placeholder-val="{{ true }}">
+            <div style="position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px 20px;background:var(--card);border-top:1px solid var(--hairline);border-radius:0 0 8px 8px">
+              <div style="min-width:0;flex:1 1 280px">
+                <p style="margin:0;font-size:13.5px;font-weight:600;color:var(--ink);font-family:var(--font-mono);overflow-wrap:anywhere">{{ outName }}</p>
+                <p id="merge-reason" style="margin:0;font-size:12.5px;color:{{ reasonColor }}">{{ footerMeta }}</p>
+              </div>
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="primary" disabled="{{ cantMerge }}" on-click="{{ merge }}" aria-describedby="merge-reason" hint-size="260px,36px"><span aria-hidden="true" style="display:flex;transform:rotate(90deg)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>{{ mergeLabel }}</x-import>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isMerging }}" hint-placeholder-val="{{ false }}">
+            <div role="status" style="position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px 20px;background:var(--card);border-top:1px solid var(--hairline);border-radius:0 0 8px 8px">
+              <div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:8px">
+                <p style="margin:0;font-size:13.5px;font-weight:600;color:var(--ink)">{{ mergingLabel }}</p>
+                {{ mergeBar }}
+              </div>
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" on-click="{{ cancelMerge }}" hint-size="80px,36px">Cancel</x-import>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isFailed }}" hint-placeholder-val="{{ false }}">
+            <div role="alert" style="border-top:1px solid var(--hairline);background:var(--card);border-radius:0 0 8px 8px;padding:20px;display:flex;flex-direction:column;gap:12px">
+              <x-import component-from-global-scope="MonicaDesignSystem_775829.Notice" tone="danger" title="Your combined file could not be prepared" hint-size="100%,72px">Your browser ran out of memory while building it. Your files and settings are still here. Try again, or remove some files and combine them in smaller groups.</x-import>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="primary" on-click="{{ merge }}" hint-size="100px,36px">Try again</x-import>
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="ghost" on-click="{{ backToReady }}" hint-size="120px,36px">Back to settings</x-import>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
+            <div role="status" style="border-top:1px solid var(--hairline);background:var(--card);border-radius:0 0 8px 8px">
+              <div style="display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px 24px;padding:20px">
+                <div style="display:flex;gap:14px;align-items:flex-start;min-width:0;flex:1 1 360px">
+                  <div aria-hidden="true" style="flex:none;width:36px;height:36px;border-radius:9999px;background:var(--success-tint);border:1px solid var(--success-edge);color:var(--success);display:grid;place-items:center">
+                    <x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="check" size="{{ 18 }}" hint-size="18px,18px"></x-import>
+                  </div>
+                  <div style="min-width:0">
+                    <p style="margin:0;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">{{ doneTitle }}</p>
+                    <p style="margin:2px 0 0;font-size:13px;color:var(--body);overflow-wrap:anywhere">{{ doneMeta }}</p>
+                    <sc-if value="{{ doneHasCaveats }}" hint-placeholder-val="{{ false }}">
+                      <ul style="list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--ink-soft)">
+                        <sc-for list="{{ doneCaveats }}" as="c" hint-placeholder-count="2">
+                          <li style="display:flex;align-items:center;gap:6px"><span style="display:flex;color:var(--warning)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="info" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>{{ c.t }}</li>
+                        </sc-for>
+                      </ul>
+                    </sc-if>
+                  </div>
+                </div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap">
+                  <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="secondary" on-click="{{ downloadAgain }}" hint-size="130px,36px">Download again</x-import>
+                  <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" type="button" variant="ghost" on-click="{{ reset }}" hint-size="96px,36px">Start over</x-import>
+                </div>
+              </div>
+              <div style="margin:0 20px 20px;padding:24px;border-radius:8px;background:var(--canvas);border:1px solid var(--hairline);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px">
+                <div style="display:flex;gap:16px;align-items:flex-start;flex:1 1 380px;min-width:0">
+                  <x-import component-from-global-scope="MonicaDesignSystem_775829.Logo" src="assets/logo.svg" size="{{ 32 }}" hint-size="36px,32px"></x-import>
+                  <div>
+                    <p style="margin:0;font-size:18px;font-weight:600;letter-spacing:-0.02em;color:var(--ink);text-wrap:balance">One address book. One place for all your relationships.</p>
+                    <p style="margin:6px 0 0;font-size:13.5px;color:var(--body);text-wrap:pretty;max-width:520px">Bring your contacts together and keep track of the people who matter with Monica.</p>
+                  </div>
+                </div>
+                <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" variant="secondary" href="#" hint-size="150px,36px">Discover Monica<x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></x-import>
+              </div>
+            </div>
+          </sc-if>
+        </sc-if>
+      </section>
+      <noscript><p style="margin:16px 0 0;font-size:13.5px;color:var(--body)">The merger needs JavaScript to read your files on your device. Everything below explains how it works.</p></noscript>
+    </div>
+
+    <section aria-labelledby="how-title" style="max-width:1088px;margin:0 auto;padding:120px 24px 0">
+      <p style="margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">How it works</p>
+      <h2 id="how-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink);max-width:560px;text-wrap:balance">Several contact files, one address book</h2>
+      <ol style="list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px 32px">
+        <li style="padding-top:16px;border-top:1px solid var(--hairline)">
+          <p style="margin:0 0 4px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums">1</p>
+          <h3 style="margin:0;font-size:16px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)">Add your files</h3>
+          <p style="margin:6px 0 0;font-size:13.5px;color:var(--body);text-wrap:pretty">Exports from an old phone, a new phone, iCloud, Google Contacts or Outlook. Put them in the order you want.</p>
+        </li>
+        <li style="padding-top:16px;border-top:1px solid var(--hairline)">
+          <p style="margin:0 0 4px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums">2</p>
+          <h3 style="margin:0;font-size:16px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)">Choose the output</h3>
+          <p style="margin:6px 0 0;font-size:13.5px;color:var(--body);text-wrap:pretty">Keep each contact as it was written, or convert them all to one vCard version for an app that needs it.</p>
+        </li>
+        <li style="padding-top:16px;border-top:1px solid var(--hairline)">
+          <p style="margin:0 0 4px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums">3</p>
+          <h3 style="margin:0;font-size:16px;font-weight:600;letter-spacing:-0.02em;color:var(--ink)">Download one file</h3>
+          <p style="margin:6px 0 0;font-size:13.5px;color:var(--body);text-wrap:pretty">You are told what could not be included before you download, never after.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="people-title" style="max-width:1088px;margin:0 auto;padding:120px 24px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px 64px;align-items:center">
+      <div>
+        <p style="margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Files, not people</p>
+        <h2 id="people-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink);text-wrap:balance">Combining files is not the same as merging duplicates</h2>
+        <p style="margin:14px 0 0;font-size:15px;color:var(--body);text-wrap:pretty;max-width:460px">If Alice Martin is in both your old phone and your new phone, she appears twice in the combined file. Nothing is matched, removed or blended together, so no detail from one card ends up on another.</p>
+        <p style="margin:12px 0 0;font-size:15px;color:var(--body);text-wrap:pretty;max-width:460px">Most address books can find and merge duplicates after you import the file.</p>
+      </div>
+      <figure aria-label="Two files with the same contact become one file containing both cards" style="margin:0;padding:24px;border-radius:8px;background:var(--card);border:1px solid var(--hairline);display:flex;flex-direction:column;gap:12px">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div style="padding:10px 12px;border-radius:6px;background:var(--canvas);border:1px solid var(--hairline);font-size:12.5px">
+            <p style="margin:0 0 6px;font-weight:600;color:var(--ink)">Old phone.vcf</p>
+            <p style="margin:0;color:var(--ink-soft)">Alice Martin</p><p style="margin:0;color:var(--muted)">Théo Dubois</p>
+          </div>
+          <div style="padding:10px 12px;border-radius:6px;background:var(--canvas);border:1px solid var(--hairline);font-size:12.5px">
+            <p style="margin:0 0 6px;font-weight:600;color:var(--ink)">New phone.vcf</p>
+            <p style="margin:0;color:var(--ink-soft)">Alice Martin</p><p style="margin:0;color:var(--muted)">Noor Haddad</p>
+          </div>
+        </div>
+        <div aria-hidden="true" style="display:flex;justify-content:center;color:var(--muted)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="chevron-down" size="{{ 16 }}" hint-size="16px,16px"></x-import></div>
+        <div style="padding:10px 12px;border-radius:6px;background:var(--canvas);border:1px solid var(--hairline-strong);box-shadow:0 1px 2px rgb(0 0 0 / 0.04);font-size:12.5px">
+          <p style="margin:0 0 6px;font-weight:600;color:var(--ink);font-family:var(--font-mono)">merged-contacts.vcf <span style="font-family:var(--font-sans);font-weight:400;color:var(--muted)">· 4 contacts</span></p>
+          <p style="margin:0;color:var(--ink-soft)">Alice Martin</p><p style="margin:0;color:var(--muted)">Théo Dubois</p><p style="margin:0;color:var(--ink-soft)">Alice Martin</p><p style="margin:0;color:var(--muted)">Noor Haddad</p>
+        </div>
+      </figure>
+    </section>
+
+    <section aria-labelledby="formats-title" style="max-width:1088px;margin:0 auto;padding:120px 24px 0">
+      <p style="margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Versions</p>
+      <h2 id="formats-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink);max-width:560px;text-wrap:balance">Keep each version, or make them all the same</h2>
+      <div style="margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px 40px">
+        <div>
+          <h3 style="margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Preserve original versions</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--body);text-wrap:pretty">The default. Each card is copied as it was written, with its photos and custom properties. The result can mix versions, which some apps do not accept.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 8px;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Convert to one version</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--body);text-wrap:pretty">Every card is rewritten as vCard 3.0 or 4.0. Anything the chosen version cannot hold is listed, and you confirm before downloading.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 12px;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Versions you can add</h3>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:13.5px;color:var(--body)">
+            <li style="display:flex;gap:10px"><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--ink);min-width:28px">2.1</span>Older phones and Outlook</li>
+            <li style="display:flex;gap:10px"><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--ink);min-width:28px">3.0</span>Apple Contacts, iCloud, Google</li>
+            <li style="display:flex;gap:10px"><span style="font-family:var(--font-mono);font-size:12.5px;color:var(--ink);min-width:28px">4.0</span>CardDAV servers and newer apps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="privacy-title" style="margin-top:120px;background:var(--card);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)">
+      <div style="max-width:1088px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 64px;align-items:start">
+        <div>
+          <div aria-hidden="true" style="width:44px;height:44px;border-radius:8px;background:var(--canvas);border:1px solid var(--hairline);display:grid;place-items:center;color:var(--ink);margin-bottom:20px;box-shadow:0 1px 2px rgb(0 0 0 / 0.04)">
+            <x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="lock" size="{{ 20 }}" hint-size="20px,20px"></x-import>
+          </div>
+          <h2 id="privacy-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink);text-wrap:balance">Your contacts never leave your device.</h2>
+          <p style="margin:14px 0 0;font-size:15px;color:var(--body);text-wrap:pretty;max-width:440px">Several address books together hold a lot of other people’s details. The merger reads and combines your files inside your browser, so none of it is sent anywhere.</p>
+        </div>
+        <dl style="margin:0;display:flex;flex-direction:column">
+          <div style="padding:0 0 20px;border-bottom:1px solid var(--hairline)">
+            <dt style="font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Combined in your browser</dt>
+            <dd style="margin:4px 0 0;font-size:13.5px;color:var(--body)">Your files are not uploaded to Monica or to anyone else. Photos stored as web links are never fetched.</dd>
+          </div>
+          <div style="padding:20px 0;border-bottom:1px solid var(--hairline)">
+            <dt style="font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">Nothing is kept</dt>
+            <dd style="margin:4px 0 0;font-size:13.5px;color:var(--body)">Contacts are held in the page while you work and cleared when you start over or close the tab. Removing a file here does not delete it from your device.</dd>
+          </div>
+          <div style="padding:20px 0 0">
+            <dt style="font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">No account</dt>
+            <dd style="margin:4px 0 0;font-size:13.5px;color:var(--body)">The merger is free. You never need to give an email address to download your file.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section aria-labelledby="tools-title" style="max-width:1088px;margin:0 auto;padding:112px 24px 0">
+      <p style="margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">More free tools</p>
+      <h2 id="tools-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink)">What to do with the result</h2>
+      <p style="margin:12px 0 0;font-size:14px;color:var(--body);max-width:600px;text-wrap:pretty">Nothing is passed between tools, so you choose your file again there. That keeps your contacts out of links and browser storage.</p>
+      <div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px">
+        <a href="vCard Viewer.dc.html" style="display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:8px;border:1px solid var(--hairline);background:var(--canvas);text-decoration:none;color:inherit;box-shadow:0 1px 2px rgb(0 0 0 / 0.04)" style-hover="background:var(--hover)">
+          <span aria-hidden="true" style="flex:none;width:36px;height:36px;border-radius:6px;background:var(--card);border:1px solid var(--hairline);display:grid;place-items:center;color:var(--ink-soft)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="search" size="{{ 16 }}" hint-size="16px,16px"></x-import></span>
+          <span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">vCard Viewer</span><span style="display:block;margin-top:2px;font-size:13.5px;color:var(--body)">Read every contact and field in a VCF file without importing it.</span></span>
+          <span aria-hidden="true" style="flex:none;color:var(--muted);display:flex;padding-top:2px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>
+        </a>
+        <a href="vCard to CSV.dc.html" style="display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:8px;border:1px solid var(--hairline);background:var(--canvas);text-decoration:none;color:inherit;box-shadow:0 1px 2px rgb(0 0 0 / 0.04)" style-hover="background:var(--hover)">
+          <span aria-hidden="true" style="flex:none;width:36px;height:36px;border-radius:6px;background:var(--card);border:1px solid var(--hairline);display:grid;place-items:center;color:var(--ink-soft)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="layers" size="{{ 16 }}" hint-size="16px,16px"></x-import></span>
+          <span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">vCard to CSV</span><span style="display:block;margin-top:2px;font-size:13.5px;color:var(--body)">Turn your combined file into a spreadsheet for Excel, Google Contacts or Outlook.</span></span>
+          <span aria-hidden="true" style="flex:none;color:var(--muted);display:flex;padding-top:2px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>
+        </a>
+        <a href="#" style="display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:8px;border:1px solid var(--hairline);background:var(--canvas);text-decoration:none;color:inherit;box-shadow:0 1px 2px rgb(0 0 0 / 0.04)" style-hover="background:var(--hover)">
+          <span aria-hidden="true" style="flex:none;width:36px;height:36px;border-radius:6px;background:var(--card);border:1px solid var(--hairline);display:grid;place-items:center;color:var(--ink-soft)"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="file" size="{{ 16 }}" hint-size="16px,16px"></x-import></span>
+          <span style="flex:1;min-width:0"><span style="display:block;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">CSV to vCard</span><span style="display:block;margin-top:2px;font-size:13.5px;color:var(--body)">Turn a spreadsheet of contacts into a VCF file your phone can import.</span></span>
+          <span aria-hidden="true" style="flex:none;color:var(--muted);display:flex;padding-top:2px"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></span>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-title" style="max-width:1088px;margin:0 auto;padding:112px 24px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 64px;align-items:start">
+      <div style="position:sticky;top:88px">
+        <p style="margin:0 0 10px;font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">FAQ</p>
+        <h2 id="faq-title" style="margin:0;font-size:30px;line-height:1.15;font-weight:600;letter-spacing:-0.03em;color:var(--ink)">Questions people ask</h2>
+      </div>
+      <div style="grid-column:span 2;min-width:0;border-top:1px solid var(--hairline)">
+        <sc-for list="{{ faqs }}" as="q" hint-placeholder-count="7">
+          <details style="border-bottom:1px solid var(--hairline)">
+            <summary style="list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:12px 0;cursor:pointer;font-size:15px;font-weight:600;letter-spacing:-0.01em;color:var(--ink)">{{ q.q }}<span aria-hidden="true" style="flex:none;color:var(--muted);display:flex"><x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="plus" size="{{ 16 }}" hint-size="16px,16px"></x-import></span></summary>
+            <p style="margin:0;padding:0 40px 20px 0;font-size:14px;line-height:1.65;color:var(--body);text-wrap:pretty">{{ q.a }}</p>
+          </details>
+        </sc-for>
+      </div>
+    </section>
+
+    <section aria-labelledby="cta-title" style="max-width:1088px;margin:0 auto;padding:96px 24px 0">
+      <div style="padding:28px;border-radius:8px;border:1px solid var(--hairline);background:var(--card);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px">
+        <div style="display:flex;gap:16px;align-items:flex-start;flex:1 1 420px;min-width:0">
+          <x-import component-from-global-scope="MonicaDesignSystem_775829.Logo" src="assets/logo.svg" size="{{ 32 }}" hint-size="36px,32px"></x-import>
+          <div>
+            <h2 id="cta-title" style="margin:0;font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-0.02em;color:var(--ink);text-wrap:balance">One address book. One place for all your relationships.</h2>
+            <p style="margin:6px 0 0;font-size:14px;color:var(--body);text-wrap:pretty;max-width:540px">Bring your contacts together and keep track of the people who matter with Monica.</p>
+          </div>
+        </div>
+        <x-import component-from-global-scope="MonicaDesignSystem_775829.Button" variant="secondary" href="#" hint-size="150px,36px">Discover Monica<x-import component-from-global-scope="MonicaDesignSystem_775829.Icon" name="arrow-right" size="{{ 15 }}" hint-size="15px,15px"></x-import></x-import>
+      </div>
+    </section>
+  </main>
+
+  <footer style="margin-top:120px;border-top:1px solid var(--hairline)">
+    <div style="max-width:1088px;margin:0 auto;padding:48px 24px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:32px">
+      <div style="grid-column:span 2;max-width:320px">
+        <div style="display:flex;align-items:center;gap:10px;color:var(--ink)">
+          <x-import component-from-global-scope="MonicaDesignSystem_775829.Logo" src="assets/logo.svg" size="{{ 24 }}" hint-size="28px,24px"></x-import>
+          <span style="font-weight:600;font-size:15px">Monica</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:13px;color:var(--muted)">An open source personal CRM. Remember what matters about the people in your life.</p>
+      </div>
+      <div>
+        <p style="margin:0 0 10px;font-size:12px;font-weight:500;color:var(--ink-soft)">Product</p>
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13px"><li><a href="#" style="color:var(--muted)">Features</a></li><li><a href="#" style="color:var(--muted)">Pricing</a></li><li><a href="#" style="color:var(--muted)">Changelog</a></li></ul>
+      </div>
+      <div>
+        <p style="margin:0 0 10px;font-size:12px;font-weight:500;color:var(--ink-soft)">Free tools</p>
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13px"><li><a href="vCard to CSV.dc.html" style="color:var(--muted)">vCard to CSV</a></li><li><a href="#" style="color:var(--muted)">CSV to vCard</a></li><li><a href="vCard Viewer.dc.html" style="color:var(--muted)">vCard Viewer</a></li><li><a href="#" style="color:var(--muted)">vCard Merger</a></li></ul>
+      </div>
+      <div>
+        <p style="margin:0 0 10px;font-size:12px;font-weight:500;color:var(--ink-soft)">Company</p>
+        <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13px"><li><a href="#" style="color:var(--muted)">Blog</a></li><li><a href="#" style="color:var(--muted)">Privacy</a></li><li><a href="#" style="color:var(--muted)">Terms</a></li></ul>
+      </div>
+    </div>
+    <div style="max-width:1088px;margin:0 auto;padding:16px 24px 32px;font-size:12.5px;color:var(--muted)">© 2026 Monica</div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;light&quot;,&quot;dark&quot;],&quot;default&quot;:&quot;light&quot;,&quot;tsType&quot;:&quot;'light' | 'dark'&quot;},&quot;demoState&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;live&quot;,&quot;empty&quot;,&quot;dragover&quot;,&quot;parsing&quot;,&quot;canceled&quot;,&quot;one-file&quot;,&quot;ready&quot;,&quot;repeated&quot;,&quot;invalid&quot;,&quot;malformed&quot;,&quot;acknowledged&quot;,&quot;encoding&quot;,&quot;convert-warnings&quot;,&quot;preview-empty&quot;,&quot;invalid-filename&quot;,&quot;merging&quot;,&quot;success&quot;,&quot;success-warnings&quot;,&quot;failed&quot;],&quot;default&quot;:&quot;live&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Merger state&quot;},&quot;showIllustration&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  static FAQS = [
+    ['Is it free?', 'Yes. There is no account to create and nothing behind a sign-up. You can combine up to 50 files, 50 MB in total.'],
+    ['Are my contacts uploaded?', 'No. Your files are read and combined in your browser. Nothing is sent to Monica or anywhere else, and nothing is stored after you start over or close the page.'],
+    ['Does merging remove duplicates?', 'No. If the same person is in two files, they appear twice in the result. This tool combines files, not people, so no detail from one card is ever moved onto another.'],
+    ['Can I combine different vCard versions?', 'Yes. By default each contact keeps its original version, so the result can mix 2.1, 3.0 and 4.0. Some apps do not accept a mixed file; in that case choose Convert to one version.'],
+    ['Can I keep photos and custom properties?', 'When you preserve original versions, embedded photos and custom properties are copied as they are. When you convert, anything the chosen version cannot hold is listed before you download. Photos stored as web links stay links and are never fetched.'],
+    ['Why might a record be skipped?', 'A record with no end marker or no version line is incomplete, and the tool does not guess how to repair it. You see how many records are affected and choose whether to continue with the rest.'],
+    ['Can I convert the combined file to CSV?', 'Yes. Open the combined file in the vCard to CSV converter.']
+  ];
+  static F = ['Alice','Théo','Lucie','Jordan','Amara','Kenji','Sofia','Mateo','Noor','Ingrid','Ravi','Zoé','Oluwaseun','Mei','Lukas','Camille','Hana','Diego','Elif','Tomás','Aisha','Pierre','Yuki','Nadia','Sam','Léa','Omar','Freya','Jonas','Inès','Malik','Clara','Arjun'];
+  static L = ['Martin','Nakamura','Okafor','García','Dubois','Lindqvist','Haddad','Kowalski','Moreau','Patel','Rossi','Bernard','Silva','Novak','Fischer','Laurent','Chen','Mensah','Andersen','Costa','Ibrahim','Leroy','Tanaka','Weber'];
+  static CO = ['Northwind Studio','Atelier Lune','Harbor & Pine','Kettle Labs','Bluefield Health','Cedar Books','Open Orchard'];
+  static LOSS = {
+    '3.0': { ANNIVERSARY: 'vCard 3.0 has no anniversary property', GENDER: 'vCard 3.0 has no gender property', KIND: 'vCard 3.0 cannot mark a card as a group or organisation' },
+    '4.0': { LABEL: 'Address labels were removed in vCard 4.0', AGENT: 'vCard 4.0 has no agent property', MAILER: 'vCard 4.0 has no mailer property' }
+  };
+
+  state = this.base({ dark: (this.props.theme ?? 'light') === 'dark' });
+  inputRef = React.createRef();
+
+  base(extra) { return { phase: 'empty', drag: false, files: [], mode: 'preserve', version: '3.0', fname: 'merged-contacts', ackSkip: false, ackLoss: false, open: {}, query: '', shown: 20, confirmClear: false, dragId: null, overId: null, notice: null, done: null, live: '', progressLabel: '', ...extra }; }
+
+  componentDidMount() { const d = this.props.demoState ?? 'live'; if (d !== 'live') this.applyDemo(d); }
+  componentDidUpdate(prev) {
+    if (prev.demoState !== this.props.demoState) this.applyDemo(this.props.demoState ?? 'live');
+    if (prev.theme !== this.props.theme) this.setState({ dark: this.props.theme === 'dark' });
+  }
+  componentWillUnmount() { clearTimeout(this.mergeT); }
+
+  // ---------- sample data (visual mock only) ----------
+  mkFile(name, n, seed, version, o = {}) {
+    let s = seed; const r = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+    const { F, L, CO } = Component;
+    const slug = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
+    const id = 's' + seed + name.length + (o.dupTag || '');
+    const records = [], warnings = [], malformed = (o.malformed || []).map(([rec, reason]) => ({ rec, reason }));
+    let ord = 0;
+    for (let i = 0; i < n; i++) {
+      ord++; while (malformed.some(m => m.rec === ord)) ord++;
+      const g = F[(i * 7 + seed) % F.length], fam = L[(i * 3 + seed * 5 + Math.floor(i / F.length)) % L.length];
+      const v = (o.v4 || []).includes(i + 1) ? '4.0' : version;
+      const email = r() < 0.72 ? slug(g) + '.' + slug(fam) + '@example.com' : '';
+      const tel = r() < 0.6 ? '514-555-01' + (10 + Math.floor(r() * 89)) : '';
+      const org = r() < 0.35 ? CO[Math.floor(r() * CO.length)] : '';
+      const unnamed = (o.noName || []).includes(i + 1);
+      const lines = ['BEGIN:VCARD', 'VERSION:' + v];
+      if (!unnamed) lines.push('N:' + fam + ';' + g + ';;;', 'FN:' + g + ' ' + fam);
+      if (email) lines.push('EMAIL;TYPE=HOME:' + email);
+      if (tel) lines.push((v === '2.1' ? 'TEL;CELL:' : 'TEL;TYPE=CELL:') + tel);
+      if (org) lines.push('ORG:' + org);
+      const props = [];
+      let warn = '';
+      if (v === '4.0') { lines.push('ANNIVERSARY:20150612', 'GENDER:F'); props.push('ANNIVERSARY', 'GENDER'); }
+      if ((o.label || []).includes(i + 1)) { lines.push('LABEL;HOME:12 Rue des Lilas=0D=0ALyon'); props.push('LABEL'); }
+      if ((o.photoUrl || []).includes(i + 1)) { lines.push('PHOTO;VALUE=uri:https://example.com/p/' + i + '.jpg'); warn = 'Photo is a web link. It is kept as a link and never fetched.'; }
+      if (unnamed) warn = 'No name. Shown as Unnamed contact here; the record is kept as it is.';
+      if (warn) warnings.push({ rec: ord, msg: warn });
+      lines.push('END:VCARD');
+      records.push({ id: id + '-' + ord, ord, version: v, name: unnamed ? '' : g + ' ' + fam, sub: email || tel || org || '', warn, lines, props });
+    }
+    const versions = [...new Set(records.map(x => x.version))].sort();
+    return { id, name, size: o.size || records.reduce((a, x) => a + x.lines.join('\r\n').length + 2, 0), versions, records, malformed, warnings, failed: false, encoding: o.encoding || 'UTF-8' };
+  }
+  samples(enc) {
+    return [
+      this.mkFile('iPhone 2019.vcf', 241, 3, '3.0', { photoUrl: [17, 102], size: 2516582 }),
+      this.mkFile('Google Contacts.vcf', 236, 9, '3.0', { v4: [5, 40, 88, 130, 177, 201] }),
+      this.mkFile('Work Outlook.vcf', 14, 21, '2.1', { noName: [6, 11], label: [2, 3, 8], encoding: enc || 'UTF-8', malformed: [[4, 'No END:VCARD line, so the record is incomplete'], [9, 'No VERSION line']] })
+    ];
+  }
+  applyDemo(d) {
+    clearTimeout(this.mergeT);
+    const keep = { dark: this.state.dark };
+    const [a, b, c] = this.samples();
+    const clean = [a, b];
+    const done = (files, ack) => ({ files, ackSkip: !!ack, phase: 'done', done: this.summary(files, 'preserve', '3.0', ack) });
+    const map = {
+      live: {}, empty: {}, dragover: { drag: true },
+      parsing: { phase: 'parsing', progressLabel: 'Reading file 2 of 3 · Google Contacts.vcf' },
+      'one-file': { phase: 'ready', files: [a] },
+      ready: { phase: 'ready', files: clean },
+      repeated: { phase: 'ready', files: [a, b, this.mkFile('iPhone 2019.vcf', 241, 3, '3.0', { photoUrl: [17, 102], size: 2516582, dupTag: 'x' })] },
+      canceled: { phase: 'ready', files: [a], notice: { tone: 'neutral', title: 'Reading was canceled', body: 'Files added before are still here. Add the others again when you are ready.' } },
+      invalid: { phase: 'ready', files: [a, b, { id: 'zip', name: 'contacts-backup.zip', size: 812345, versions: [], records: [], malformed: [], warnings: [], failed: true, failReason: 'This file does not contain any vCard records. Unzip it first, then add the .vcf files inside.', encoding: '—' }] },
+      malformed: { phase: 'ready', files: [a, b, c], open: { [c.id]: true } },
+      acknowledged: { phase: 'ready', files: [a, b, c], ackSkip: true },
+      encoding: { phase: 'ready', files: this.samples('Windows-1252') },
+      'convert-warnings': { phase: 'ready', files: [a, b, c], ackSkip: true, mode: 'normalize', version: '3.0' },
+      'preview-empty': { phase: 'ready', files: clean, query: 'Quentin' },
+      'invalid-filename': { phase: 'ready', files: clean, fname: 'con' },
+      merging: { phase: 'merging', files: clean },
+      success: done(clean),
+      'success-warnings': done([a, b, c], true),
+      failed: { phase: 'failed', files: clean }
+    };
+    this.setState(this.base({ ...keep, ...(map[d] || {}) }));
+  }
+
+  // ---------- parsing real files ----------
+  parse(text, file) {
+    const id = 'f' + (this.seq = (this.seq || 0) + 1);
+    text = text.replace(/^\uFEFF/, '');
+    const raw = text.split(/\r\n|\r|\n/);
+    const records = [], malformed = [], warnings = [], encs = new Set();
+    let cur = null, ord = 0;
+    const close = complete => {
+      ord++; const lines = cur; cur = null;
+      if (!complete) return malformed.push({ rec: ord, reason: 'No END:VCARD line, so the record is incomplete' });
+      const un = []; lines.forEach(l => { if (/^[ \t]/.test(l) && un.length) un[un.length - 1] += l.slice(1); else un.push(l); });
+      const props = {}; const names = [];
+      un.forEach(l => { const m = l.match(/^([^:;]+)([^:]*):(.*)$/); if (!m) return; let n = m[1].toUpperCase(); if (n.includes('.')) n = n.split('.').pop(); names.push(n); if (!props[n]) props[n] = { params: m[2], value: m[3] }; const cs = m[2].match(/CHARSET=([^;:]+)/i); if (cs) encs.add(cs[1].toUpperCase()); });
+      if (!props.VERSION) return malformed.push({ rec: ord, reason: 'No VERSION line' });
+      const v = props.VERSION.value.trim();
+      const nm = props.FN ? props.FN.value.replace(/\\([,;\\])/g, '$1').trim() : props.N ? props.N.value.split(';').slice(0, 2).reverse().join(' ').trim() : '';
+      let warn = '';
+      if (props.PHOTO && /https?:/i.test(props.PHOTO.value)) warn = 'Photo is a web link. It is kept as a link and never fetched.';
+      if (!nm) warn = 'No name. Shown as Unnamed contact here; the record is kept as it is.';
+      if (warn) warnings.push({ rec: ord, msg: warn });
+      records.push({ id: id + '-' + ord, ord, version: v, name: nm, sub: (props.EMAIL || props.TEL || props.ORG || { value: '' }).value.replace(/^tel:/i, '').replace(/;/g, ' ').trim(), warn, lines, props: names });
+    };
+    raw.forEach(l => { if (/^BEGIN:VCARD\s*$/i.test(l)) { if (cur) close(false); cur = [l]; return; } if (!cur) return; cur.push(l); if (/^END:VCARD\s*$/i.test(l)) close(true); });
+    if (cur) close(false);
+    const enc = encs.size ? [...encs].join(', ') : 'UTF-8';
+    if (!records.length && !malformed.length) return { id, name: file.name, size: file.size, versions: [], records, malformed, warnings, failed: true, failReason: text.trim() ? 'This file does not contain any vCard records.' : 'This file is empty.', encoding: '—' };
+    return { id, name: file.name, size: file.size, versions: [...new Set(records.map(r => r.version))].sort(), records, malformed, warnings, failed: false, encoding: enc };
+  }
+  async addFiles(list) {
+    const room = Math.max(0, 50 - this.state.files.length);
+    const all = Array.from(list || []), incoming = all.slice(0, room);
+    if (!incoming.length) return this.setState({ drag: false, notice: all.length ? { tone: 'warning', title: 'You have reached 50 files', body: 'Remove a file before adding another.' } : null });
+    const prev = this.state.phase === 'empty' ? 'empty' : 'ready';
+    const token = (this.token = (this.token || 0) + 1);
+    this.setState({ phase: 'parsing', drag: false, notice: null, progressLabel: 'Reading file 1 of ' + incoming.length + ' · ' + incoming[0].name });
+    const added = [];
+    for (let k = 0; k < incoming.length; k++) {
+      const f = incoming[k];
+      this.setState({ progressLabel: 'Reading file ' + (k + 1) + ' of ' + incoming.length + ' · ' + f.name });
+      const text = await f.text().catch(() => '');
+      if (token !== this.token) return;
+      added.push(this.parse(text, f));
+    }
+    await new Promise(r => setTimeout(r, 350));
+    if (token !== this.token) return;
+    this.changed({ phase: 'ready', files: [...this.state.files, ...added], notice: all.length > room ? { tone: 'warning', title: 'Only the first 50 files were added', body: (all.length - room) + ' files were not added.' } : null, live: added.length + (added.length === 1 ? ' file added' : ' files added') });
+    this.prevPhase = prev;
+  }
+  cancelParse = () => { this.token = (this.token || 0) + 1; this.setState(s => s.files.length ? { phase: 'ready', notice: { tone: 'neutral', title: 'Reading was canceled', body: 'Files added before are still here. Add the others again when you are ready.' }, live: 'Reading canceled' } : { phase: 'empty', live: 'Reading canceled' }); };
+
+  // revision change: invalidate acks and stale output
+  changed(patch) { clearTimeout(this.mergeT); this.setState(s => ({ ackSkip: false, ackLoss: false, confirmClear: false, ...patch, phase: patch.phase || (['done', 'failed', 'merging'].includes(s.phase) ? 'ready' : s.phase), done: null })); }
+  move(i, dir) { const f = [...this.state.files], j = i + dir; if (j < 0 || j >= f.length) return; [f[i], f[j]] = [f[j], f[i]]; this.changed({ files: f, live: f[j].name + ' moved to position ' + (j + 1) }); }
+  moveTo(fromId, toId) { const f = [...this.state.files], a = f.findIndex(x => x.id === fromId), b = f.findIndex(x => x.id === toId); if (a < 0 || b < 0 || a === b) return; const [it] = f.splice(a, 1); f.splice(b, 0, it); this.changed({ files: f, dragId: null, overId: null, live: it.name + ' moved to position ' + (b + 1) }); }
+  remove(id) { const files = this.state.files.filter(f => f.id !== id); const nm = (this.state.files.find(f => f.id === id) || {}).name; if (!files.length) return this.reset(); this.changed({ files, live: nm + ' removed' }); }
+  reset = () => { this.token = (this.token || 0) + 1; clearTimeout(this.mergeT); this.setState(s => this.base({ dark: s.dark, live: 'All files cleared' })); };
+
+  // ---------- planning ----------
+  fnameCheck(raw) {
+    let b = (raw || '').trim().replace(/\.vcf$/i, '').trim();
+    if (!b) return { err: 'Enter a file name.' };
+    if (/[\/\\]/.test(b) || b.includes('..')) return { err: 'A file name cannot contain / or \\ or ..' };
+    if (/[\x00-\x1f\x7f<>:"|?*]/.test(b)) return { err: 'Remove characters a file name cannot hold: < > : " | ? *' };
+    if (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i.test(b)) return { err: '“' + b + '” is reserved on Windows. Choose another name.' };
+    if (b.length > 120) return { err: 'Use 120 characters or fewer.' };
+    return { err: '', out: b + '.vcf' };
+  }
+  plan(files, mode, version) {
+    const ok = files.filter(f => !f.failed && f.records.length);
+    const readable = ok.reduce((a, f) => a + f.records.length, 0);
+    const malformed = files.reduce((a, f) => a + f.malformed.length, 0);
+    const warned = files.reduce((a, f) => a + f.warnings.length, 0);
+    const encs = [...new Set(ok.map(f => f.encoding))];
+    const versions = [...new Set(ok.flatMap(f => f.versions))].sort();
+    const losses = [];
+    if (mode === 'normalize') ok.forEach(f => f.records.forEach(r => { if (r.version === version) return; (r.props || []).forEach(p => { const why = (Component.LOSS[version] || {})[p]; if (why) losses.push({ file: f.name, rec: r.ord, prop: p, why, rid: r.id }); }); }));
+    return { ok, readable, malformed, warned, encs, versions, losses, lossContacts: new Set(losses.map(l => l.rid)).size, preserveBlocked: mode === 'preserve' && encs.length > 1 };
+  }
+  build() {
+    const S = this.state, P = this.plan(S.files, S.mode, S.version), lost = Component.LOSS[S.version] || {};
+    const out = [];
+    P.ok.forEach(f => f.records.forEach(r => {
+      let lines = r.lines.filter(l => l.trim() !== '');
+      if (S.mode === 'normalize' && r.version !== S.version) lines = lines.filter(l => { const n = (l.match(/^([^:;]+)/) || [])[1]; return !n || !lost[n.toUpperCase().split('.').pop()]; }).map(l => /^VERSION:/i.test(l) ? 'VERSION:' + S.version : l);
+      out.push(lines.join('\r\n'));
+    }));
+    return out.join('\r\n') + '\r\n';
+  }
+  summary(files, mode, version, ack) {
+    const P = this.plan(files, mode, version);
+    const caveats = [];
+    if (P.malformed) caveats.push({ t: this.plural(P.malformed, 'record') + ' could not be read and ' + (P.malformed === 1 ? 'was' : 'were') + ' left out' });
+    if (P.warned) caveats.push({ t: this.plural(P.warned, 'contact') + ' included with warnings' });
+    if (mode === 'normalize' && P.losses.length) caveats.push({ t: this.plural(P.losses.length, 'property', 'properties') + ' left out in conversion' });
+    const bytes = files.filter(f => !f.failed).reduce((a, f) => a + f.size, 0);
+    return { n: P.readable, size: bytes, modeLabel: mode === 'preserve' ? 'original versions (' + P.versions.join(', ') + ')' : 'vCard ' + version, caveats };
+  }
+  merge = () => {
+    const S = this.state, chk = this.fnameCheck(S.fname);
+    this.setState({ phase: 'merging', live: 'Combining your contacts' });
+    clearTimeout(this.mergeT);
+    this.mergeT = setTimeout(() => {
+      try {
+        const text = this.build();
+        const blob = new Blob([text], { type: 'text/vcard;charset=utf-8' });
+        this.blob = blob; this.trigger(chk.out);
+        const sum = this.summary(S.files, S.mode, S.version); sum.size = blob.size;
+        this.setState({ phase: 'done', done: sum, live: 'Download started' });
+      } catch (e) { this.setState({ phase: 'failed', live: 'Your combined file could not be prepared' }); }
+    }, 900);
+  };
+  trigger(name) { if (!this.blob) return; const url = URL.createObjectURL(this.blob), a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000); }
+
+  bar(label) {
+    return React.createElement('div', { role: 'progressbar', 'aria-label': label, style: { position: 'relative', width: '100%', maxWidth: 360, height: 6, borderRadius: 4, background: 'var(--hover)', overflow: 'hidden' } },
+      React.createElement('div', { className: 'mn-indet', style: { position: 'absolute', top: 0, bottom: 0, width: '35%', borderRadius: 4, background: 'var(--primary)', animation: 'mnIndet 1.2s cubic-bezier(0.22,1,0.36,1) infinite' } }));
+  }
+  fmtSize(b) { return b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB'; }
+  plural(n, s, p) { return n.toLocaleString('en') + ' ' + (n === 1 ? s : (p || s + 's')); }
+
+  renderVals() {
+    const S = this.state;
+    const hasFiles = ['ready', 'merging', 'done', 'failed'].includes(S.phase);
+    const P = this.plan(S.files, S.mode, S.version);
+    const chk = this.fnameCheck(S.fname);
+    const needSkip = P.malformed > 0 && P.readable > 0;
+    const needLoss = S.mode === 'normalize' && P.losses.length > 0;
+    let reason = '';
+    if (P.ok.length < 2) reason = P.ok.length === 1 ? 'Add at least one more file with readable contacts to combine.' : 'Add at least two files with readable contacts.';
+    else if (P.preserveBlocked) reason = 'These files use different encodings. Convert to one version to combine them.';
+    else if (chk.err) reason = 'Fix the file name to continue.';
+    else if (needSkip && !S.ackSkip) reason = 'Confirm that unreadable records can be left out.';
+    else if (needLoss && !S.ackLoss) reason = 'Confirm the properties left out in conversion.';
+    const cant = !!reason;
+    const sel = on => ({ border: on ? 'var(--ink)' : 'var(--hairline)', bg: on ? 'var(--card)' : 'var(--canvas)' });
+
+    // preview rows in export order
+    const all = []; P.ok.forEach(f => f.records.forEach(r => all.push({ r, file: f.name })));
+    const q = S.query.trim().toLowerCase();
+    const idx = all.map((x, i) => ({ ...x, n: i + 1 }));
+    const filtered = q ? idx.filter(x => (x.r.name + ' ' + x.r.sub + ' ' + x.file).toLowerCase().includes(q)) : idx;
+    const slice = filtered.slice(0, S.shown);
+
+    // duplicates by name+size
+    const sig = {};
+    const files = S.files.map((f, i) => {
+      const key = f.name + '|' + f.size, dupOf = sig[key]; if (dupOf === undefined) sig[key] = i;
+      const isDup = dupOf !== undefined;
+      const issues = [
+        ...(f.failed ? [{ tone: 'danger', sev: 'Unreadable', where: 'Whole file', msg: f.failReason }] : []),
+        ...f.malformed.map(m => ({ tone: 'warning', sev: 'Left out', where: 'Record ' + m.rec, msg: m.reason })),
+        ...f.warnings.map(w => ({ tone: 'neutral', sev: 'Warning', where: 'Record ' + w.rec, msg: w.msg }))
+      ];
+      const open = !!S.open[f.id];
+      return {
+        pos: i + 1, name: f.name,
+        meta: f.failed ? this.fmtSize(f.size) : [this.fmtSize(f.size), f.versions.length ? 'vCard ' + f.versions.join(', ') : '', this.plural(f.records.length, 'contact')].filter(Boolean).join(' · '),
+        failed: f.failed, hasMalformed: f.malformed.length > 0, malformedLabel: f.malformed.length + ' left out', hasWarnings: f.warnings.length > 0, warningLabel: this.plural(f.warnings.length, 'warning'),
+        isDup, dupNote: isDup ? 'Same name and size as file ' + (dupOf + 1) + '. Both are kept. Remove one if you added it twice.' : '',
+        open, chevron: open ? 'chevron-down' : 'chevron-right', toggle: () => this.setState(s => ({ open: { ...s.open, [f.id]: !s.open[f.id] } })),
+        details: [{ label: 'Position', value: 'File ' + (i + 1) + ' of ' + S.files.length }, { label: 'Encoding', value: f.encoding }, { label: 'Versions', value: f.versions.length ? f.versions.join(', ') : '—' }, { label: 'Records', value: f.records.length + ' readable · ' + f.malformed.length + ' left out' }],
+        hasIssues: issues.length > 0, issues,
+        isFirst: i === 0, isLast: i === S.files.length - 1, upOpacity: i === 0 ? 0.35 : 1, downOpacity: i === S.files.length - 1 ? 0.35 : 1,
+        up: () => this.move(i, -1), down: () => this.move(i, 1), remove: () => this.remove(f.id),
+        upLabel: 'Move ' + f.name + ' up', downLabel: 'Move ' + f.name + ' down', removeLabel: 'Remove ' + f.name,
+        onDragStart: e => { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', f.id); this.setState({ dragId: f.id }); },
+        onDragOver: e => { if (!S.dragId) return; e.preventDefault(); if (S.overId !== f.id) this.setState({ overId: f.id }); },
+        onDrop: e => { if (!S.dragId) return; e.preventDefault(); e.stopPropagation(); this.moveTo(S.dragId, f.id); },
+        onDragEnd: () => this.setState({ dragId: null, overId: null }),
+        dropLine: S.overId === f.id && S.dragId && S.dragId !== f.id ? 'inset 0 2px 0 var(--ink)' : 'none',
+        opacity: S.dragId === f.id ? 0.5 : 1
+      };
+    });
+
+    const D = S.done;
+    return {
+      themeClass: S.dark ? 'dark' : '', themeIcon: S.dark ? 'sun' : 'moon', themeLabel: S.dark ? 'Use light theme' : 'Use dark theme',
+      toggleTheme: () => this.setState(s => ({ dark: !s.dark })),
+      showIllustration: this.props.showIllustration ?? true,
+      inputRef: this.inputRef,
+      onPick: e => { this.addFiles(e.target.files); e.target.value = ''; },
+      browse: () => this.inputRef.current && this.inputRef.current.click(),
+      onDragOver: e => { if (S.dragId) return; e.preventDefault(); if (!S.drag) this.setState({ drag: true }); },
+      onDragLeave: e => { if (!e.currentTarget.contains(e.relatedTarget)) this.setState({ drag: false }); },
+      onDrop: e => { if (S.dragId) return; e.preventDefault(); e.stopPropagation(); this.addFiles(e.dataTransfer.files); },
+      onListDragOver: e => { if (!S.dragId && e.dataTransfer.types.includes('Files')) e.preventDefault(); },
+      onListDrop: e => { if (!S.dragId && e.dataTransfer.files.length) { e.preventDefault(); this.addFiles(e.dataTransfer.files); } },
+      dropBorder: S.drag ? 'var(--ink)' : 'var(--hairline-strong)', dropBorderStyle: S.drag ? 'solid' : 'dashed', dropBg: S.drag ? 'var(--hover)' : 'var(--canvas)',
+      dropTitle: S.drag ? 'Drop to add your files' : 'Drag and drop your vCard files here',
+      addMoreLabel: S.drag ? 'Drop to add your files' : 'Add more files, or drop them here',
+      loadSample: () => this.changed({ phase: 'ready', files: this.samples(), live: '3 example files added' }),
+      isEmpty: S.phase === 'empty', isParsing: S.phase === 'parsing', hasFiles,
+      progressLabel: S.progressLabel, parseBar: this.bar('Reading your files'), cancelParse: this.cancelParse,
+      liveMessage: S.live,
+      notConfirming: !S.confirmClear, confirmClear: S.confirmClear,
+      askClear: () => this.setState({ confirmClear: true }), keepFiles: () => this.setState({ confirmClear: false }),
+      clearQuestion: 'Remove all ' + this.plural(S.files.length, 'file') + ' from this page?',
+      reset: this.reset,
+      hasNotice: !!S.notice, noticeTone: (S.notice || {}).tone, noticeTitle: (S.notice || {}).title, noticeBody: (S.notice || {}).body,
+      files,
+      metrics: [
+        { label: 'Files', value: S.files.length.toLocaleString('en'), note: P.ok.length < S.files.length ? (S.files.length - P.ok.length) + ' unreadable' : '', color: 'var(--ink)' },
+        { label: 'Readable contacts', value: P.readable.toLocaleString('en'), note: 'all go in your file', color: 'var(--ink)' },
+        { label: 'Cannot be included', value: P.malformed.toLocaleString('en'), note: P.malformed ? 'incomplete records' : '', color: P.malformed ? 'var(--warning)' : 'var(--ink)' },
+        { label: 'With warnings', value: P.warned.toLocaleString('en'), note: P.warned ? 'still included' : '', color: 'var(--ink)' }
+      ],
+      showOneFile: P.ok.length === 1,
+      oneFileTitle: 'Add at least one more file to combine',
+      oneFileBody: 'You can look through ' + (P.ok[0] ? P.ok[0].name : 'this file') + ' in the preview. Combining needs two or more files with readable contacts.',
+      showSkip: needSkip,
+      skipTitle: this.plural(P.malformed, 'record') + ' cannot be included',
+      skipAckLabel: 'Continue with ' + this.plural(P.readable, 'readable contact') + ' and leave out ' + this.plural(P.malformed, 'incomplete record'),
+      ackSkip: S.ackSkip, toggleAckSkip: () => this.setState(s => ({ ackSkip: !s.ackSkip })),
+      hasReadable: P.readable > 0,
+      isPreserve: S.mode === 'preserve', isNormalize: S.mode === 'normalize',
+      pickPreserve: () => S.mode !== 'preserve' && this.changed({ mode: 'preserve', ackSkip: S.ackSkip, live: 'Preserve original versions selected' }),
+      pickNormalize: () => S.mode !== 'normalize' && this.changed({ mode: 'normalize', ackSkip: S.ackSkip, live: 'Convert to vCard ' + S.version + ' selected' }),
+      preserveBorder: sel(S.mode === 'preserve').border, preserveBg: sel(S.mode === 'preserve').bg,
+      normalizeBorder: sel(S.mode === 'normalize').border, normalizeBg: sel(S.mode === 'normalize').bg,
+      preserveOut: P.versions.length > 1 ? 'Your file will mix vCard ' + P.versions.join(', ') + '.' : P.versions.length ? 'Your file will be vCard ' + P.versions[0] + '.' : '',
+      versions: ['2.1', '3.0', '4.0'].map(v => { const dis = v === '2.1', on = S.version === v; return { label: v, on, disabled: dis, pick: () => !dis && !on && this.changed({ version: v, ackSkip: S.ackSkip }), color: dis ? 'var(--muted)' : on ? 'var(--ink)' : 'var(--body)', bg: on ? 'var(--canvas)' : 'transparent', shadow: on ? '0 1px 2px rgb(0 0 0 / 0.06), 0 0 0 1px var(--hairline)' : 'none', cursor: dis ? 'not-allowed' : 'pointer', deco: dis ? 'line-through' : 'none' }; }),
+      preserveBlocked: P.preserveBlocked,
+      encodingBody: 'They use different character encodings (' + P.encs.join(' and ') + '), so their records cannot be placed in one file as they are. Converting to one version rewrites every contact in UTF-8.',
+      hasLosses: needLoss,
+      lossTitle: this.plural(P.lossContacts, 'contact') + ' ' + (P.lossContacts === 1 ? 'has' : 'have') + ' properties vCard ' + S.version + ' cannot hold',
+      losses: P.losses.slice(0, 50),
+      ackLoss: S.ackLoss, toggleAckLoss: () => this.setState(s => ({ ackLoss: !s.ackLoss })),
+      fname: S.fname, onFname: e => this.setState({ fname: e.target.value }),
+      fnameInvalid: !!chk.err, fnameValid: !chk.err, fnameError: chk.err, fnameBorder: chk.err ? 'var(--danger)' : 'var(--hairline-strong)',
+      outName: chk.out || 'merged-contacts.vcf',
+      previewLabel: q ? this.plural(filtered.length, 'contact') + ' match · ' + P.readable.toLocaleString('en') + ' in your file' : 'Showing ' + slice.length + ' of ' + this.plural(P.readable, 'contact') + ', in export order',
+      query: S.query, onSearch: e => this.setState({ query: e.target.value, shown: 20 }), clearSearch: () => this.setState({ query: '', shown: 20 }),
+      noMatches: !!q && filtered.length === 0,
+      noMatchBody: 'Nothing here matches “' + S.query.trim() + '”. Your file still contains all ' + this.plural(P.readable, 'contact') + '.',
+      rows: slice.map(x => ({ n: x.n, name: x.r.name || 'Unnamed contact', named: !!x.r.name, unnamed: !x.r.name, weight: x.r.name ? 600 : 400, nameColor: x.r.name ? 'var(--ink)' : 'var(--muted)', sub: x.r.sub || 'No email or phone', file: x.file, warn: !!x.r.warn, warnLabel: x.r.warn })),
+      hasMore: filtered.length > slice.length, moreLabel: 'Show ' + Math.min(50, filtered.length - slice.length) + ' more', showMore: () => this.setState(s => ({ shown: s.shown + 50 })),
+      showFooter: S.phase === 'ready',
+      footerMeta: reason || this.plural(P.readable, 'contact') + ' · ' + (S.mode === 'preserve' ? 'original versions' : 'vCard ' + S.version + ', UTF-8'),
+      reasonColor: reason ? 'var(--ink-soft)' : 'var(--muted)',
+      cantMerge: cant,
+      mergeLabel: cant || !P.readable ? 'Merge and download' : 'Merge and download ' + this.plural(P.readable, 'contact'),
+      merge: this.merge,
+      isMerging: S.phase === 'merging', mergingLabel: 'Combining ' + this.plural(P.readable, 'contact') + '…', mergeBar: this.bar('Combining your contacts'),
+      cancelMerge: () => { clearTimeout(this.mergeT); this.setState({ phase: 'ready', live: 'Combining canceled' }); },
+      isFailed: S.phase === 'failed', backToReady: () => this.setState({ phase: 'ready' }),
+      isDone: S.phase === 'done',
+      doneTitle: D && D.caveats.length ? 'Your combined file is ready, with notes' : 'Your combined file is ready',
+      doneMeta: D ? 'Download started. ' + (chk.out || 'merged-contacts.vcf') + ' · ' + this.plural(D.n, 'contact') + ' · ' + this.fmtSize(D.size) + ' · ' + D.modeLabel + '.' : '',
+      doneHasCaveats: !!(D && D.caveats.length), doneCaveats: D ? D.caveats : [],
+      downloadAgain: () => { if (!this.blob) this.blob = new Blob([this.build()], { type: 'text/vcard;charset=utf-8' }); this.trigger(chk.out || 'merged-contacts.vcf'); this.setState({ live: 'Download started again' }); },
+      faqs: Component.FAQS.map(([q2, a]) => ({ q: q2, a }))
+    };
+  }
+}
+</script>
+</body>
+</html>
+

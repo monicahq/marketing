@@ -1,6 +1,6 @@
 # Free tools
 
-The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. There are three, sharing one engine: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`), its inverse, the CSV to vCard converter (route key `csvToVcard`, `/en/tools/csv-to-vcard/`), and the vCard viewer (route key `vcardViewer`, `/en/tools/vcard-viewer/`), which reads VCF files without converting anything.
+The free tools on the marketing site, written in TypeScript and bundled by Vite with the site's one script. There are four, sharing one engine: the vCard to CSV converter (route key `vcardToCsv`, `/en/tools/vcard-to-csv/`), its inverse, the CSV to vCard converter (route key `csvToVcard`, `/en/tools/csv-to-vcard/`), the vCard viewer (route key `vcardViewer`, `/en/tools/vcard-viewer/`), which reads VCF files without converting anything, and the vCard merger (route key `vcardMerger`, `/en/tools/vcard-merger/`), which combines several VCF files into one.
 
 ## The vCard to CSV converter
 
@@ -104,4 +104,24 @@ It opens VCF files to read them: a list to search, sort and filter, and each rec
 - **A broken record stays visible.** A card without END:VCARD is listed as unreadable, with its text in Raw vCard; the next card is still read.
 - **The page keeps only the `File` objects and the photos' object URLs**, both dropped when a file is removed or the viewer cleared. The contacts live in the worker, terminated on clear and when the page goes away.
 - The sample is two files, fetched from this site only when the reader asks for it.
+- Known gap: the illustration beside the headline is a reserved empty space until its panda is drawn.
+
+## The vCard merger
+
+It combines several VCF files into one, in the order the reader gives them, keeping every record: duplicates are kept, because it combines files and not people. Its specification, research and tasks are in `specs/011-vcard-merger/`.
+
+| What | Where |
+| :--- | :--- |
+| The files of a session in the reader's order, what each one includes | `contact-engine/merger/session.ts` |
+| What would be written, what blocks it, what a conversion loses | `contact-engine/merger/plan.ts` |
+| The output: byte ranges to preserve, or converted bytes | `contact-engine/merger/build.ts` |
+| One card rewritten as vCard 3.0 or 4.0, line by line, with its losses | `contact-engine/vcard/transcode.ts` |
+| The worker, the page side (`Alpine.data('vcardMerger')`) | `vcard-merger/` |
+| The markup, the copy, the samples | `source/_partials/vcard-merger/`, `vcardMerger` in `lang/`, `source/assets/tools/merger-*.vcf` |
+
+- **Preserving copies the reader's bytes.** The worker answers with byte ranges, and the page builds the file from `File.slice()`, so each record is written exactly as it was read. Only a line break after a record that lacks one, and a UTF-16 byte order mark, are added. Preserving is refused when files beyond ASCII use different encodings, or when an encoding makes a record's byte range uncertain; converting is then the way through.
+- **Converting is line by line**, not through the shared `Contact` model, which would drop photos, groups and custom properties. Whatever the target version cannot hold is listed by file, record and property before the reader agrees to it.
+- **Records are left out, never repaired**: one without END:VCARD, without VERSION, or with a version the tool does not know. The reader agrees to leave them out before merging.
+- **An agreement belongs to one revision.** Adding, removing or moving a file, or changing the output, starts a new revision and clears both ticks. Renaming the file does not.
+- The samples are three files, fetched from this site only when the reader asks for them.
 - Known gap: the illustration beside the headline is a reserved empty space until its panda is drawn.
