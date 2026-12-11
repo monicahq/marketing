@@ -5705,6 +5705,7 @@ return [
         'terms' => "Nutzungsbedingungen",
         'team' => "Team",
         'support' => "Support",
+        'status' => "Status",
         'about' => "Über uns",
 
         'art' => "Eine Wiese an einem See, mit Pandas, die im Gras faulenzen und in den Bäumen dösen",

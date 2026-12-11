@@ -1656,7 +1656,7 @@ return [
         'compareDex' => '2026-11-25',
         'compareFolk' => '2026-11-25',
         'compareMesh' => '2026-11-25',
-        'changes' => '2026-12-10',
+        'changes' => '2026-12-11',
         'signIn' => '2026-11-24',
     ],
 
@@ -1700,6 +1700,8 @@ return [
         'sponsor' => 'https://github.com/sponsors/monicahq',
         'docsGuidelines' => '#',
         'issues' => 'https://github.com/monicahq/monica/issues',
+        // The footer's Status link: the uptime page.
+        'status' => 'https://status.monicahq.com/',
         'skills' => 'https://github.com/monicahq/monica/tree/main/.claude',
     ],
 

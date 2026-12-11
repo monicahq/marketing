@@ -5708,6 +5708,7 @@ return [
         'terms' => "Conditions d’utilisation",
         'team' => "Équipe",
         'support' => "Support",
+        'status' => "Statut",
         'about' => "À propos",
 
         'art' => "Une prairie au bord d’un lac, avec des pandas qui se prélassent dans l’herbe et font la sieste dans les arbres",

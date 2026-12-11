@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-11 03:21', 'summary' => 'Added a Status link to the Company section of the footer, pointing at the page that shows whether Monica is up.', 'pages' => ['all']],
     ['at' => '2026-12-10 15:12', 'summary' => 'Listed the address of Monica’s MCP server and its documentation in /llms.txt, so an assistant reading the file can find the server and connect to it.', 'pages' => []],
     ['at' => '2026-12-10 02:15', 'summary' => 'Added a free vCard merger that combines several VCF files into one in the browser, keeping every contact as written or converting them all to one version, in every language, and linked it from the other tools, the Resources menu and the footer.', 'pages' => ['vcardMerger', 'vcardToCsv', 'csvToVcard', 'vcardViewer', 'all']],
     ['at' => '2026-12-10 01:29', 'summary' => 'Added a free vCard viewer that opens VCF files in the browser to search, filter and read every contact, custom fields included, and save one record exactly as written, in every language, and linked it from the Resources menu, the footer and both converters.', 'pages' => ['vcardViewer', 'vcardToCsv', 'csvToVcard', 'all']],
