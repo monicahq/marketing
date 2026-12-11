@@ -1676,7 +1676,7 @@ return [
         // while both versions of the application run with separate accounts.
         'signIn' => 'https://my.monicahq.com/login',
         'signInClassic' => 'https://app.monicahq.com/login',
-        'getStarted' => 'https://my.monicahq.com/register',
+        'getStarted' => 'https://my.monicahq.com/preview',
         'selfHostingGuide' => 'https://my.monicahq.com/docs/en/run-your-own-instance',
         'docs' => 'https://my.monicahq.com/docs',
         // The guide's first page, which the docs menu's "Getting started" opens.
