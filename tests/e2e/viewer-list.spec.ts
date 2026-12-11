@@ -24,7 +24,7 @@ test('search finds a contact by a folded name or by phone digits', async ({ page
 test('filters in a group widen the list, filters across groups narrow it', async ({ page }) => {
     await open(page);
     await add(page, 'duplicates.vcf', 'lf-only.vcf');
-    await page.getByRole('button', { name: 'Filters', exact: true }).click();
+    await page.locator('button[aria-controls="viewer-filters"]').click();
 
     // duplicates.vcf: Jean Dupont with an email, Jean Dupont with a phone,
     // and three more; lf-only.vcf: two cards, one with an email.
