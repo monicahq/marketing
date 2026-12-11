@@ -5718,6 +5718,7 @@ return [
         'terms' => "Termos",
         'team' => "Equipe",
         'support' => "Suporte",
+        'status' => "Estado",
         'about' => "Sobre nós",
 
         'art' => "Um campo à beira de um lago, com pandas deitados na grama e cochilando nas árvores",

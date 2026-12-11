@@ -5711,6 +5711,7 @@ return [
         'terms' => "Condiciones de uso",
         'team' => "Equipo",
         'support' => "Soporte",
+        'status' => "Estado",
         'about' => "Sobre nosotros",
 
         'art' => "Un prado junto a un lago, con pandas tumbados en la hierba y echando la siesta en los árboles",

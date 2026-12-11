@@ -5698,6 +5698,7 @@ return [
         'terms' => "Voorwaarden",
         'team' => "Team",
         'support' => "Support",
+        'status' => "Status",
         'about' => "Over ons",
 
         'art' => "Een weide aan een meer, met panda's die in het gras liggen te luieren en in de bomen een dutje doen",

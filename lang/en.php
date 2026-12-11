@@ -5736,6 +5736,7 @@ return [
         'terms' => "Terms",
         'team' => "Team",
         'support' => "Support",
+        'status' => "Status",
         'about' => "About",
 
         'art' => "A meadow by a lake, with pandas lounging in the grass and napping in the trees",
