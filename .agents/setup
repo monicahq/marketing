@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Prepares a fresh machine to build the marketing site: PHP 8.4 and Composer (Jigsaw),
+# the PHP and npm dependencies, and a Chrome the social card script can find.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+step() { printf '\n==> %s\n' "$*"; }
+
+step "System packages"
+packages=(php8.4-cli php8.4-mbstring php8.4-xml php8.4-curl php8.4-zip php8.4-intl composer unzip)
+missing=()
+for p in "${packages[@]}"; do
+  dpkg -s "$p" >/dev/null 2>&1 || missing+=("$p")
+done
+if [ "${#missing[@]}" -gt 0 ]; then
+  sudo apt-get update -qq
+  sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends "${missing[@]}"
+fi
+php -v | head -1
+
+step "PHP dependencies (composer.lock)"
+# composer.json declares no require-dev, as in CI.
+composer install --no-dev --no-interaction --prefer-dist --no-progress
+
+step "Node dependencies (package-lock.json)"
+npm ci --no-audit --no-fund
+
+step "Chrome for npm run og"
+# scripts/og/pages.mjs looks on the usual paths. The Chrome for Testing that ships with the machine
+# lives under ~/.agent-browser, so point /usr/bin/google-chrome at it.
+if [ ! -e /usr/bin/google-chrome ] && [ ! -e /usr/bin/chromium ]; then
+  chrome="$(ls -d "$HOME"/.agent-browser/browsers/chrome-*/chrome 2>/dev/null | tail -1 || true)"
+  if [ -n "$chrome" ]; then
+    sudo ln -sf "$chrome" /usr/bin/google-chrome
+  else
+    echo "No Chrome found; npm run og will need CHROME set."
+  fi
+fi

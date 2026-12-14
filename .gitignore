@@ -30,3 +30,6 @@ hot
 /tests/fixtures/csv/generated/
 /tests/fixtures/viewer/generated/
 /tests/fixtures/merger/generated/
+
+# Agent tooling
+/.amp/portals/*
