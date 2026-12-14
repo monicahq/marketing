@@ -1653,10 +1653,10 @@ return [
         'csvToVcard' => '2026-12-09',
         'vcardViewer' => '2026-12-09',
         'vcardMerger' => '2026-12-10',
-        'compareDex' => '2026-11-25',
-        'compareFolk' => '2026-11-25',
-        'compareMesh' => '2026-11-25',
-        'changes' => '2026-12-11',
+        'compareDex' => '2026-12-14',
+        'compareFolk' => '2026-12-14',
+        'compareMesh' => '2026-12-14',
+        'changes' => '2026-12-14',
         'signIn' => '2026-11-24',
     ],
 
@@ -1676,7 +1676,7 @@ return [
         // while both versions of the application run with separate accounts.
         'signIn' => 'https://my.monicahq.com/login',
         'signInClassic' => 'https://app.monicahq.com/login',
-        'getStarted' => 'https://my.monicahq.com/preview',
+        'getStarted' => 'https://my.monicahq.com/register',
         'selfHostingGuide' => 'https://my.monicahq.com/docs/en/run-your-own-instance',
         'docs' => 'https://my.monicahq.com/docs',
         // The guide's first page, which the docs menu's "Getting started" opens.
