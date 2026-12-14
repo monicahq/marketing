@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-14 15:45', 'summary' => 'Published the post announcing that Monica is now open to everyone, with no waiting list, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-14 15:28', 'summary' => 'Pointed the Sign up button and every other button to get started with Monica at the registration form instead of the preview page, and removed the note on the Dex, Folk and Mesh comparisons saying the public signup led to a waitlist.', 'pages' => ['all', 'compareDex', 'compareFolk', 'compareMesh']],
     ['at' => '2026-12-11 17:57', 'summary' => 'Pointed the Sign up button and every other button to get started with Monica at the new preview page instead of the registration form.', 'pages' => ['all']],
     ['at' => '2026-12-11 03:21', 'summary' => 'Added a Status link to the Company section of the footer, pointing at the page that shows whether Monica is up.', 'pages' => ['all']],
