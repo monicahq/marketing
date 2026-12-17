@@ -1,6 +1,6 @@
 # Monica SEO sheets for de
 
-These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -74,7 +74,7 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG title | Monica bauen, Entscheidung für Entscheidung |
 | OG description | Versionshinweise, Produktentscheidungen und gelegentliche Lehren aus dem Alltag eines kleinen Open-Source-Projekts. Geschrieben von den Menschen, die Monica bauen. |
 | OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList, ItemList |
 | Primary keyword | Monica Blog |
 | Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
 | Supporting keywords | No additional target |
@@ -270,6 +270,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /de/blog/documentation-translations/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/documentation-translations/ |
+| Canonical | https://www.monicahq.com/de/blog/documentation-translations/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Die Dokumentation von Monica spricht jetzt mehr als 30 Sprachen — der Monica-Blog |
+| Meta description | Unser Dokumentationsportal mit mehr als 110 Seiten ist dank zweier Mitwirkender jetzt in mehr als 30 Sprachen übersetzt. |
+| H1 | Die Dokumentation von Monica spricht jetzt mehr als 30 Sprachen |
+| OG title | Die Dokumentation von Monica spricht jetzt mehr als 30 Sprachen |
+| OG description | Unser Dokumentationsportal mit mehr als 110 Seiten ist dank zweier Mitwirkender jetzt in mehr als 30 Sprachen übersetzt. |
+| OG image | https://www.monicahq.com/og/blog-documentation-translations-de.jpg?v=2cccf454 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Die Dokumentation von Monica spricht jetzt mehr als 30 Sprachen |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /de/blog/dont-be-smarter-than-me/
 
 | Field | Content |
@@ -285,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-dont-be-smarter-than-me-de.jpg?v=9d96241c (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Seien Sie nicht klüger als ich |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /de/blog/gravatar-for-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/gravatar-for-contacts/ |
+| Canonical | https://www.monicahq.com/de/blog/gravatar-for-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Du kannst jetzt das Gravatar von Kontakten ohne Foto anzeigen — der Monica-Blog |
+| Meta description | Schalte eine einzige Einstellung ein, und eine Person ohne Foto zeigt das Bild, das sie auf gravatar.com gewählt hat, statt ihrer Initialen. Sie ist aus, bis du sie einschaltest, und Gravatar erfährt nie, wer hinsieht. |
+| H1 | Du kannst jetzt das Gravatar von Kontakten ohne Foto anzeigen |
+| OG title | Du kannst jetzt das Gravatar von Kontakten ohne Foto anzeigen |
+| OG description | Schalte eine einzige Einstellung ein, und eine Person ohne Foto zeigt das Bild, das sie auf gravatar.com gewählt hat, statt ihrer Initialen. Sie ist aus, bis du sie einschaltest, und Gravatar erfährt nie, wer hinsieht. |
+| OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-de.jpg?v=405703a4 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Du kannst jetzt das Gravatar von Kontakten ohne Foto anzeigen |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -593,6 +631,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /de/blog/open-to-everyone/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/blog/open-to-everyone/ |
+| Canonical | https://www.monicahq.com/de/blog/open-to-everyone/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica steht jetzt allen offen! — der Monica-Blog |
+| Meta description | Keine Warteliste und keine Einladung mehr nötig. Nach Monaten des Bauens und Testens mit unseren ersten Nutzern kann jetzt jeder ein Monica-Konto erstellen. |
+| H1 | Monica steht jetzt allen offen! |
+| OG title | Monica steht jetzt allen offen! |
+| OG description | Keine Warteliste und keine Einladung mehr nötig. Nach Monaten des Bauens und Testens mit unseren ersten Nutzern kann jetzt jeder ein Monica-Konto erstellen. |
+| OG image | https://www.monicahq.com/og/blog-open-to-everyone-de.jpg?v=ea0bbc5c (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica steht jetzt allen offen! |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /de/blog/our-first-award/
 
 | Field | Content |
@@ -611,101 +668,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
-
-## /de/blog/page/2/
-
-| Field | Content |
-| --- | --- |
-| Slug | /de/blog/page/2/ |
-| Canonical | https://www.monicahq.com/de/blog/page/2/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 6) |
-| Meta description | Seite 2 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 2 von 6) |
-| OG description | Seite 2 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica Blog |
-| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
-
-## /de/blog/page/3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /de/blog/page/3/ |
-| Canonical | https://www.monicahq.com/de/blog/page/3/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 6) |
-| Meta description | Seite 3 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 3 von 6) |
-| OG description | Seite 3 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica Blog |
-| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
-
-## /de/blog/page/4/
-
-| Field | Content |
-| --- | --- |
-| Slug | /de/blog/page/4/ |
-| Canonical | https://www.monicahq.com/de/blog/page/4/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 6) |
-| Meta description | Seite 4 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 4 von 6) |
-| OG description | Seite 4 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica Blog |
-| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
-
-## /de/blog/page/5/
-
-| Field | Content |
-| --- | --- |
-| Slug | /de/blog/page/5/ |
-| Canonical | https://www.monicahq.com/de/blog/page/5/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 6) |
-| Meta description | Seite 5 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 5 von 6) |
-| OG description | Seite 5 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica Blog |
-| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
-
-## /de/blog/page/6/
-
-| Field | Content |
-| --- | --- |
-| Slug | /de/blog/page/6/ |
-| Canonical | https://www.monicahq.com/de/blog/page/6/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 6 von 6) |
-| Meta description | Seite 6 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| H1 | Blog |
-| OG title | Monica-Blog: Versionshinweise und Produktentscheidungen (Seite 6 von 6) |
-| OG description | Seite 6 von 6 im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln. |
-| OG image | https://www.monicahq.com/og/blog-de.jpg?v=0f8535d1 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica Blog |
-| Secondary keywords | Monica Versionshinweise, Monica Produktneuigkeiten |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
 
 ## /de/blog/product-design/
 
@@ -3329,6 +3291,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
 
+## /de/werkzeuge/csv-zu-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/werkzeuge/csv-zu-vcard/ |
+| Canonical | https://www.monicahq.com/de/werkzeuge/csv-zu-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Kostenloser CSV-zu-vCard-Konverter: CSV online in VCF umwandeln |
+| Meta description | Wandeln Sie CSV- und Excel-Kontaktlisten in eine VCF-Datei für iPhone, iCloud, Google Contacts und Outlook um. Kostenlos, ohne Konto, auf Ihrem Gerät. |
+| H1 | Kostenloser CSV-zu-vCard-Konverter |
+| OG title | Kostenloser CSV-zu-vCard-Konverter, auf Ihrem Gerät — Monica |
+| OG description | Machen Sie aus einer Kontakttabelle eine VCF-Datei für Ihr Telefon, iCloud, Google Contacts oder Outlook. Es wird nichts hochgeladen und kein Konto benötigt. |
+| OG image | https://www.monicahq.com/og/csvToVcard-de.jpg?v=889c67b6 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | CSV zu vCard Konverter |
+| Secondary keywords | CSV in VCF umwandeln, Excel in vCard |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
+## /de/werkzeuge/vcard-viewer/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/werkzeuge/vcard-viewer/ |
+| Canonical | https://www.monicahq.com/de/werkzeuge/vcard-viewer/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Kostenloser vCard-Viewer: VCF-Dateien online öffnen |
+| Meta description | Öffnen und lesen Sie VCF- und vCard-Dateien in Ihrem Browser. Durchsuchen und prüfen Sie Kontakte privat, ohne Dateien hochzuladen oder ein Konto anzulegen. |
+| H1 | Kostenloser vCard-Viewer |
+| OG title | Kostenloser vCard-Viewer, auf Ihrem Gerät — Monica |
+| OG description | Öffnen Sie eine VCF-Datei und lesen Sie jeden Kontakt darin, auch benutzerdefinierte Felder. Es wird nichts hochgeladen und kein Konto benötigt. |
+| OG image | https://www.monicahq.com/og/vcardViewer-de.jpg?v=e22e4d54 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard Viewer |
+| Secondary keywords | VCF Datei online öffnen, VCF Datei anzeigen |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
 ## /de/werkzeuge/vcard-zu-csv/
 
 | Field | Content |
@@ -3345,6 +3345,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
 | Primary keyword | vCard zu CSV Konverter |
 | Secondary keywords | VCF in CSV umwandeln, VCF in Excel |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
+
+## /de/werkzeuge/vcard-zusammenfuehren/
+
+| Field | Content |
+| --- | --- |
+| Slug | /de/werkzeuge/vcard-zusammenfuehren/ |
+| Canonical | https://www.monicahq.com/de/werkzeuge/vcard-zusammenfuehren/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Kostenlose vCard-Zusammenführung: mehrere VCF-Dateien online kombinieren |
+| Meta description | Kombinieren Sie mehrere VCF- und vCard-Dateien kostenlos zu einem Adressbuch. Ohne Anmeldung und ohne Upload. Ihre Kontakte bleiben auf Ihrem Gerät. |
+| H1 | Kostenlose vCard-Zusammenführung |
+| OG title | Kostenlose vCard-Zusammenführung, auf Ihrem Gerät — Monica |
+| OG description | Kombinieren Sie mehrere VCF-Dateien zu einem Adressbuch. Jeder Kontakt bleibt erhalten, es wird nichts hochgeladen und kein Konto benötigt. |
+| OG image | https://www.monicahq.com/og/vcardMerger-de.jpg?v=26e3dbe9 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard zusammenführen |
+| Secondary keywords | VCF-Dateien zusammenführen, vCard-Dateien kombinieren |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/de.php; retain the existing H1. |
 

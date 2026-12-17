@@ -45,8 +45,7 @@ $routeFor = function (string $path) use ($routes, $collections): ?string {
         if ($key === 'guides') {
             return 'guide';
         }
-        // `page` is the pagination prefix in `$postSettings` in config.php.
-        return preg_match('~^' . preg_quote($root, '~') . 'page/\d+/$~', $path) ? 'blog' : 'post';
+        return 'post';
     }
     return null;
 };
@@ -126,6 +125,16 @@ foreach ($iterator as $file) {
         $fail('Is indexable but matches no key in `routes` in config.php, nor a blog post or handbook article.');
         $pages[] = $canonical;
         continue;
+    }
+    if ($route === 'blog') {
+        // The index lists every post on one page, so a row missing from it is
+        // a post a reader cannot reach from there.
+        $locale = explode('/', trim($path, '/'))[0];
+        $posts = count(glob(__DIR__ . "/../../source/_posts_{$locale}/*.md") ?: []);
+        $rows = $xpath->query('//li[@data-archive-row]')->length;
+        if ($rows !== $posts) {
+            $fail("The blog index lists {$rows} posts, and {$locale} has {$posts}.");
+        }
     }
     $required = ['Organization', 'WebSite'];
     if ($route === 'post') {

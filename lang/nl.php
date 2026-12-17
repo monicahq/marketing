@@ -58,7 +58,6 @@ return [
             'handbook' => "Handboek",
             'guides' => "Gidsen",
             'contribute' => "Bijdragen",
-            'page' => "Pagina :number",
             'label' => "Kruimelpad",
         ],
 
@@ -319,8 +318,6 @@ return [
             ],
         ],
 
-        'paginated' => ":title (pagina :page van :total)",
-        'paginatedDescription' => "Bekijk pagina :page van :total van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen.",
 
 
         'templates' => [
@@ -5719,7 +5716,6 @@ return [
         'firstPost' => "Dit is het eerste bericht",
         'seeAllPosts' => "Alle berichten bekijken",
         'onThisPage' => "Op deze pagina",
-        'latest' => "Nieuwste berichten",
 
         'readingTime' => ":count min lezen",
 
@@ -5769,11 +5765,16 @@ return [
             ],
         ],
 
-        'showing' => ":from tot :to van :total berichten",
-        'pageOf' => "Pagina :page van :total",
         'rssFeed' => "RSS-feed",
-        'newerPosts' => "Nieuwere berichten",
         'olderPosts' => "Oudere berichten",
+
+        // The blog index's groups and rows. Month names are spelled out for a heading and
+        // abbreviated for a row's date; the order of day, month and year is the language's.
+        'months' => ["Januari", "Februari", "Maart", "April", "Mei", "Juni", "Juli", "Augustus", "September", "Oktober", "November", "December"],
+        'monthsShort' => ["jan.", "feb.", "mrt.", "apr.", "mei", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."],
+        'monthHeading' => ":month :year",
+        'shortDate' => ":day :month",
+        'shortDateYear' => ":day :month :year",
 
         'tryMonica' => [
             'title' => "Probeer Monica",

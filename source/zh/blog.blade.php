@@ -1,8 +1,6 @@
 ---
 locale: zh
 page: blog
-pagination:
-    collection: posts_zh
 ---
 @extends('_layouts.base')
 
