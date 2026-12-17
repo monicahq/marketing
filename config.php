@@ -76,6 +76,42 @@ $imageAttributes = function (string $html): string {
 };
 
 /**
+ * Colours the fenced code blocks of a post's rendered body, at build time.
+ *
+ * Markdown renders a fence as `<pre><code class="language-yaml">` with its
+ * text already escaped. The text is decoded, handed to highlight.php under
+ * the fence's own language, and written back as `<span class="hljs-…">`
+ * pieces, with `hljs` added to the class. The colours of those classes are
+ * design tokens, in prose.css, so they follow dark mode like everything else
+ * and nothing runs in the reader's browser.
+ *
+ * A fence with no language, or one highlight.php does not know (`text`,
+ * `csv`), is left exactly as it was: the library throws, and the block keeps
+ * its plain markup. Only the HTML changes: the Markdown copy of the post is
+ * written from the source file, so it never sees a span.
+ */
+$highlightCode = function (string $html): string {
+    static $highlighter = null;
+
+    return preg_replace_callback(
+        '/<pre><code class="language-([\w+-]+)">(.*?)<\/code><\/pre>/s',
+        function ($match) use (&$highlighter) {
+            $highlighter ??= new \Highlight\Highlighter();
+
+            try {
+                $code = html_entity_decode($match[2], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+                $result = $highlighter->highlight($match[1], $code);
+            } catch (\DomainException) {
+                return $match[0];
+            }
+
+            return "<pre><code class=\"language-{$match[1]} hljs\">{$result->value}</code></pre>";
+        },
+        $html,
+    );
+};
+
+/**
  * Turns every image in a feature post's rendered body into a screenshot the
  * reader can open full screen.
  *
@@ -231,8 +267,8 @@ $postSettings = [
      * See $imageAttributes above for why that is done here rather than
      * written into the Markdown.
      */
-    'bodyHtml' => function ($post) use ($imageAttributes, $screenshotFigures) {
-        $html = $imageAttributes($post->getContent());
+    'bodyHtml' => function ($post) use ($imageAttributes, $screenshotFigures, $highlightCode) {
+        $html = $highlightCode($imageAttributes($post->getContent()));
 
         if (! $post->isFeature()) {
             return $html;

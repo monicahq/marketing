@@ -143,9 +143,8 @@
 /* A fenced code block, which Markdown renders as <pre><code class="language-…">.
    It gets the same border, radius and rhythm as a screenshot, because it is the
    same kind of thing on the page: a rectangle of evidence sitting inside the
-   prose. No highlighting. The language class is the only hook there is, and
-   colouring it would mean a dependency to render one paragraph of every
-   twentieth post.
+   prose. In a post, the colours inside it come from $highlightCode in
+   config.php (see the rules after the next one).
 
    overflow-x is the load-bearing part. A line of PHP is as long as it is, and
    the body column is 68ch, so without this the block widens the page on a
@@ -165,6 +164,74 @@
 .mn-prose pre code {
   white-space: pre;
   line-height: 1.6;
+}
+
+/* Syntax colours, written at build time by highlight.php (`$highlightCode` in
+   config.php) as `hljs-*` classes. Only tokens that change under .dark, so
+   every colour is redrawn by the theme button: the identity colours are left
+   out because they stay the same in both themes and drop under AA on the
+   dark block. Each pair below is at least 4.5:1 on the block's background
+   in light and in dark mode. Keys and names stay in the text colour and go
+   bold, so YAML and PHP read by shape before they read by colour. */
+.mn-prose .hljs-comment,
+.mn-prose .hljs-quote {
+  color: var(--color-text-muted);
+}
+
+.mn-prose .hljs-keyword,
+.mn-prose .hljs-selector-tag,
+.mn-prose .hljs-built_in,
+.mn-prose .hljs-literal,
+.mn-prose .hljs-type {
+  color: var(--color-danger);
+}
+
+.mn-prose .hljs-string,
+.mn-prose .hljs-regexp,
+.mn-prose .hljs-symbol {
+  color: var(--color-success);
+}
+
+.mn-prose .hljs-number,
+.mn-prose .hljs-variable,
+.mn-prose .hljs-template-variable,
+.mn-prose .hljs-meta {
+  color: var(--color-warning);
+}
+
+.mn-prose .hljs-attr,
+.mn-prose .hljs-attribute,
+.mn-prose .hljs-title,
+.mn-prose .hljs-name,
+.mn-prose .hljs-section {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+/* A line of a diff. It keeps its leading - or +, so the change reads without
+   the colour. The code is as wide as its longest line, and each tinted line
+   as wide as the code, so the tint reaches the edge of the block and goes on
+   past it when the block scrolls sideways. */
+.mn-prose pre code.hljs {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+
+.mn-prose .hljs-addition,
+.mn-prose .hljs-deletion {
+  display: inline-block;
+  min-width: 100%;
+}
+
+.mn-prose .hljs-addition {
+  color: var(--color-success);
+  background: var(--color-success-subtle);
+}
+
+.mn-prose .hljs-deletion {
+  color: var(--color-danger);
+  background: var(--color-danger-subtle);
 }
 
 /* A screenshot gets a 1px border and an 8px radius and nothing else: no shadow,
