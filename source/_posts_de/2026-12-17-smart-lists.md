@@ -1,7 +1,7 @@
 ---
 title: 'Du kannst jetzt intelligente Listen anlegen, die Menschen für dich zusammenstellen'
 slug: smart-lists
-date: 2026-12-17 12:00
+date: 2026-12-17
 author: 'Regis Freyd'
 description: 'Beschreibe, wer in eine Liste gehört, etwa Freunde, die du seit drei Monaten nicht gesehen hast, und Monica hält sie auf dem neuesten Stand, wenn sich deine Kontakte ändern. Nie mehr Personen von Hand hinzufügen.'
 category: feature

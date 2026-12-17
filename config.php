@@ -124,8 +124,13 @@ $screenshotFigures = function (string $html, string $label): string {
 $postSettings = [
     'extends' => '_layouts.post',
 
-    /** Newest first, everywhere the collection is read. */
-    'sort' => '-date',
+    /**
+     * Newest first, everywhere the collection is read. Dates are days, so two
+     * posts published the same day would otherwise come out in whatever order
+     * the file system lists them. The file name, which starts with the date and
+     * is read backwards like the date is, makes that order the same everywhere.
+     */
+    'sort' => ['-date', '-filename'],
 
     /**
      * How many posts the feed carries: a reader subscribing today gets the

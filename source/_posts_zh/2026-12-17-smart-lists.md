@@ -1,7 +1,7 @@
 ---
 title: '现在你可以创建智能列表，让 Monica 替你把人聚在一起'
 slug: smart-lists
-date: 2026-12-17 12:00
+date: 2026-12-17
 author: 'Regis Freyd'
 description: '描述哪些人应该出现在列表里，比如三个月没见的朋友，Monica 会随着联系人的变化让列表保持最新。再也不用手动添加人了。'
 category: feature
