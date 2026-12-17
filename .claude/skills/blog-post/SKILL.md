@@ -1,86 +1,23 @@
 ---
 name: blog-post
-description: >
-  Use whenever a blog post is added to the marketing site, of any kind (news,
-  an announcement, a feature post), and whenever a post's title or date
-  changes or a post is removed. Covers what every post needs besides its text:
-  a file in every locale, the social cards, the change log, and checking that
-  the post reached the top of the blog index in every locale. Trigger on new
-  blog post, publish a post, write a post, add an article to the blog, latest
-  posts.
+description: Use whenever a blog post is added to the marketing site (news, an announcement, a feature post), and whenever a post's title or date changes or a post is removed. Covers the file in every locale, the social cards, the change log and the checks. Trigger on new blog post, publish a post, write a post, latest posts.
 ---
 
-# Adding a blog post
+# Blog post
 
-A post about a feature that shipped follows the `feature-post` skill, which
-covers the research, the screenshots and the body. This skill is what every
-post needs whatever it is about, that one included. Work through the steps in
-order.
+A post about a shipped feature also follows `feature-post`.
 
-## 1. Branch
-
-A new branch off an up to date `main`, named `YYYY-MM-DD-<name>`.
-
-## 2. One file per locale
-
-A Markdown file in **every** `source/_posts_<locale>/` (en, fr, de, es, pt,
-nl, zh, ru), with the same file name. Front matter: `title`, `slug`, `date`,
-`author` and `description`, plus `category: feature` and its fields for a
-feature post. The slug, the date and the author are identical in every locale;
-the title, the description and the body are translated (the `translate`
-skill). A post missing from one locale fails the dead link check, because the
-sitemap lists every post in every locale.
-
-`date` decides the post's place everywhere it is listed, so give it the real
-publication date. Two posts on the same day keep the order the collection
-gives them.
-
-## 3. Nothing to register
-
-There is no list of posts to edit. These all read the `posts_<locale>`
-collections when the site is built, so a new post reaches them on its own:
-
-- the blog index and its pages, and the previous and next links on a post;
-- the RSS feed of each locale;
-- the sitemap and `/llms.txt`;
-- the latest posts in the blog's sidebar.
-
-The header links to the blog index as a plain Blog link; the Resources menu
-holds the guides and the comparisons, not the posts.
-
-## 4. Social cards
-
-```bash
-npm run og -- blog-<slug>
-```
-
-Look at the eight JPEGs and commit them. A title too long for the card can be
-shortened for the card alone with `card: {title: …}` in that locale's front
-matter.
-
-## 5. Change log
-
-An entry in `changes.php` (the `site-changes` skill), for example
-`'Published the post about …'` with `'pages' => ['blog']`.
-
-## 6. Check
-
-1. `npm run build` passes.
-2. The post is first on the blog index in every locale:
+1. **Branch** `YYYY-MM-DD-<name>` off an up to date `main`.
+2. **One file per locale**, same name, in every `source/_posts_<locale>/`. Front matter `title`, `slug`, `date` (the real publication date: it orders the post everywhere), `author`, `description`. Slug, date and author identical everywhere; the rest translated (`translate` skill). A locale missing the post fails the dead link check. Nothing to register: index, feeds, sitemap and `/llms.txt` read the collections.
+3. **Cards**: `npm run og -- blog-<slug>`, look at the eight JPEGs, commit them. A title too long for the card: `card: {title: …}` in that locale's front matter.
+4. **Change log** (`site-changes`), `'pages' => ['blog']`.
+5. **Check**: `npm run build` passes, then the post is first on every index:
 
    ```bash
    for l in en fr de es pt nl zh ru; do
-     echo "$l: $(grep -ao "href=\"/$l/blog/[^\"/]*/\"" build_production/$l/blog/index.html \
-       | grep -v '/page/' | head -1)"
+     echo "$l: $(grep -ao "href=\"/$l/blog/[^\"/]*/\"" build_production/$l/blog/index.html | head -1)"
    done
    ```
 
-   The link printed for each locale must be the new post. If it is not, check
-   its `date` in that locale's file.
-3. The post on the blog index, its page in one other language, dark mode and a
-   phone width.
-
-## 7. Commit
-
-Conventional commits, no AI attribution anywhere, for example
-`feat(blog): publish the post about keep in touch`.
+   Otherwise check its `date` in that locale. Look at it in another language, dark mode and a phone width.
+6. **Commit**, for example `feat(blog): publish the post about keep in touch`.
