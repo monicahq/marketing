@@ -1,7 +1,7 @@
 <?php
 
 /**
- * English copy. This file is the canonical shape: `php please check:lang`
+ * English copy. This file is the canonical shape: `php scripts/lang/localize.php --check`
  * compares every other locale against it and fails on a missing key.
  *
  * House voice: sentence case, direct and calm, the reader is "you", Monica

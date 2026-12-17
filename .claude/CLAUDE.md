@@ -96,7 +96,7 @@ All text lives in `lang/<locale>.php`, plain PHP arrays. **Never hard-code a use
 
 Read it with `$page->t('hero.title')`, which takes a dot path and returns strings or arrays. Placeholders are `:colon` style: `$page->t('nav.stars', [':count' => $page->starCount])`.
 
-`lang/en.php` is the canonical shape. A key missing from another locale throws during the build, naming the key and the locale, which is the safety net that replaced TypeScript's compile-time check.
+`lang/en.php` is the canonical shape. A key missing from another locale throws during the build, naming the key and the locale, which is the safety net that replaced TypeScript's compile-time check. Never read a whole `lang/` file (each is about 150k tokens): `scripts/lang/localize.php` lists what a locale is missing and merges translations back (the `translate` skill).
 
 ### URLs
 
