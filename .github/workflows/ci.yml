@@ -177,6 +177,8 @@ jobs:
       contents: read
       # Lets wrangler put the live URL on the commit in GitHub's UI.
       deployments: write
+      # Lets the preview step write the URL into the pull request's description.
+      pull-requests: write
 
     steps:
       - name: Stop unless every test passed
@@ -211,6 +213,7 @@ jobs:
         #
         # Not for a pull request from a fork: it gets no secrets, so the
         # upload could only fail.
+        id: deploy
         if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         uses: cloudflare/wrangler-action@ebbaa1584979971c8614a24965b4405ff95890e0 # v4.0.0
         with:
@@ -218,6 +221,31 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
           command: pages deploy build_production --project-name=marketing --branch=${{ case(github.event_name == 'pull_request', github.head_ref, 'main') }}
+
+      # The preview's address, at the top of the pull request's description, so
+      # nobody has to work out how Cloudflare spelled the branch. The alias is
+      # the one wrangler reports, because Cloudflare shortens and rewrites long
+      # branch names. The block sits between two markers and is replaced on
+      # every push, so the description never collects a stale address and the
+      # rest of it is left as its author wrote it.
+      - name: Put the preview address in the pull request description
+        if: github.event_name == 'pull_request' && steps.deploy.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PULL_REQUEST: ${{ github.event.pull_request.number }}
+          ALIAS_URL: ${{ steps.deploy.outputs.pages-deployment-alias-url }}
+          DEPLOYMENT_URL: ${{ steps.deploy.outputs.deployment-url }}
+        run: |
+          url="${ALIAS_URL:-$DEPLOYMENT_URL}"
+          body="$(gh pr view "$PULL_REQUEST" --repo "$GITHUB_REPOSITORY" --json body --jq .body)"
+          rest="$(printf '%s\n' "$body" | sed '/<!-- preview:start -->/,/<!-- preview:end -->/d')"
+          {
+            printf '<!-- preview:start -->\n'
+            printf '**Preview**: %s/en/\n' "$url"
+            printf '<!-- preview:end -->\n\n'
+            printf '%s\n' "$rest"
+          } > "$RUNNER_TEMP/body.md"
+          gh pr edit "$PULL_REQUEST" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
 
       # Two zone redirect rules answer `/`, the one URL no file answers. Applied
       # after the upload so the pages they point at exist first, then verified
