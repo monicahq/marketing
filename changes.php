@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-17 11:31', 'summary' => 'Published the post about smart lists, which gather people for you as your contacts change, in every language, and linked it with the post on Keep in touch.', 'pages' => ['blog']],
     ['at' => '2026-12-17 10:45', 'summary' => 'Replaced the paginated blog with one list of every post, newest first, under a heading for each of the last six months and one for older posts, with the date, the title and the reading time on each row, and redirected the old numbered blog pages to it, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-17 10:29', 'summary' => 'Published the post about showing the Gravatar of contacts who have no photo, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-14 16:34', 'summary' => 'Published the post announcing that Monica’s documentation is now translated into more than 30 languages, with thanks to the contributors, in every language.', 'pages' => ['blog']],
