@@ -76,7 +76,6 @@ return [
             'handbook' => "Руководство",
             'guides' => "Гайды",
             'contribute' => "Участие",
-            'page' => "Страница :number",
             'label' => "Навигационная цепочка",
         ],
 
@@ -346,8 +345,6 @@ return [
 
         // Page 2 of a list is not the list. Without this, four pages of the
         // blog compete for one result under one title.
-        'paginated' => ":title (страница :page из :total)",
-        'paginatedDescription' => "Откройте страницу :page из :total блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica.",
 
 
         'templates' => [
@@ -5736,7 +5733,6 @@ return [
         'firstPost' => "Это первая запись",
         'seeAllPosts' => "Смотреть все записи",
         'onThisPage' => "На этой странице",
-        'latest' => "Последние записи",
 
         'readingTime' => "Время чтения: :count мин",
 
@@ -5789,11 +5785,16 @@ return [
             ],
         ],
 
-        'showing' => "Показаны записи :from–:to из :total",
-        'pageOf' => "Страница :page из :total",
         'rssFeed' => "RSS-лента",
-        'newerPosts' => "Более новые записи",
         'olderPosts' => "Более старые записи",
+
+        // The blog index's groups and rows. Month names are spelled out for a heading and
+        // abbreviated for a row's date; the order of day, month and year is the language's.
+        'months' => ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"],
+        'monthsShort' => ["янв.", "февр.", "мар.", "апр.", "мая", "июн.", "июл.", "авг.", "сент.", "окт.", "нояб.", "дек."],
+        'monthHeading' => ":month :year",
+        'shortDate' => ":day :month",
+        'shortDateYear' => ":day :month :year",
 
         'tryMonica' => [
             'title' => "Попробуйте Monica",

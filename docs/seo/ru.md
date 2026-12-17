@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -36,7 +36,7 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG title | Делаем Monica, решение за решением |
 | OG description | Новости версий, продуктовые решения и редкие уроки из работы небольшого проекта с открытым кодом. Пишут те, кто делает Monica. |
 | OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList, ItemList |
 | Primary keyword | блог Monica |
 | Secondary keywords | заметки о версиях Monica, новости Monica |
 | Supporting keywords | No additional target |
@@ -232,6 +232,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/blog/documentation-translations/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/documentation-translations/ |
+| Canonical | https://www.monicahq.com/ru/blog/documentation-translations/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Документация Monica теперь доступна более чем на 30 языках — блог Monica |
+| Meta description | Наш портал документации, где более 110 страниц, теперь переведён более чем на 30 языков благодаря двум участникам проекта. |
+| H1 | Документация Monica теперь доступна более чем на 30 языках |
+| OG title | Документация Monica теперь доступна более чем на 30 языках |
+| OG description | Наш портал документации, где более 110 страниц, теперь переведён более чем на 30 языков благодаря двум участникам проекта. |
+| OG image | https://www.monicahq.com/og/blog-documentation-translations-ru.jpg?v=fc5d1321 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Документация Monica теперь доступна более чем на 30 языках |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/blog/dont-be-smarter-than-me/
 
 | Field | Content |
@@ -247,6 +266,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-dont-be-smarter-than-me-ru.jpg?v=f8a9ff97 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Не будьте умнее меня |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/gravatar-for-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/gravatar-for-contacts/ |
+| Canonical | https://www.monicahq.com/ru/blog/gravatar-for-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Теперь вы можете показывать Gravatar контактов без фотографии — блог Monica |
+| Meta description | Включите один параметр, и человек без фотографии будет показан с картинкой, которую он выбрал на gravatar.com, вместо инициалов. Параметр выключен, пока вы его не включите, а Gravatar никогда не узнаёт, кто смотрит. |
+| H1 | Теперь вы можете показывать Gravatar контактов без фотографии |
+| OG title | Теперь вы можете показывать Gravatar контактов без фотографии |
+| OG description | Включите один параметр, и человек без фотографии будет показан с картинкой, которую он выбрал на gravatar.com, вместо инициалов. Параметр выключен, пока вы его не включите, а Gravatar никогда не узнаёт, кто смотрит. |
+| OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-ru.jpg?v=0c11825e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Теперь вы можете показывать Gravatar контактов без фотографии |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -555,6 +593,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/blog/open-to-everyone/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/open-to-everyone/ |
+| Canonical | https://www.monicahq.com/ru/blog/open-to-everyone/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica теперь открыта для всех! — блог Monica |
+| Meta description | Больше никакого списка ожидания и приглашений. После месяцев разработки и тестирования вместе с первыми пользователями создать аккаунт Monica теперь может любой желающий. |
+| H1 | Monica теперь открыта для всех! |
+| OG title | Monica теперь открыта для всех! |
+| OG description | Больше никакого списка ожидания и приглашений. После месяцев разработки и тестирования вместе с первыми пользователями создать аккаунт Monica теперь может любой желающий. |
+| OG image | https://www.monicahq.com/og/blog-open-to-everyone-ru.jpg?v=a383a29d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica теперь открыта для всех! |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/blog/our-first-award/
 
 | Field | Content |
@@ -573,101 +630,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
-
-## /ru/blog/page/2/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/blog/page/2/ |
-| Canonical | https://www.monicahq.com/ru/blog/page/2/ |
-| Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 2 из 6) |
-| Meta description | Откройте страницу 2 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 2 из 6) |
-| OG description | Откройте страницу 2 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | блог Monica |
-| Secondary keywords | заметки о версиях Monica, новости Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
-
-## /ru/blog/page/3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/blog/page/3/ |
-| Canonical | https://www.monicahq.com/ru/blog/page/3/ |
-| Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 3 из 6) |
-| Meta description | Откройте страницу 3 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 3 из 6) |
-| OG description | Откройте страницу 3 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | блог Monica |
-| Secondary keywords | заметки о версиях Monica, новости Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
-
-## /ru/blog/page/4/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/blog/page/4/ |
-| Canonical | https://www.monicahq.com/ru/blog/page/4/ |
-| Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 4 из 6) |
-| Meta description | Откройте страницу 4 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 4 из 6) |
-| OG description | Откройте страницу 4 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | блог Monica |
-| Secondary keywords | заметки о версиях Monica, новости Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
-
-## /ru/blog/page/5/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/blog/page/5/ |
-| Canonical | https://www.monicahq.com/ru/blog/page/5/ |
-| Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 5 из 6) |
-| Meta description | Откройте страницу 5 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 5 из 6) |
-| OG description | Откройте страницу 5 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | блог Monica |
-| Secondary keywords | заметки о версиях Monica, новости Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
-
-## /ru/blog/page/6/
-
-| Field | Content |
-| --- | --- |
-| Slug | /ru/blog/page/6/ |
-| Canonical | https://www.monicahq.com/ru/blog/page/6/ |
-| Search intent | Browse editorial articles |
-| SEO title | Блог Monica: новости версий и продуктовые решения (страница 6 из 6) |
-| Meta description | Откройте страницу 6 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| H1 | Блог |
-| OG title | Блог Monica: новости версий и продуктовые решения (страница 6 из 6) |
-| OG description | Откройте страницу 6 из 6 блога Monica: новости версий, продуктовые решения и заметки тех, кто делает Monica. |
-| OG image | https://www.monicahq.com/og/blog-ru.jpg?v=22e00d63 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | блог Monica |
-| Secondary keywords | заметки о версиях Monica, новости Monica |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 
 ## /ru/blog/product-design/
 
@@ -1314,6 +1276,63 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/instrumenty/csv-v-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/instrumenty/csv-v-vcard/ |
+| Canonical | https://www.monicahq.com/ru/instrumenty/csv-v-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Бесплатный конвертер CSV в vCard: CSV в VCF онлайн |
+| Meta description | Преобразуйте списки контактов из CSV и Excel в файл VCF для iPhone, iCloud, Google Contacts и Outlook. Бесплатно, без аккаунта, на вашем устройстве. |
+| H1 | Бесплатный конвертер CSV в vCard |
+| OG title | Бесплатный конвертер CSV в vCard, на вашем устройстве — Monica |
+| OG description | Превратите таблицу контактов в один файл VCF для телефона, iCloud, Google Contacts или Outlook. Ничего не загружается, аккаунт не нужен. |
+| OG image | https://www.monicahq.com/og/csvToVcard-ru.jpg?v=bec23da0 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | конвертер CSV в vCard |
+| Secondary keywords | перевести CSV в VCF, Excel в vCard |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
+
+## /ru/instrumenty/obedinenie-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/instrumenty/obedinenie-vcard/ |
+| Canonical | https://www.monicahq.com/ru/instrumenty/obedinenie-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Бесплатное объединение vCard: соберите несколько файлов VCF онлайн |
+| Meta description | Бесплатно объединяйте несколько файлов VCF и vCard в одну адресную книгу. Без регистрации и загрузки: ваши контакты остаются на вашем устройстве. |
+| H1 | Бесплатное объединение vCard |
+| OG title | Бесплатное объединение vCard, на вашем устройстве — Monica |
+| OG description | Объедините несколько файлов VCF в одну адресную книгу. Сохраняется каждый контакт, ничего не загружается, аккаунт не нужен. |
+| OG image | https://www.monicahq.com/og/vcardMerger-ru.jpg?v=c85b8aca (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | объединение vCard |
+| Secondary keywords | объединить файлы VCF, склеить файлы vCard |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
+
+## /ru/instrumenty/prosmotr-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/instrumenty/prosmotr-vcard/ |
+| Canonical | https://www.monicahq.com/ru/instrumenty/prosmotr-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Бесплатный просмотр vCard: открыть файлы VCF онлайн |
+| Meta description | Открывайте и читайте файлы VCF и vCard в браузере. Просматривайте контакты, ищите в них и изучайте их приватно, без загрузки файлов и без аккаунта. |
+| H1 | Бесплатный просмотр vCard |
+| OG title | Бесплатный просмотр vCard, на вашем устройстве — Monica |
+| OG description | Откройте файл VCF и прочитайте каждый контакт в нём, включая пользовательские поля. Ничего не загружается, аккаунт не нужен. |
+| OG image | https://www.monicahq.com/og/vcardViewer-ru.jpg?v=7ac4f64c (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | просмотр vCard |
+| Secondary keywords | открыть файл VCF онлайн, просмотр файла VCF |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 
 ## /ru/instrumenty/vcard-v-csv/
 

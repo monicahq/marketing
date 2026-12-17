@@ -271,6 +271,17 @@ $events->afterBuild(function (Jigsaw $jigsaw) {
         $lines[] = "/blog/{$post->slug}/ {$blog}{$post->slug}/ 301";
     }
 
+    // The blog used to be paginated: /en/blog/page/2/ and so on. Every post is
+    // on the index now, so each language's numbered pages land on its index,
+    // whatever the number. Pages matches the splat itself, so no count of the
+    // old pages is needed.
+    $lines[] = '';
+
+    foreach ($jigsaw->getConfig('locales') as $locale) {
+        $lines[] = "/{$locale}/{$routes['blog'][$locale]}/page/* /{$locale}/{$routes['blog'][$locale]}/ 301";
+    }
+
+    $lines[] = '';
     $lines[] = '/api/* ' . $jigsaw->getConfig('links')['api'] . ' 301';
     $lines[] = "/download /{$default}/ 301";
     $lines[] = "/download/ /{$default}/ 301";

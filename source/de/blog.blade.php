@@ -1,8 +1,6 @@
 ---
 locale: de
 page: blog
-pagination:
-    collection: posts_de
 ---
 @extends('_layouts.base')
 

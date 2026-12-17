@@ -24,9 +24,8 @@
 @php
     $entries = [];
 
-    // The blog index is the exception in this loop: it paginates, and its
-    // lastmod comes from the posts rather than from the map, so it is built
-    // below alongside them.
+    // The blog index is the exception in this loop: its lastmod comes from the
+    // posts rather than from the map, so it is built below alongside them.
     foreach (collect($page->routes)->keys() as $key) {
         if ($key === 'blog') {
             continue;
@@ -53,33 +52,23 @@
     $posts = $posts_en;
 
     // Every locale's archive, keyed by slug, so a URL's lastmod is the one that
-    // locale's own file declares. Newest first already, from the shared
-    // collection settings, which is what makes the slice below a page of the
-    // index rather than an arbitrary ten posts.
+    // locale's own file declares.
     $archives = [];
 
     foreach ($page->locales as $locale) {
         $archives[$locale] = collect(${'posts_' . $locale})->keyBy('slug');
     }
 
-    // ceil rather than a stored count: the paginator is the only thing that
-    // knows how many pages there are, and it is not running here.
-    $pages = (int) ceil($posts->count() / $page->postsPerPage);
+    $entries[] = [
+        'path' => fn ($locale) => $page->blogPath($locale),
+        'locales' => $page->locales,
 
-    for ($number = 1; $number <= $pages; $number++) {
-        $entries[] = [
-            'path' => fn ($locale) => $page->blogPath($locale, $number),
-            'locales' => $page->locales,
-
-            // The newest thing on this page of the list. Page 1 moves whenever
-            // a post is published; the last page has not changed since 2017 and
-            // now says so, which is the whole point of the field.
-            'lastmod' => fn ($locale) => $archives[$locale]
-                ->slice(($number - 1) * $page->postsPerPage, $page->postsPerPage)
-                ->map(fn ($post) => $post->lastmodDate())
-                ->max(),
-        ];
-    }
+        // The newest thing the list holds: it moves whenever a post is
+        // published or one is corrected, and not when the site is rebuilt.
+        'lastmod' => fn ($locale) => $archives[$locale]
+            ->map(fn ($post) => $post->lastmodDate())
+            ->max(),
+    ];
 
     foreach ($posts as $post) {
         $slug = $post->slug;

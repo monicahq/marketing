@@ -13,9 +13,7 @@
     starts under the mark rather than under the page body.
 --}}
 @php
-    // Jigsaw hands a paginated template its current page as a view variable,
-    // the same one `seo.blade.php` reads.
-    $trail = $page->breadcrumbTrail(isset($pagination) ? $pagination->currentPage : 1);
+    $trail = $page->breadcrumbTrail();
 @endphp
 
 @if (count($trail) > 1)

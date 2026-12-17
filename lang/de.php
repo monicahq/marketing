@@ -55,7 +55,6 @@ return [
             'handbook' => "Handbuch",
             'guides' => "Ratgeber",
             'contribute' => "Mitmachen",
-            'page' => "Seite :number",
             'label' => "Navigationspfad",
         ],
 
@@ -320,8 +319,6 @@ return [
 
         // Seite 2 einer Liste ist nicht die Liste. Ohne das konkurrieren vier
         // Seiten des Blogs unter einem Titel um dasselbe Ergebnis.
-        'paginated' => ":title (Seite :page von :total)",
-        'paginatedDescription' => "Seite :page von :total im Monica-Blog: Versionshinweise, Produktentscheidungen und Notizen von den Menschen, die Monica entwickeln.",
 
 
         'templates' => [
@@ -5726,7 +5723,6 @@ return [
         'firstPost' => "Das ist der erste Beitrag",
         'seeAllPosts' => "Alle Beiträge ansehen",
         'onThisPage' => "Auf dieser Seite",
-        'latest' => "Neueste Beiträge",
 
         'readingTime' => ":count Min. Lesezeit",
 
@@ -5779,11 +5775,16 @@ return [
             ],
         ],
 
-        'showing' => "Beiträge :from bis :to von :total",
-        'pageOf' => "Seite :page von :total",
         'rssFeed' => "RSS-Feed",
-        'newerPosts' => "Neuere Beiträge",
         'olderPosts' => "Ältere Beiträge",
+
+        // The blog index's groups and rows. Month names are spelled out for a heading and
+        // abbreviated for a row's date; the order of day, month and year is the language's.
+        'months' => ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+        'monthsShort' => ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."],
+        'monthHeading' => ":month :year",
+        'shortDate' => ":day. :month",
+        'shortDateYear' => ":day. :month :year",
 
         'tryMonica' => [
             'title' => "Monica ausprobieren",

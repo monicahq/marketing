@@ -35,35 +35,13 @@
     $ogTitle = ($isPost || $isArticle) ? $page->title : $page->t("meta.{$page->page}.ogTitle");
     $ogDescription = ($isPost || $isArticle) ? $description : $page->t("meta.{$page->page}.ogDescription");
 
-    // Jigsaw hands a paginated template its current page as a view variable.
-    // `$page->pagination` is a different thing — the front-matter block that
-    // asked for pagination in the first place — so it is deliberately not what
-    // is read here.
-    $number = isset($pagination) ? $pagination->currentPage : 1;
-
-    // Page 2 of a list is not the list. Saying so keeps four pages of the blog
-    // from competing for the same result with the same title.
-    if ($number > 1) {
-        $title = $page->t('meta.paginated', [
-            ':title' => $title,
-            ':page' => $number,
-            ':total' => $pagination->totalPages,
-        ]);
-        $description = $page->t('meta.paginatedDescription', [
-            ':page' => $number,
-            ':total' => $pagination->totalPages,
-        ]);
-        $ogTitle = $title;
-        $ogDescription = $description;
-    }
-
-    $canonical = $page->absolute($page->canonicalPath(null, $number));
-    $alternates = $page->alternates(null, $number);
+    $canonical = $page->absolute($page->canonicalPath());
+    $alternates = $page->alternates();
 
     // The page's own card, or the homepage's for the blog and the handbook.
     // 1200x630 and per locale, so a link shared in French previews in French.
     // Drawn by `npm run og`.
-    $card = $page->ogImage($number);
+    $card = $page->ogImage();
     $ogImage = $page->absolute($card['path']);
 
     // ------------------------------------------------------- structured data
@@ -85,7 +63,7 @@
 
     // Where this page sits in the site. The bar under the header draws the
     // same trail (`_partials/breadcrumb.blade.php`), from the same helper.
-    $trail = $page->breadcrumbTrail($number);
+    $trail = $page->breadcrumbTrail();
 
     /**
      * What kind of page this is, where schema.org has a word for it. The blog
@@ -130,6 +108,7 @@
                 'isPartOf' => ['@id' => $website],
                 'about' => $isProductPage ? ['@id' => $software] : null,
                 'breadcrumb' => count($trail) > 1 ? ['@id' => $breadcrumb] : null,
+                'mainEntity' => $page->page === 'blog' ? ['@id' => $canonical . '#posts'] : null,
                 'datePublished' => ($isPost || $isGuide) ? $page->isoDate() : null,
                 'dateModified' => ($isPost || $isArticle) ? $page->lastmodDate() : null,
                 'primaryImageOfPage' => ['@type' => 'ImageObject', 'url' => $ogImage, 'width' => 1200, 'height' => 630],
@@ -263,6 +242,24 @@
     }
 
     /**
+     * The blog index lists every post on one page, so it says so: the posts
+     * in the order they are drawn, each at its own address.
+     */
+    if ($page->page === 'blog') {
+        $position = 0;
+        $structuredData['@graph'][] = [
+            '@type' => 'ItemList',
+            '@id' => $canonical . '#posts',
+            'itemListElement' => collect(${'posts_' . $page->lang()})->map(fn ($post) => [
+                '@type' => 'ListItem',
+                'position' => ++$position,
+                'url' => $page->absolute($page->postPath($post->slug)),
+                'name' => $post->title,
+            ])->all(),
+        ];
+    }
+
+    /**
      * Editorial pages identify their author and modification date. Posts and
      * guides have a publication date; the handbook does not invent one from
      * its last update. Translated articles declare their actual language.
@@ -295,10 +292,10 @@
 @foreach ($alternates as $alternate)
     <link rel="alternate" hreflang="{{ $page->languageTag($alternate['locale']) }}" href="{{ $alternate['absolute'] }}">
 @endforeach
-<link rel="alternate" hreflang="x-default" href="{{ $page->absolute($page->canonicalPath($page->defaultLocale, $number)) }}">
+<link rel="alternate" hreflang="x-default" href="{{ $page->absolute($page->canonicalPath($page->defaultLocale)) }}">
 {{-- The page as plain Markdown, for a reader that would rather not parse it.
      The dead-link check resolves it like any other link. --}}
-<link rel="alternate" type="text/markdown" href="{{ $page->absolute($page->markdownPath($number)) }}">
+<link rel="alternate" type="text/markdown" href="{{ $page->absolute($page->markdownPath()) }}">
 {{-- The whole site described for a language model. An agent finds it through a
      link on a page it already reads far more often than by guessing the path,
      so every page points at it. English only, as the file itself is. --}}

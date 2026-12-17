@@ -1,6 +1,6 @@
 # Monica SEO sheets for zh
 
-These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -74,7 +74,7 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG title | 打造 Monica，一次一个决定 |
 | OG description | 版本更新、产品决策，以及经营小型开源项目时偶尔得到的教训。由打造 Monica 的人撰写。 |
 | OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList, ItemList |
 | Primary keyword | Monica 博客 |
 | Secondary keywords | Monica 版本说明, Monica 产品更新 |
 | Supporting keywords | No additional target |
@@ -270,6 +270,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/blog/documentation-translations/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/documentation-translations/ |
+| Canonical | https://www.monicahq.com/zh/blog/documentation-translations/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica 的文档现已支持 30 多种语言：Monica 博客 |
+| Meta description | Monica 的文档门户拥有 110 多个页面，在两位贡献者的帮助下，现已翻译成 30 多种语言。 |
+| H1 | Monica 的文档现已支持 30 多种语言 |
+| OG title | Monica 的文档现已支持 30 多种语言 |
+| OG description | Monica 的文档门户拥有 110 多个页面，在两位贡献者的帮助下，现已翻译成 30 多种语言。 |
+| OG image | https://www.monicahq.com/og/blog-documentation-translations-zh.jpg?v=55c91cc7 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica 的文档现已支持 30 多种语言 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/blog/dont-be-smarter-than-me/
 
 | Field | Content |
@@ -285,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-dont-be-smarter-than-me-zh.jpg?v=96bd079b (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 别比我更聪明 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/gravatar-for-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/gravatar-for-contacts/ |
+| Canonical | https://www.monicahq.com/zh/blog/gravatar-for-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 现在你可以为没有照片的联系人显示 Gravatar 头像了：Monica 博客 |
+| Meta description | 打开一个设置，没有照片的人就会显示他们在 gravatar.com 上选的图片，而不是姓名首字母。它默认关闭，直到你打开为止，而且 Gravatar 永远不会知道是谁在看。 |
+| H1 | 现在你可以为没有照片的联系人显示 Gravatar 头像了 |
+| OG title | 现在你可以为没有照片的联系人显示 Gravatar 头像了 |
+| OG description | 打开一个设置，没有照片的人就会显示他们在 gravatar.com 上选的图片，而不是姓名首字母。它默认关闭，直到你打开为止，而且 Gravatar 永远不会知道是谁在看。 |
+| OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-zh.jpg?v=239c3f19 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 现在你可以为没有照片的联系人显示 Gravatar 头像了 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -593,6 +631,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/blog/open-to-everyone/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/open-to-everyone/ |
+| Canonical | https://www.monicahq.com/zh/blog/open-to-everyone/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica 现已向所有人开放！：Monica 博客 |
+| Meta description | 不再需要候补名单，也不再需要邀请。经过数月的开发，以及与首批用户的反复测试，现在任何人都可以创建 Monica 账户。 |
+| H1 | Monica 现已向所有人开放！ |
+| OG title | Monica 现已向所有人开放！ |
+| OG description | 不再需要候补名单，也不再需要邀请。经过数月的开发，以及与首批用户的反复测试，现在任何人都可以创建 Monica 账户。 |
+| OG image | https://www.monicahq.com/og/blog-open-to-everyone-zh.jpg?v=ecb2f387 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica 现已向所有人开放！ |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/blog/our-first-award/
 
 | Field | Content |
@@ -611,101 +668,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
-
-## /zh/blog/page/2/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/blog/page/2/ |
-| Canonical | https://www.monicahq.com/zh/blog/page/2/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 2 页，共 6 页） |
-| Meta description | 浏览 Monica 博客第 2 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 2 页，共 6 页） |
-| OG description | 浏览 Monica 博客第 2 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica 博客 |
-| Secondary keywords | Monica 版本说明, Monica 产品更新 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
-
-## /zh/blog/page/3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/blog/page/3/ |
-| Canonical | https://www.monicahq.com/zh/blog/page/3/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 3 页，共 6 页） |
-| Meta description | 浏览 Monica 博客第 3 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 3 页，共 6 页） |
-| OG description | 浏览 Monica 博客第 3 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica 博客 |
-| Secondary keywords | Monica 版本说明, Monica 产品更新 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
-
-## /zh/blog/page/4/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/blog/page/4/ |
-| Canonical | https://www.monicahq.com/zh/blog/page/4/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 4 页，共 6 页） |
-| Meta description | 浏览 Monica 博客第 4 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 4 页，共 6 页） |
-| OG description | 浏览 Monica 博客第 4 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica 博客 |
-| Secondary keywords | Monica 版本说明, Monica 产品更新 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
-
-## /zh/blog/page/5/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/blog/page/5/ |
-| Canonical | https://www.monicahq.com/zh/blog/page/5/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 5 页，共 6 页） |
-| Meta description | 浏览 Monica 博客第 5 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 5 页，共 6 页） |
-| OG description | 浏览 Monica 博客第 5 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica 博客 |
-| Secondary keywords | Monica 版本说明, Monica 产品更新 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
-
-## /zh/blog/page/6/
-
-| Field | Content |
-| --- | --- |
-| Slug | /zh/blog/page/6/ |
-| Canonical | https://www.monicahq.com/zh/blog/page/6/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica 博客：版本更新与产品决策（第 6 页，共 6 页） |
-| Meta description | 浏览 Monica 博客第 6 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| H1 | 博客 |
-| OG title | Monica 博客：版本更新与产品决策（第 6 页，共 6 页） |
-| OG description | 浏览 Monica 博客第 6 页，共 6 页：版本更新、产品决策，以及打造 Monica 的人的记录。 |
-| OG image | https://www.monicahq.com/og/blog-zh.jpg?v=4decae3e (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica 博客 |
-| Secondary keywords | Monica 版本说明, Monica 产品更新 |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 
 ## /zh/blog/product-design/
 
@@ -3329,6 +3291,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 
+## /zh/tools/csv-to-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/tools/csv-to-vcard/ |
+| Canonical | https://www.monicahq.com/zh/tools/csv-to-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | 免费 CSV 转 vCard 转换器：在线把 CSV 转换成 VCF |
+| Meta description | 把 CSV 和 Excel 联系人列表转换成一个 VCF 文件，用于 iPhone、iCloud、Google Contacts 和 Outlook。免费，无需账号，在你的设备上处理。 |
+| H1 | 免费的 CSV 转 vCard 转换器 |
+| OG title | 免费的 CSV 转 vCard 转换器，在你的设备上完成 — Monica |
+| OG description | 把联系人电子表格变成一个 VCF 文件，用于你的手机、iCloud、Google Contacts 或 Outlook。不上传任何内容，也无需账号。 |
+| OG image | https://www.monicahq.com/og/csvToVcard-zh.jpg?v=509548ab (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | CSV 转 vCard 工具 |
+| Secondary keywords | CSV 转 VCF, Excel 转 vCard |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/tools/vcard-merger/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/tools/vcard-merger/ |
+| Canonical | https://www.monicahq.com/zh/tools/vcard-merger/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | 免费 vCard 合并器：在线合并多个 VCF 文件 |
+| Meta description | 免费把多个 VCF 和 vCard 文件合并成一个通讯录。无需注册，无需上传，你的联系人始终留在你的设备上。 |
+| H1 | 免费的 vCard 合并器 |
+| OG title | 免费的 vCard 合并器，在你的设备上完成 — Monica |
+| OG description | 把多个 VCF 文件合并成一个通讯录。保留每位联系人，不上传任何内容，也无需账号。 |
+| OG image | https://www.monicahq.com/og/vcardMerger-zh.jpg?v=2826add9 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard 合并 |
+| Secondary keywords | 合并 VCF 文件, 合并多个 vCard 文件 |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
 ## /zh/tools/vcard-to-csv/
 
 | Field | Content |
@@ -3345,6 +3345,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
 | Primary keyword | vCard 转 CSV 工具 |
 | Secondary keywords | VCF 转 CSV, VCF 转 Excel |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/tools/vcard-viewer/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/tools/vcard-viewer/ |
+| Canonical | https://www.monicahq.com/zh/tools/vcard-viewer/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | 免费 vCard 查看器：在线打开 VCF 文件 |
+| Meta description | 在浏览器中打开并阅读 VCF 和 vCard 文件。私密地浏览、搜索和查看联系人，无需上传文件，也无需账号。 |
+| H1 | 免费的 vCard 查看器 |
+| OG title | 免费的 vCard 查看器，在你的设备上完成 — Monica |
+| OG description | 打开一个 VCF 文件，阅读其中的每位联系人，包括自定义字段。不上传任何内容，也无需账号。 |
+| OG image | https://www.monicahq.com/og/vcardViewer-zh.jpg?v=c74a1b04 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard 查看器 |
+| Secondary keywords | 在线打开 VCF 文件, 查看 VCF 文件 |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 

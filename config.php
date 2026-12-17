@@ -13,17 +13,7 @@ use Illuminate\Support\Arr;
 
 $locales = ['en', 'fr', 'de', 'es', 'pt', 'nl', 'zh', 'ru'];
 
-/**
- * How the blog is chunked, in one place.
- *
- * Both numbers are read twice: by the collections below, which is what Jigsaw's
- * paginator and the feed template obey, and by the templates that have to
- * reproduce the arithmetic (the sitemap counts pages of the index, the index
- * prints "showing 1 to 10 of 39"). Declaring them here rather than reading them
- * back off one locale's collection keeps those templates from having to name a
- * language they have no opinion about.
- */
-$perPage = 10;
+/** How many posts the RSS feed carries. The blog index lists every post. */
 $perFeed = 20;
 
 /**
@@ -138,18 +128,9 @@ $postSettings = [
     'sort' => '-date',
 
     /**
-     * Read by Jigsaw's paginator, so each locale's index template declares
-     * only `pagination.collection` and inherits the rest. Page 2 and after
-     * land on /blog/page/2/ rather than a bare /blog/2/.
-     */
-    'perPage' => $perPage,
-    'prefix' => 'page',
-
-    /**
-     * How many posts the feed carries. Ours is not paginated, so this is the
-     * whole of it: a reader subscribing today gets the last two years and
-     * picks up the rest from the site. Every item carries its full body, so
-     * the number is also what keeps the file reasonable.
+     * How many posts the feed carries: a reader subscribing today gets the
+     * last two years and picks up the rest from the site. Every item carries
+     * its full body, so the number is also what keeps the file reasonable.
      */
     'perFeed' => $perFeed,
 
@@ -830,10 +811,8 @@ return [
      *
      * The bodies are translated, so a post is a different file in every
      * language and there is nowhere for one file to carry five of them. Five
-     * collections rather than one with a `locale` field, because Jigsaw's
-     * paginator takes a collection and nothing else: it cannot be told to
-     * paginate the French tenth of a pile of 195 items, and the French index
-     * would otherwise list German posts.
+     * collections rather than one with a `locale` field, so the French index
+     * lists French posts without filtering a pile of 195 items.
      *
      * The slug does not change between languages. `/de/blog/life-events/` is
      * the German page, and keeping the last segment stable is what lets one
@@ -889,8 +868,7 @@ return [
      */
     'handbookSections' => ['general', 'product', 'engineering', 'community', 'privacy', 'marketing', 'business', 'relationships'],
 
-    /** The blog's two sizes, for templates that reproduce the paginator's arithmetic. */
-    'postsPerPage' => $perPage,
+    /** How many posts the feed carries, for templates that need to say so. */
     'postsPerFeed' => $perFeed,
 
     // ---------------------------------------------------------------- locales
@@ -1913,16 +1891,56 @@ return [
         return $page->languageTags[$locale] ?? $locale;
     },
 
-    /**
-     * The blog index, which paginates. Page 1 is /fr/blog/, page 2 and after
-     * are /fr/blog/page/2/, matching the `prefix` set in the index templates'
-     * front matter. Jigsaw builds those paths itself; this reproduces them for
-     * the head and the sitemap, which are written before pagination is known.
-     */
-    'blogPath' => function ($page, ?string $locale = null, int $number = 1) {
-        $index = $page->localePath('blog', $locale ?: $page->lang());
+    /** The blog index, which lists every post on one page: /fr/blog/. */
+    'blogPath' => function ($page, ?string $locale = null) {
+        return $page->localePath('blog', $locale ?: $page->lang());
+    },
 
-        return $number > 1 ? "{$index}page/{$number}/" : $index;
+    /**
+     * The blog index's groups: one per calendar month for the build month and
+     * the five before it, then a single group for everything older.
+     *
+     * A month with no post gets no group. `$posts` arrives newest first from
+     * the collection, so every group keeps that order. The build month is the
+     * deploy's, which is fine for a static site: the window moves at the next
+     * deploy after a month turns.
+     *
+     * Each group is `['older' => bool, 'year' => ?int, 'month' => ?int,
+     * 'posts' => [...]]`, and the older group has no year or month of its own.
+     */
+    'blogArchive' => function ($page, $posts, ?string $now = null) {
+        $now ??= date('Y-m');
+        $window = [];
+
+        for ($i = 0; $i < 6; $i++) {
+            $window[] = date('Y-m', strtotime("{$now}-01 -{$i} months"));
+        }
+
+        $groups = [];
+
+        foreach ($posts as $post) {
+            $key = substr($post->isoDate(), 0, 7);
+            $key = in_array($key, $window, true) ? $key : 'older';
+
+            $groups[$key] ??= [
+                'older' => $key === 'older',
+                'year' => $key === 'older' ? null : (int) substr($key, 0, 4),
+                'month' => $key === 'older' ? null : (int) substr($key, 5, 2),
+                'posts' => [],
+            ];
+            $groups[$key]['posts'][] = $post;
+        }
+
+        // The window runs newest to oldest, and older posts come last.
+        $ordered = [];
+
+        foreach ([...$window, 'older'] as $key) {
+            if (isset($groups[$key])) {
+                $ordered[] = $groups[$key];
+            }
+        }
+
+        return $ordered;
     },
 
     /** A single post: /fr/blog/life-events/. */
@@ -1942,8 +1960,8 @@ return [
      * from scripts/markdown/pages.php, converted from the built HTML. The
      * head's `text/markdown` alternate and the footer's link both read it.
      */
-    'markdownPath' => function ($page, int $number = 1) {
-        return rtrim($page->canonicalPath(null, $number), '/') . '.md';
+    'markdownPath' => function ($page) {
+        return rtrim($page->canonicalPath(), '/') . '.md';
     },
 
     /**
@@ -1957,11 +1975,11 @@ return [
 
     /**
      * Where a page is canonical, in any locale. Three shapes live behind one
-     * call — an ordinary page named by its route key, the paginated blog index,
-     * and a post — so canonical, hreflang, the sitemap and the dead-link
+     * call — an ordinary page named by its route key, the blog index, and a
+     * post — so canonical, hreflang, the sitemap and the dead-link
      * checker cannot drift apart. Adding a fourth shape means editing here once.
      */
-    'canonicalPath' => function ($page, ?string $locale = null, int $number = 1) {
+    'canonicalPath' => function ($page, ?string $locale = null) {
         $locale = $locale ?: $page->lang();
 
         if ($page->page === 'post') {
@@ -1969,7 +1987,7 @@ return [
         }
 
         if ($page->page === 'blog') {
-            return $page->blogPath($locale, $number);
+            return $page->blogPath($locale);
         }
 
         if ($page->page === 'handbookArticle') {
@@ -2011,10 +2029,9 @@ return [
      *
      * The homepage gets no trail: a one-item breadcrumb states that the root
      * is the root. Everything else starts there and adds what its URL already
-     * says. `$number` is the page of the blog index, which Jigsaw only hands
-     * to the template, so the caller passes it in.
+     * says.
      */
-    'breadcrumbTrail' => function ($page, int $number = 1) {
+    'breadcrumbTrail' => function ($page) {
         if ($page->page === 'home') {
             return [];
         }
@@ -2032,15 +2049,6 @@ return [
             $trail[] = ['name' => $page->title, 'path' => $page->guidePath($page->slug)];
         } elseif ($page->page === 'blog') {
             $trail[] = ['name' => $page->t('meta.breadcrumb.blog'), 'path' => $page->blogPath()];
-
-            // Page 2 is a page of the list, not the list, which is the same
-            // distinction the title and the canonical already make.
-            if ($number > 1) {
-                $trail[] = [
-                    'name' => $page->t('meta.breadcrumb.page', [':number' => $number]),
-                    'path' => $page->blogPath(null, $number),
-                ];
-            }
         } else {
             // A page that goes deeper into another one names it first: the
             // details page sits under the people page.
@@ -2093,13 +2101,12 @@ return [
      *
      * Handbook articles, posts and guides have a card each, from their front
      * matter: `handbook-<slug>-<locale>.jpg`, `blog-<slug>-<locale>.jpg` and
-     * `guide-<slug>-<locale>.jpg`. The
-     * later pages of the blog share the first page's card.
+     * `guide-<slug>-<locale>.jpg`.
      *
      * `alt` is optional in a card: without one, the image is described by
      * the words written on it, which is most of what it says.
      */
-    'ogImage' => function ($page, int $number = 1) {
+    'ogImage' => function ($page) {
         static $english = null;
         $english ??= require __DIR__ . '/lang/en.php';
 
@@ -2137,7 +2144,6 @@ return [
             ];
         }
 
-        // The later pages of the blog share its first page's card.
         $own = Arr::has($english, "meta.{$key}.ogImage");
 
         $key = $own ? $key : 'home';
@@ -2160,11 +2166,8 @@ return [
      * The same page in every locale, for the language menu and hreflang.
      * `href` is for markup, `absolute` is for the head and the sitemap.
      *
-     * Page 2 of the English blog points at page 2 of the French one, not at the
-     * French front page, because a cluster is only reciprocal if both ends
-     * agree — and the checker tests exactly that.
      */
-    'alternates' => function ($page, ?string $key = null, int $number = 1) {
+    'alternates' => function ($page, ?string $key = null) {
         $routeKey = $key;
 
         if ($routeKey === null && ! in_array($page->page, ['blog', 'post', 'handbookArticle', 'guide'], true)) {
@@ -2180,8 +2183,8 @@ return [
             : $page->locales;
 
         return collect($locales)
-            ->map(function ($locale) use ($page, $key, $number) {
-                $path = $key ? $page->localePath($key, $locale) : $page->canonicalPath($locale, $number);
+            ->map(function ($locale) use ($page, $key) {
+                $path = $key ? $page->localePath($key, $locale) : $page->canonicalPath($locale);
 
                 return [
                     'locale' => $locale,

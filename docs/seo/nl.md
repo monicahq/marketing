@@ -1,6 +1,6 @@
 # Monica SEO sheets for nl
 
-These 176 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -74,7 +74,7 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG title | Monica bouwen, beslissing voor beslissing |
 | OG description | Release-informatie, productkeuzes en af en toe een les uit het runnen van een klein open source project. Geschreven door de makers van Monica. |
 | OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList, ItemList |
 | Primary keyword | Monica blog |
 | Secondary keywords | Monica release-informatie, Monica productnieuws |
 | Supporting keywords | No additional target |
@@ -270,6 +270,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /nl/blog/documentation-translations/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/documentation-translations/ |
+| Canonical | https://www.monicahq.com/nl/blog/documentation-translations/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | De documentatie van Monica is nu beschikbaar in meer dan 30 talen — de blog van Monica |
+| Meta description | Ons documentatieportaal, met meer dan 110 pagina’s, is dankzij twee bijdragers nu vertaald in meer dan 30 talen. |
+| H1 | De documentatie van Monica is nu beschikbaar in meer dan 30 talen |
+| OG title | De documentatie van Monica is nu beschikbaar in meer dan 30 talen |
+| OG description | Ons documentatieportaal, met meer dan 110 pagina’s, is dankzij twee bijdragers nu vertaald in meer dan 30 talen. |
+| OG image | https://www.monicahq.com/og/blog-documentation-translations-nl.jpg?v=0d7d832d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | De documentatie van Monica is nu beschikbaar in meer dan 30 talen |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/blog/dont-be-smarter-than-me/
 
 | Field | Content |
@@ -285,6 +304,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-dont-be-smarter-than-me-nl.jpg?v=b65ed5fb (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Wees niet slimmer dan ik |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/gravatar-for-contacts/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/gravatar-for-contacts/ |
+| Canonical | https://www.monicahq.com/nl/blog/gravatar-for-contacts/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Je kunt nu de Gravatar tonen van contacten zonder foto — de blog van Monica |
+| Meta description | Zet één instelling aan, en iemand zonder foto toont de afbeelding die diegene op gravatar.com koos in plaats van de initialen. De instelling staat uit tot je haar aanzet, en Gravatar komt nooit te weten wie er kijkt. |
+| H1 | Je kunt nu de Gravatar tonen van contacten zonder foto |
+| OG title | Je kunt nu de Gravatar tonen van contacten zonder foto |
+| OG description | Zet één instelling aan, en iemand zonder foto toont de afbeelding die diegene op gravatar.com koos in plaats van de initialen. De instelling staat uit tot je haar aanzet, en Gravatar komt nooit te weten wie er kijkt. |
+| OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-nl.jpg?v=d9248551 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Je kunt nu de Gravatar tonen van contacten zonder foto |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -593,6 +631,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /nl/blog/open-to-everyone/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/open-to-everyone/ |
+| Canonical | https://www.monicahq.com/nl/blog/open-to-everyone/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica is nu open voor iedereen! — de blog van Monica |
+| Meta description | Geen wachtlijst en geen uitnodiging meer nodig. Na maanden bouwen en testen met onze eerste gebruikers kan nu iedereen een Monica-account aanmaken. |
+| H1 | Monica is nu open voor iedereen! |
+| OG title | Monica is nu open voor iedereen! |
+| OG description | Geen wachtlijst en geen uitnodiging meer nodig. Na maanden bouwen en testen met onze eerste gebruikers kan nu iedereen een Monica-account aanmaken. |
+| OG image | https://www.monicahq.com/og/blog-open-to-everyone-nl.jpg?v=e9f0e775 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica is nu open voor iedereen! |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/blog/our-first-award/
 
 | Field | Content |
@@ -611,101 +668,6 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
-
-## /nl/blog/page/2/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/blog/page/2/ |
-| Canonical | https://www.monicahq.com/nl/blog/page/2/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-blog: release-informatie en productkeuzes (pagina 2 van 6) |
-| Meta description | Bekijk pagina 2 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| H1 | Blog |
-| OG title | Monica-blog: release-informatie en productkeuzes (pagina 2 van 6) |
-| OG description | Bekijk pagina 2 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica blog |
-| Secondary keywords | Monica release-informatie, Monica productnieuws |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
-
-## /nl/blog/page/3/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/blog/page/3/ |
-| Canonical | https://www.monicahq.com/nl/blog/page/3/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-blog: release-informatie en productkeuzes (pagina 3 van 6) |
-| Meta description | Bekijk pagina 3 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| H1 | Blog |
-| OG title | Monica-blog: release-informatie en productkeuzes (pagina 3 van 6) |
-| OG description | Bekijk pagina 3 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica blog |
-| Secondary keywords | Monica release-informatie, Monica productnieuws |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
-
-## /nl/blog/page/4/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/blog/page/4/ |
-| Canonical | https://www.monicahq.com/nl/blog/page/4/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-blog: release-informatie en productkeuzes (pagina 4 van 6) |
-| Meta description | Bekijk pagina 4 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| H1 | Blog |
-| OG title | Monica-blog: release-informatie en productkeuzes (pagina 4 van 6) |
-| OG description | Bekijk pagina 4 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica blog |
-| Secondary keywords | Monica release-informatie, Monica productnieuws |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
-
-## /nl/blog/page/5/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/blog/page/5/ |
-| Canonical | https://www.monicahq.com/nl/blog/page/5/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-blog: release-informatie en productkeuzes (pagina 5 van 6) |
-| Meta description | Bekijk pagina 5 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| H1 | Blog |
-| OG title | Monica-blog: release-informatie en productkeuzes (pagina 5 van 6) |
-| OG description | Bekijk pagina 5 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica blog |
-| Secondary keywords | Monica release-informatie, Monica productnieuws |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
-
-## /nl/blog/page/6/
-
-| Field | Content |
-| --- | --- |
-| Slug | /nl/blog/page/6/ |
-| Canonical | https://www.monicahq.com/nl/blog/page/6/ |
-| Search intent | Browse editorial articles |
-| SEO title | Monica-blog: release-informatie en productkeuzes (pagina 6 van 6) |
-| Meta description | Bekijk pagina 6 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| H1 | Blog |
-| OG title | Monica-blog: release-informatie en productkeuzes (pagina 6 van 6) |
-| OG description | Bekijk pagina 6 van 6 van de Monica-blog: release-informatie, productkeuzes en notities van de mensen die Monica bouwen. |
-| OG image | https://www.monicahq.com/og/blog-nl.jpg?v=79b61903 (1200 × 630, card for this page) |
-| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
-| Primary keyword | Monica blog |
-| Secondary keywords | Monica release-informatie, Monica productnieuws |
-| Supporting keywords | No additional target |
-| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 
 ## /nl/blog/product-design/
 
@@ -3234,6 +3196,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 
+## /nl/tools/csv-naar-vcard/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/tools/csv-naar-vcard/ |
+| Canonical | https://www.monicahq.com/nl/tools/csv-naar-vcard/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Gratis CSV-naar-vCard-converter: zet CSV online om naar VCF |
+| Meta description | Zet CSV- en Excel-contactlijsten om naar een VCF-bestand voor iPhone, iCloud, Google Contacts en Outlook. Gratis, zonder account en op je eigen apparaat. |
+| H1 | Gratis CSV-naar-vCard-converter |
+| OG title | Gratis CSV-naar-vCard-converter, op je eigen apparaat — Monica |
+| OG description | Zet een spreadsheet met contacten om in één VCF-bestand voor je telefoon, iCloud, Google Contacts of Outlook. Er wordt niets geüpload en je hebt geen account nodig. |
+| OG image | https://www.monicahq.com/og/csvToVcard-nl.jpg?v=a9f5f62e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | CSV naar vCard converter |
+| Secondary keywords | CSV naar VCF omzetten, Excel naar vCard |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
 ## /nl/tools/vcard-naar-csv/
 
 | Field | Content |
@@ -3250,6 +3231,44 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
 | Primary keyword | vCard naar CSV converter |
 | Secondary keywords | VCF naar CSV omzetten, VCF naar Excel |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
+## /nl/tools/vcard-samenvoegen/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/tools/vcard-samenvoegen/ |
+| Canonical | https://www.monicahq.com/nl/tools/vcard-samenvoegen/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Gratis vCard-merger: combineer meerdere VCF-bestanden online |
+| Meta description | Combineer meerdere VCF- en vCard-bestanden gratis tot één adresboek. Geen registratie of upload nodig. Je contacten blijven op je eigen apparaat. |
+| H1 | Gratis vCard-merger |
+| OG title | Gratis vCard-merger, op je eigen apparaat — Monica |
+| OG description | Combineer meerdere VCF-bestanden tot één adresboek. Elk contact blijft behouden, er wordt niets geüpload en je hebt geen account nodig. |
+| OG image | https://www.monicahq.com/og/vcardMerger-nl.jpg?v=994109fa (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard samenvoegen |
+| Secondary keywords | VCF-bestanden samenvoegen, vCard-bestanden combineren |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
+## /nl/tools/vcard-viewer/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/tools/vcard-viewer/ |
+| Canonical | https://www.monicahq.com/nl/tools/vcard-viewer/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Gratis vCard-viewer: open VCF-bestanden online |
+| Meta description | Open en lees VCF- en vCard-bestanden in je browser. Blader, zoek en bekijk contacten in alle privacy, zonder bestanden te uploaden of een account aan te maken. |
+| H1 | Gratis vCard-viewer |
+| OG title | Gratis vCard-viewer, op je eigen apparaat — Monica |
+| OG description | Open een VCF-bestand en lees elk contact erin, ook de eigen velden. Er wordt niets geüpload en je hebt geen account nodig. |
+| OG image | https://www.monicahq.com/og/vcardViewer-nl.jpg?v=17ee7e45 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
+| Primary keyword | vCard viewer |
+| Secondary keywords | VCF bestand online openen, VCF bestand bekijken |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 

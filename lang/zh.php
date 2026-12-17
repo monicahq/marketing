@@ -73,7 +73,6 @@ return [
             'handbook' => "手册",
             'guides' => "指南",
             'contribute' => "参与贡献",
-            'page' => "第 :number 页",
             'label' => "面包屑导航",
         ],
 
@@ -343,8 +342,6 @@ return [
 
         // Page 2 of a list is not the list. Without this, four pages of the
         // blog compete for one result under one title.
-        'paginated' => ":title（第 :page 页，共 :total 页）",
-        'paginatedDescription' => "浏览 Monica 博客第 :page 页，共 :total 页：版本更新、产品决策，以及打造 Monica 的人的记录。",
 
 
         'templates' => [
@@ -5740,7 +5737,6 @@ return [
         'firstPost' => "这是第一篇",
         'seeAllPosts' => "查看全部文章",
         'onThisPage' => "本页内容",
-        'latest' => "最新文章",
 
         'readingTime' => "阅读约 :count 分钟",
 
@@ -5793,11 +5789,16 @@ return [
             ],
         ],
 
-        'showing' => "显示第 :from 至 :to 篇，共 :total 篇文章",
-        'pageOf' => "第 :page 页，共 :total 页",
         'rssFeed' => "RSS 订阅",
-        'newerPosts' => "较新的文章",
         'olderPosts' => "较早的文章",
+
+        // The blog index's groups and rows. Month names are spelled out for a heading and
+        // abbreviated for a row's date; the order of day, month and year is the language's.
+        'months' => ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
+        'monthsShort' => ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
+        'monthHeading' => ":year年:month",
+        'shortDate' => ":month:day日",
+        'shortDateYear' => ":year年:month:day日",
 
         'tryMonica' => [
             'title' => "试试 Monica",
