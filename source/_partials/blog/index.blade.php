@@ -97,7 +97,7 @@
                 <div class="flex items-center gap-2">
                     @if ($pagination->previous)
                         <a
-                            href="{{ $pagination->previous }}"
+                            href="{{ $page->blogPath(null, $pagination->currentPage - 1) }}"
                             rel="prev"
                             class="mn-btn mn-btn-secondary mn-btn-small no-underline hover:no-underline"
                         >{{ $page->t('blog.newerPosts') }}</a>
@@ -105,7 +105,7 @@
 
                     @if ($pagination->next)
                         <a
-                            href="{{ $pagination->next }}"
+                            href="{{ $page->blogPath(null, $pagination->currentPage + 1) }}"
                             rel="next"
                             class="mn-btn mn-btn-secondary mn-btn-small no-underline hover:no-underline"
                         >{{ $page->t('blog.olderPosts') }}</a>
