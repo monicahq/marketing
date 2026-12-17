@@ -1,7 +1,7 @@
 ---
 title: 'Je kunt nu slimme lijsten maken die mensen voor je verzamelen'
 slug: smart-lists
-date: 2026-12-17
+date: 2026-12-17 12:00
 author: 'Regis Freyd'
 description: 'Beschrijf wie bij een lijst hoort, bijvoorbeeld vrienden die je al drie maanden niet hebt gezien, en Monica houdt de lijst actueel terwijl je contacten veranderen. Geen mensen meer met de hand toevoegen.'
 category: feature

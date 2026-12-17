@@ -1,7 +1,7 @@
 ---
 title: 'You can now create smart lists that gather people for you'
 slug: smart-lists
-date: 2026-12-17
+date: 2026-12-17 12:00
 author: 'Regis Freyd'
 description: 'Describe who belongs in a list, such as friends you have not seen in three months, and Monica keeps it up to date as your contacts change. No more adding people by hand.'
 category: feature

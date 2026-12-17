@@ -1,7 +1,7 @@
 ---
 title: 'Vous pouvez désormais créer des listes intelligentes qui rassemblent les gens à votre place'
 slug: smart-lists
-date: 2026-12-17
+date: 2026-12-17 12:00
 author: 'Regis Freyd'
 description: 'Décrivez qui doit figurer dans une liste, comme les amis que vous n’avez pas vus depuis trois mois, et Monica la tient à jour au fil de l’évolution de vos contacts. Plus besoin d’ajouter les gens à la main.'
 category: feature
