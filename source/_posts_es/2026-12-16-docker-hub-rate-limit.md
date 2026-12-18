@@ -1,7 +1,7 @@
 ---
 title: "Building Monica: nuestra suite de pruebas chocó con el límite de descargas de Docker Hub"
 slug: docker-hub-rate-limit
-date: 2026-12-18
+date: 2026-12-16
 author: 'Alexis Saettler'
 description: "Nuestra CI empezó a fallar antes de que se ejecutara una sola prueba, con un 429 de Docker Hub. Por qué ocurre en runners compartidos y el pequeño cambio que hicimos para dejar de depender de las descargas anónimas."
 ---

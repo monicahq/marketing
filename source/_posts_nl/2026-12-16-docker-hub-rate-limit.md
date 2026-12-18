@@ -1,7 +1,7 @@
 ---
 title: "Building Monica: onze testsuite liep tegen de pull-limiet van Docker Hub aan"
 slug: docker-hub-rate-limit
-date: 2026-12-18
+date: 2026-12-16
 author: 'Alexis Saettler'
 description: "Onze CI begon te falen voordat er ook maar één test draaide, door een 429 van Docker Hub. Waarom dat gebeurt op gedeelde runners, en de kleine wijziging die we maakten om niet meer van anonieme pulls af te hangen."
 ---
