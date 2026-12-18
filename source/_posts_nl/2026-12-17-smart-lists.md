@@ -12,7 +12,7 @@ screenshot:
   caption: 'Een slimme lijst is een tabel van de personen die nu overeenkomen, met dezelfde kolommen en sortering als Personen.'
 pullRequest: 8188
 docs: https://my.monicahq.com/docs/en/people/smart-lists
-related: [keep-in-touch]
+related: [keep-in-touch, birthdays-in-other-calendars]
 ---
 Je wilt je favoriete vrienden vaker bellen. De lijst Personen kon je iedereen tonen, je favorieten of je gedeeltelijke contacten, en dat was het. Elke andere lijst, zoals de vrienden met wie je al een tijd niet hebt gesproken, moest je zelf met de hand bijhouden. Op zondag bouwde je hem op, op maandag lunchte je met Joey, en op dinsdag klopte de lijst alweer niet.
 

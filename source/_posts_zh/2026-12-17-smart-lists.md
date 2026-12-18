@@ -12,7 +12,7 @@ screenshot:
   caption: '智能列表是一张表格，列出此刻符合条件的人，列和排序方式与“人员”相同。'
 pullRequest: 8188
 docs: https://my.monicahq.com/docs/en/people/smart-lists
-related: [keep-in-touch]
+related: [keep-in-touch, birthdays-in-other-calendars]
 ---
 你想多给最喜欢的朋友打电话。“人员”列表只能显示所有人、你的收藏或你的不完整联系人，仅此而已。其他任何列表，比如一阵子没联系的朋友，都得由你自己手动维护。你周日建好列表，周一和 Joey 吃了午饭，到周二这个列表就已经不对了。
 
