@@ -12,7 +12,7 @@ screenshot:
   caption: 'Una lista inteligente es una tabla con las personas que coinciden ahora mismo, con las mismas columnas y la misma ordenación que Personas.'
 pullRequest: 8188
 docs: https://my.monicahq.com/docs/en/people/smart-lists
-related: [keep-in-touch]
+related: [keep-in-touch, birthdays-in-other-calendars]
 ---
 Quieres llamar más a tus amigos favoritos. La lista de personas podía mostrarte a todos, a tus favoritos o a tus contactos parciales, y nada más. Cualquier otra lista, como los amigos con los que llevas un tiempo sin hablar, tenías que mantenerla al día a mano. La armabas el domingo, comías con Joey el lunes, y el martes la lista ya estaba desfasada.
 

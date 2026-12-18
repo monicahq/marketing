@@ -12,7 +12,7 @@ screenshot:
   caption: 'Eine intelligente Liste ist eine Tabelle der Personen, die gerade passen, mit denselben Spalten und derselben Sortierung wie Personen.'
 pullRequest: 8188
 docs: https://my.monicahq.com/docs/en/people/smart-lists
-related: [keep-in-touch]
+related: [keep-in-touch, birthdays-in-other-calendars]
 ---
 Du möchtest deine liebsten Freunde öfter anrufen. Die Personenliste konnte dir alle zeigen, deine Favoriten oder deine unvollständigen Kontakte, und das war es. Jede andere Liste, etwa die Freunde, mit denen du eine Weile nicht gesprochen hast, musstest du von Hand pflegen. Du hast sie am Sonntag angelegt, am Montag mit Joey zu Mittag gegessen, und am Dienstag stimmte die Liste schon nicht mehr.
 

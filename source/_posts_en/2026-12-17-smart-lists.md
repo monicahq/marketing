@@ -12,7 +12,7 @@ screenshot:
   caption: 'A smart list is a table of the people who match right now, with the same columns and sorting as People.'
 pullRequest: 8188
 docs: https://my.monicahq.com/docs/en/people/smart-lists
-related: [keep-in-touch]
+related: [keep-in-touch, birthdays-in-other-calendars]
 ---
 You want to call your favourite friends more often. The people list could show you everybody, your favourites or your partial contacts, and that was it. Any other list, such as the friends you have not talked to in a while, was yours to keep up to date by hand. You would build it on Sunday, have lunch with Joey on Monday, and by Tuesday the list was already wrong.
 
