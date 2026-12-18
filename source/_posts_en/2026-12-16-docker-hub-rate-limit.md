@@ -1,7 +1,7 @@
 ---
 title: 'Building Monica: our test suite ran into Docker Hub''s pull limit'
 slug: docker-hub-rate-limit
-date: 2026-12-18
+date: 2026-12-16
 author: 'Alexis Saettler'
 description: 'Our CI started failing before a single test ran, on a 429 from Docker Hub. Why it happens on shared runners, and the small change we made to stop depending on anonymous pulls.'
 ---

@@ -1,7 +1,7 @@
 ---
 title: 'Building Monica：我们的测试套件撞上了 Docker Hub 的拉取限制'
 slug: docker-hub-rate-limit
-date: 2026-12-18
+date: 2026-12-16
 author: 'Alexis Saettler'
 description: 'CI 在一个测试都没跑之前就开始失败，原因是 Docker Hub 返回的 429。为什么共享 runner 上会出现这种情况，以及我们做的一处小改动，让我们不再依赖匿名拉取。'
 ---

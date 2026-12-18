@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2026-12-18 13:07', 'summary' => 'Moved the post about our test suite running into Docker Hub’s pull limit to its real publication date, December 16, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-18 13:03', 'summary' => 'Published the post announcing Monica’s official plugins for ChatGPT and Claude, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-17 13:17', 'summary' => 'Published the post about our test suite running into Docker Hub’s pull limit and how we fixed it, in every language, and gave the code blocks of every post syntax colours that follow light and dark mode.', 'pages' => ['blog']],
     ['at' => '2026-12-17 11:31', 'summary' => 'Published the post about smart lists, which gather people for you as your contacts change, in every language, and linked it with the post on Keep in touch.', 'pages' => ['blog']],
