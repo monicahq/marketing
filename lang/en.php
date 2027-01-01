@@ -34,6 +34,7 @@ return [
             'blog' => "Blog",
             'terms' => "Terms of use",
             'team' => "Team",
+            'press' => "Press & mentions",
             'support' => "Support",
             'sales' => "Sales",
             'compareDex' => "Monica vs Dex",
@@ -148,6 +149,20 @@ return [
                 'title' => "Two people,",
                 'accent' => "one personal database.",
                 'description' => "How the project started, and why it stays open source, independent and free of advertising.",
+            ],
+        ],
+
+        'press' => [
+            'title' => "Press and mentions: what people write about Monica",
+            'description' => "Articles, reviews, tutorials, videos and talks about Monica since 2017, in several languages, with a press kit for journalists.",
+            'ogTitle' => "Monica around the world",
+            'ogDescription' => "What people have written and filmed about Monica since 2017, and a press kit.",
+
+            'ogImage' => [
+                'eyebrow' => "Press & mentions",
+                'title' => "Monica around",
+                'accent' => "the world.",
+                'description' => "What people have written and filmed about Monica since 2017, and a press kit.",
             ],
         ],
 
@@ -1321,6 +1336,16 @@ return [
                 'pulling' => "Pulling image… done",
                 'running' => "Running on your server",
             ],
+        ],
+
+        // Between the privacy and the pricing sections. The names under it come
+        // from source/_press/selections.json. Never call them partners,
+        // customers or people who recommend Monica.
+        'press' => [
+            'title' => "People talk about us.",
+            'body' => "Since 2017, people all over the world have been writing about Monica and sharing their stories.",
+            'count' => ":count+ mentions across the web",
+            'link' => "Explore all mentions",
         ],
 
         // The prices themselves are not here: the Cloud card reads them from
@@ -5732,6 +5757,7 @@ return [
         'privacy' => "Privacy",
         'terms' => "Terms",
         'team' => "Team",
+        'press' => "Press & mentions",
         'support' => "Support",
         'status' => "Status",
         'about' => "About",
@@ -5975,6 +6001,116 @@ return [
             "Thanks for checking out the project.",
         ],
         'art' => "A globe seen from above the Atlantic: a panda under the Québec flag, another by the Eiffel Tower in France, and a paper plane flying the dotted line between them",
+    ],
+
+    // The press page, and the words its catalogue needs. What others wrote is
+    // not here: it is in source/_press/, titles as published.
+    'press' => [
+        'title' => "Monica around the world",
+        'lede' => "Since 2017, people around the world have been writing about Monica, sharing their experiences and helping others discover it.",
+
+        // Each goes after its number.
+        'figures' => ['mentions' => "mentions", 'sources' => "sources", 'languages' => "languages", 'countries' => "countries"],
+
+        'selected' => "Selected coverage",
+        'all' => "Explore all mentions",
+
+        'search' => "Search titles, sources, authors and descriptions",
+        'filters' => [
+            'category' => ['label' => "Category", 'all' => "All categories"],
+            'language' => ['label' => "Language", 'all' => "All languages"],
+            'country' => ['label' => "Country", 'all' => "All countries"],
+            'year' => ['label' => "Year", 'all' => "All years"],
+            'version' => ['label' => "Version of Monica", 'all' => "All versions"],
+        ],
+        'count' => ":count mentions",
+        'countFiltered' => ":count of :total mentions",
+        'clear' => "Clear search and filters",
+        'emptyTitle' => "Nothing matches",
+        'emptyBody' => "Try another word, or remove a filter.",
+
+        'categories' => [
+            'press' => "Press & media",
+            'reviews' => "Reviews & comparisons",
+            'personal-stories' => "Personal stories",
+            'tutorials' => "Tutorials & guides",
+            'videos' => "Videos",
+            'podcasts-talks' => "Podcasts & talks",
+            'community' => "Community discussions",
+            'directories' => "Directories & listings",
+            'open-source' => "Open-source ecosystem",
+            'archives' => "Archives",
+        ],
+
+        // One publication of each category, on the selected cards.
+        'types' => [
+            'press' => "Article",
+            'reviews' => "Review",
+            'personal-stories' => "Personal story",
+            'tutorials' => "Tutorial",
+            'videos' => "Video",
+            'podcasts-talks' => "Podcast or talk",
+            'community' => "Discussion",
+            'directories' => "Listing",
+            'open-source' => "Open source",
+            'archives' => "Archive",
+        ],
+
+        'relations' => ['team' => "By the Monica team", 'partner' => "By a partner", 'competitor' => "By a competitor", 'sponsored' => "Sponsored"],
+        'access' => ['paywalled' => "Subscribers only", 'restricted' => "Sign in to read"],
+
+        // Another address of the same publication, and its language.
+        'kinds' => ['reprint' => "Also published here", 'translation' => "Translation", 'recording' => "Recording", 'page' => "Related page"],
+        'kindLanguage' => ":kind (:language)",
+
+        'contribute' => [
+            'title' => "Have you written about Monica?",
+            'body' => "Let us know and we’ll add your publication to this page.",
+            'button' => "Suggest a publication",
+        ],
+
+        'kit' => [
+            'title' => "Press kit",
+            'lede' => "For journalists and anybody making something about Monica. For a question, :link.",
+            'contact' => "write to us",
+            'short' => "In one sentence",
+            'long' => "In a paragraph",
+            'longText' => "Monica is a personal CRM and database. It stores the people you know, the things you own, and everything you want to remember. Régis wrote the first version in 2017 to keep track of his own friends and family, and put the code on GitHub. He builds it with Alexis. Monica is open source under the AGPL: you can run it on your own server, or use the hosted version.",
+            'history' => "History and founders",
+            'historyText' => "Read :story and meet :team.",
+            'story' => "the story of Monica",
+            'team' => "Régis and Alexis",
+            'logoAlt' => "The Monica logo, a panda’s face",
+            'screenshotAlt' => "The dashboard of a Monica vault, with its timeline",
+            'files' => "Files to download",
+            'logo' => "Logo",
+            'pandas' => "Panda illustration",
+            'screenshots' => "Screenshots, sample data only",
+            'day' => "Day",
+            'night' => "Night",
+            'dashboard' => "Dashboard",
+            'list' => "Smart list",
+            'terms' => "Use them to talk about Monica. Please do not change them or suggest that we endorse what you publish.",
+        ],
+
+        // Codes of ISO 639 and ISO 3166, named as Unicode does. A code the
+        // catalogue uses and this list lacks fails the build.
+        'languages' => [
+            'de' => "German", 'en' => "English", 'es' => "Spanish", 'fr' => "French", 'id' => "Indonesian",
+            'ja' => "Japanese", 'nl' => "Dutch", 'pl' => "Polish", 'ru' => "Russian", 'sl' => "Slovenian",
+            'sv' => "Swedish", 'zh' => "Chinese",
+        ],
+        'countries' => [
+            'AE' => "United Arab Emirates", 'AT' => "Austria", 'AU' => "Australia", 'BE' => "Belgium",
+            'BR' => "Brazil", 'CA' => "Canada", 'CH' => "Switzerland", 'CN' => "China", 'CO' => "Colombia",
+            'CY' => "Cyprus", 'DE' => "Germany", 'EE' => "Estonia", 'ES' => "Spain", 'FR' => "France",
+            'GB' => "United Kingdom", 'HU' => "Hungary", 'ID' => "Indonesia", 'IE' => "Ireland", 'IL' => "Israel",
+            'IN' => "India", 'IT' => "Italy", 'JP' => "Japan", 'KE' => "Kenya", 'KH' => "Cambodia",
+            'LT' => "Lithuania", 'MA' => "Morocco", 'MT' => "Malta", 'MX' => "Mexico", 'NL' => "Netherlands",
+            'NO' => "Norway", 'NZ' => "New Zealand", 'PE' => "Peru", 'PL' => "Poland", 'RO' => "Romania",
+            'RS' => "Serbia", 'RU' => "Russia", 'SE' => "Sweden", 'SG' => "Singapore", 'SI' => "Slovenia",
+            'SV' => "El Salvador", 'TR' => "Türkiye", 'TW' => "Taiwan", 'US' => "United States", 'VE' => "Venezuela",
+        ],
     ],
 
     /**

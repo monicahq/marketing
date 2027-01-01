@@ -1,0 +1,66 @@
+[
+    {
+        "id": "astonishing-elixirs-2017-monica-in-my-life",
+        "source_id": "astonishing-elixirs",
+        "title": "A Little Bit of Monica in My Life",
+        "url": "https://ckhoward.github.io/post/a-little-bit-of-monica-in-my-life/",
+        "authors": [
+            "Chris Howard"
+        ],
+        "description": "What writing down everyday details about people could change, and what a data breach would reveal.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2017-06-13",
+        "tags": [
+            "privacy"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "laravel-news-2017-monica",
+        "source_id": "laravel-news",
+        "title": "Monica is a Laravel Powered Personal Relationship Manager",
+        "url": "https://laravel-news.com/monica/",
+        "authors": [
+            "Eric L. Barnes"
+        ],
+        "description": "A short introduction to Monica in the month of its public launch.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2017-06-22",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "desdelinux-2017-monica",
+        "source_id": "desdelinux",
+        "title": "Gestione sus relaciones personales con Mónica",
+        "url": "https://blog.desdelinux.net/gestione-relaciones-personales-monica/",
+        "alternate_urls": [
+            {
+                "url": "https://blog.desdelinux.net/sv/Hantera-personliga-relationer-Monica/",
+                "kind": "translation",
+                "language": "sv"
+            }
+        ],
+        "authors": [
+            "Luigys Toro"
+        ],
+        "description": "The author lost his Facebook account and the birthday reminders with it, which led him to Monica.",
+        "category": "press",
+        "language": "es",
+        "published_at": "2017-06-07",
+        "tags": [
+            "linux"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

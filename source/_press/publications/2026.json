@@ -1,0 +1,92 @@
+[
+    {
+        "id": "ergaster-2026-monica-crm-is-back",
+        "source_id": "ergaster",
+        "title": "Monica CRM is back",
+        "url": "https://ergaster.org/til/monica-crm-is-back/",
+        "authors": [
+            "Thibault Martin"
+        ],
+        "description": "Trying the preview of the new version on his own server and phone: what works, what still has wrinkles, and how it compares with the alternatives.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2026-12-14",
+        "monica_version": "6",
+        "tags": [
+            "self-hosting",
+            "carddav"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "kevin-quinn-2026-personal-relationship-manager",
+        "source_id": "kevin-quinn",
+        "title": "Finally building the Personal Relationship Manager I’ve always wanted",
+        "url": "https://kevinquinn.fun/blog/building-my-personal-crm/",
+        "authors": [
+            "Kevin Quinn"
+        ],
+        "description": "He explains why he is writing his own Android app, and where Monica stood among the tools he considered.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2026-11-24",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "zendot-2026-monica",
+        "source_id": "zendot",
+        "title": "Monica: An Open-Source Personal CRM for Remembering the People Who Matter",
+        "url": "https://www.zendot.org/en/posts/monicahq-monica",
+        "description": "What Monica is, what sets it apart and who it suits, on a site that presents open source projects to host yourself.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2026-09-21",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "mobileviews-2026-620",
+        "source_id": "mobileviews",
+        "title": "MobileViews 620: Jon’s walk-n-talk vidcast. Migrate away from Day One. A DIY self-interview CRM w/Obsidian",
+        "url": "https://www.mobileviews.com/blog/2026/07/26/mobileviews-620-jons-walk-n-talk-vidcast-migrate-away-from-day-one-a-diy-self-interview-crm-w-obsidian/",
+        "authors": [
+            "Jon Westfall"
+        ],
+        "description": "Jon Westfall explains the script that interviews him every week and records the answers in the Monica he hosts himself.",
+        "category": "podcasts-talks",
+        "language": "en",
+        "published_at": "2026-07-26",
+        "tags": [
+            "self-hosting",
+            "automation",
+            "obsidian"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "digital-ideas-2026-open-source-crms",
+        "source_id": "digital-ideas",
+        "title": "Open Source CRM’s and Marketing Automation (English)",
+        "url": "https://luma.com/568no7ok",
+        "authors": [
+            "Matteo Savio"
+        ],
+        "description": "The page of an online meetup that introduced several open source CRMs, Monica among them.",
+        "category": "podcasts-talks",
+        "language": "en",
+        "published_at": "2026-01-08",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "id": "lukas-rosenstock-2021-personal-crm-meetup",
+        "source_id": "lukas-rosenstock",
+        "title": "“What are the Personal CRM setups that different people use to make sense of their contacts?”",
+        "url": "https://lukasrosenstock.net/2021/02/13/what-are-the.html",
+        "authors": [
+            "Lukas Rosenstock"
+        ],
+        "description": "Notes from a meetup on personal CRMs where the author showed how he uses Monica. The post has no title, so its first sentence stands for it.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-02-13",
+        "tags": [
+            "meetup"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "will-webberley-2021-personal-relationships",
+        "source_id": "will-webberley",
+        "title": "Using Monica to Help Manage your Personal Relationships",
+        "url": "https://wilw.dev/blog/2021/02/07/monica-personal-crm/",
+        "authors": [
+            "Will Webberley"
+        ],
+        "description": "How he keeps track of birthdays, gifts and life events without Facebook, followed by notes on hosting Monica with Docker.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-02-07",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "marko-zivanovic-2021-host-it-myself",
+        "source_id": "marko-zivanovic",
+        "title": "Screw it, I’ll host it myself",
+        "url": "https://markozivanovic.com/screw-it-ill-host-it-myself/",
+        "authors": [
+            "Marko Zivanovic"
+        ],
+        "description": "A tour of the services he runs himself. In Monica he notes what he learns after meeting people and after long calls.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-04-07",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "benjamin-radan-2021-server",
+        "source_id": "benjamin-radan",
+        "url": "https://www.benjaminradan.de/was-laeuft-auf-meinen-servern-2021/",
+        "category": "personal-stories",
+        "language": "de",
+        "published_year": 2021,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "medevel-2021-monica",
+        "source_id": "medevel",
+        "title": "Monica is your own personal CRM solution",
+        "url": "https://medevel.com/monica-is-your-own-persona-crm-assistant-solution/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "An overview of Monica, its features and the people it is made for.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2021-11-17",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

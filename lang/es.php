@@ -15,6 +15,7 @@ return [
             'blog' => "Blog",
             'terms' => "Condiciones de uso",
             'team' => "Equipo",
+            'press' => "Prensa y menciones",
             'support' => "Soporte",
             'sales' => "Ventas",
             'compareDex' => "Monica frente a Dex",
@@ -118,6 +119,20 @@ return [
                 'title' => "Dos personas,",
                 'accent' => "una base de datos personal.",
                 'description' => "Cómo empezó el proyecto y por qué sigue siendo de código abierto, independiente y sin publicidad.",
+            ],
+        ],
+
+        'press' => [
+            'title' => "Prensa y menciones: lo que se escribe sobre Monica",
+            'description' => "Artículos, reseñas, tutoriales, vídeos y charlas sobre Monica desde 2017, en varios idiomas, con un kit de prensa para periodistas.",
+            'ogTitle' => "Monica en el mundo",
+            'ogDescription' => "Lo que se ha escrito y grabado sobre Monica desde 2017, y un kit de prensa.",
+
+            'ogImage' => [
+                'eyebrow' => "Prensa y menciones",
+                'title' => "Monica en",
+                'accent' => "el mundo.",
+                'description' => "Lo que se ha escrito y grabado sobre Monica desde 2017, y un kit de prensa.",
             ],
         ],
 
@@ -1295,6 +1310,16 @@ return [
                 'pulling' => "Descargando la imagen… listo",
                 'running' => "Funcionando en tu servidor",
             ],
+        ],
+
+        // Between the privacy and the pricing sections. The names under it come
+        // from source/_press/selections.json. Never call them partners,
+        // customers or people who recommend Monica.
+        'press' => [
+            'title' => "Se habla de nosotros.",
+            'body' => "Desde 2017, personas de todo el mundo escriben sobre Monica y comparten sus historias.",
+            'count' => ":count+ menciones en la web",
+            'link' => "Ver todas las menciones",
         ],
 
         // The prices themselves are not here: the Cloud card reads them from
@@ -5707,6 +5732,7 @@ return [
         'privacy' => "Privacidad",
         'terms' => "Condiciones de uso",
         'team' => "Equipo",
+        'press' => "Prensa y menciones",
         'support' => "Soporte",
         'status' => "Estado",
         'about' => "Sobre nosotros",
@@ -5933,6 +5959,116 @@ return [
             "Gracias por interesarte por el proyecto.",
         ],
         'art' => "Un globo terráqueo visto desde sobre el Atlántico: un panda bajo la bandera de Québec, otro junto a la torre Eiffel en Francia y un avión de papel que sigue la línea de puntos entre ambos",
+    ],
+
+    // The press page, and the words its catalogue needs. What others wrote is
+    // not here: it is in source/_press/, titles as published.
+    'press' => [
+        'title' => "Monica en el mundo",
+        'lede' => "Desde 2017, personas de todo el mundo escriben sobre Monica, comparten sus experiencias y ayudan a otras a descubrirla.",
+
+        // Each goes after its number.
+        'figures' => ['mentions' => "menciones", 'sources' => "fuentes", 'languages' => "idiomas", 'countries' => "países"],
+
+        'selected' => "Publicaciones destacadas",
+        'all' => "Ver todas las menciones",
+
+        'search' => "Buscar en títulos, fuentes, autores y descripciones",
+        'filters' => [
+            'category' => ['label' => "Categoría", 'all' => "Todas las categorías"],
+            'language' => ['label' => "Idioma", 'all' => "Todos los idiomas"],
+            'country' => ['label' => "País", 'all' => "Todos los países"],
+            'year' => ['label' => "Año", 'all' => "Todos los años"],
+            'version' => ['label' => "Versión de Monica", 'all' => "Todas las versiones"],
+        ],
+        'count' => ":count menciones",
+        'countFiltered' => ":count de :total menciones",
+        'clear' => "Borrar búsqueda y filtros",
+        'emptyTitle' => "Sin resultados",
+        'emptyBody' => "Prueba con otra palabra o quita un filtro.",
+
+        'categories' => [
+            'press' => "Prensa y medios",
+            'reviews' => "Reseñas y comparativas",
+            'personal-stories' => "Historias personales",
+            'tutorials' => "Tutoriales y guías",
+            'videos' => "Vídeos",
+            'podcasts-talks' => "Pódcasts y charlas",
+            'community' => "Debates de la comunidad",
+            'directories' => "Directorios y listados",
+            'open-source' => "Ecosistema de código abierto",
+            'archives' => "Archivos históricos",
+        ],
+
+        // One publication of each category, on the selected cards.
+        'types' => [
+            'press' => "Artículo",
+            'reviews' => "Reseña",
+            'personal-stories' => "Historia personal",
+            'tutorials' => "Tutorial",
+            'videos' => "Vídeo",
+            'podcasts-talks' => "Pódcast o charla",
+            'community' => "Debate",
+            'directories' => "Ficha",
+            'open-source' => "Código abierto",
+            'archives' => "Archivo histórico",
+        ],
+
+        'relations' => ['team' => "Del equipo de Monica", 'partner' => "De un socio", 'competitor' => "De un competidor", 'sponsored' => "Patrocinado"],
+        'access' => ['paywalled' => "Solo para suscriptores", 'restricted' => "Requiere iniciar sesión"],
+
+        // Another address of the same publication, and its language.
+        'kinds' => ['reprint' => "Publicado también aquí", 'translation' => "Traducción", 'recording' => "Grabación", 'page' => "Página relacionada"],
+        'kindLanguage' => ":kind (:language)",
+
+        'contribute' => [
+            'title' => "¿Has escrito sobre Monica?",
+            'body' => "Avísanos y añadiremos tu publicación a esta página.",
+            'button' => "Sugerir una publicación",
+        ],
+
+        'kit' => [
+            'title' => "Kit de prensa",
+            'lede' => "Para periodistas y cualquiera que prepare algo sobre Monica. Si tienes alguna pregunta, :link.",
+            'contact' => "escríbenos",
+            'short' => "En una frase",
+            'long' => "En un párrafo",
+            'longText' => "Monica es un CRM personal y una base de datos. Guarda a las personas que conoces, las cosas que tienes y todo lo que quieres recordar. Régis escribió la primera versión en 2017 para llevar la cuenta de sus propios amigos y su familia, y publicó el código en GitHub. La desarrolla con Alexis. Monica es de código abierto bajo licencia AGPL: puedes ejecutarla en tu propio servidor o usar la versión alojada.",
+            'history' => "Historia y fundadores",
+            'historyText' => "Lee :story y conoce a :team.",
+            'story' => "la historia de Monica",
+            'team' => "Régis y Alexis",
+            'logoAlt' => "El logotipo de Monica, la cara de un panda",
+            'screenshotAlt' => "El panel de una bóveda de Monica, con su cronología",
+            'files' => "Archivos para descargar",
+            'logo' => "Logotipo",
+            'pandas' => "Ilustración de pandas",
+            'screenshots' => "Capturas de pantalla, solo con datos de ejemplo",
+            'day' => "Día",
+            'night' => "Noche",
+            'dashboard' => "Panel",
+            'list' => "Lista inteligente",
+            'terms' => "Úsalos para hablar de Monica. Por favor, no los modifiques ni des a entender que respaldamos lo que publicas.",
+        ],
+
+        // Codes of ISO 639 and ISO 3166, named as Unicode does. A code the
+        // catalogue uses and this list lacks fails the build.
+        'languages' => [
+            'de' => "Alemán", 'en' => "Inglés", 'es' => "Español", 'fr' => "Francés", 'id' => "Indonesio",
+            'ja' => "Japonés", 'nl' => "Neerlandés", 'pl' => "Polaco", 'ru' => "Ruso", 'sl' => "Esloveno",
+            'sv' => "Sueco", 'zh' => "Chino",
+        ],
+        'countries' => [
+            'AE' => "Emiratos Árabes Unidos", 'AT' => "Austria", 'AU' => "Australia", 'BE' => "Bélgica",
+            'BR' => "Brasil", 'CA' => "Canadá", 'CH' => "Suiza", 'CN' => "China", 'CO' => "Colombia",
+            'CY' => "Chipre", 'DE' => "Alemania", 'EE' => "Estonia", 'ES' => "España", 'FR' => "Francia",
+            'GB' => "Reino Unido", 'HU' => "Hungría", 'ID' => "Indonesia", 'IE' => "Irlanda", 'IL' => "Israel",
+            'IN' => "India", 'IT' => "Italia", 'JP' => "Japón", 'KE' => "Kenia", 'KH' => "Camboya",
+            'LT' => "Lituania", 'MA' => "Marruecos", 'MT' => "Malta", 'MX' => "México", 'NL' => "Países Bajos",
+            'NO' => "Noruega", 'NZ' => "Nueva Zelanda", 'PE' => "Perú", 'PL' => "Polonia", 'RO' => "Rumanía",
+            'RS' => "Serbia", 'RU' => "Rusia", 'SE' => "Suecia", 'SG' => "Singapur", 'SI' => "Eslovenia",
+            'SV' => "El Salvador", 'TR' => "Turquía", 'TW' => "Taiwán", 'US' => "Estados Unidos", 'VE' => "Venezuela",
+        ],
     ],
 
     /**

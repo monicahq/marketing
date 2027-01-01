@@ -19,11 +19,16 @@ The rule is flat colour, no imagery. Every exception below is the owner's decisi
 
 Claude, OpenAI and Gemini on the API page (`_partials/api/brand.blade.php`, inline SVG, OpenAI's in `currentColor`, Gemini's gradients included); GitHub beside the star count and on its award badge (`_partials/github-mark.blade.php`); Docker's whale on its badge (`_partials/docker-mark.blade.php`, Simple Icons); the MCP clients on the AI memory page (`_partials/ai-memory/client-mark.blade.php`: Claude and ChatGPT reuse the API marks, Claude Code, Cursor and Codex from LobeHub Icons in `currentColor`).
 
+## The press page
+
+- **Flags of countries** (`_partials/flag.blade.php`, uppercase ISO codes) beside a publication's country, always with its name. The language menu has its own, in lowercase. No other page shows a country's flag.
+- **Logos of publications**: none until their permission is recorded in `logo_attribution` in `source/_press/sources.json`. Names stand as text until then.
+
 ## The pandas, the one illustration family
 
 Usually a day and a night version (two lazy `<img>`, `dark:hidden` and `hidden dark:block`) with `@2x` copies, in `assets/images/<area>/`:
 
-- footer (every page); homepage headline meadow (`home/meadow-day.webp`, `meadow-night.webp`, in `home/product.blade.php`); pricing headline; team mission globe; blog index rule (`blog-index/garden.webp`); cookie notice; AI memory hero and open-source section; personal data hero, and its dark ownership band (night only); MCP hero, and its dark self-hosting band (one picture); languages hero (one transparent picture); handbook introduction; contribute page (light only); sign-in page (party hat for the new Monica, armchair for classic); sales hero, team and closing; every guide (`guides/panda-day.webp`, `panda-night.webp`, one pair for all); vCard to CSV hero; the four award popovers on the homepage (`home/panda-throne-*`, `panda-desk-*`, `panda-cage-*`, `panda-whale-*`).
+- footer (every page); homepage headline meadow (`home/meadow-day.webp`, `meadow-night.webp`, in `home/product.blade.php`); pricing headline; team mission globe (also on the press page, without the two people); blog index rule (`blog-index/garden.webp`); cookie notice; AI memory hero and open-source section; personal data hero, and its dark ownership band (night only); MCP hero, and its dark self-hosting band (one picture); languages hero (one transparent picture); handbook introduction; contribute page (light only); sign-in page (party hat for the new Monica, armchair for classic); sales hero, team and closing; every guide (`guides/panda-day.webp`, `panda-night.webp`, one pair for all); vCard to CSV hero; the four award popovers on the homepage (`home/panda-throne-*`, `panda-desk-*`, `panda-cage-*`, `panda-whale-*`).
 - Light mode only until they get night versions: the blog index garden, the cookie notice and the contribute page.
 
 The CSV to vCard, vCard viewer and vCard merger pages have none yet.

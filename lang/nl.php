@@ -18,6 +18,7 @@ return [
             'blog' => "Blog",
             'terms' => "Gebruiksvoorwaarden",
             'team' => "Team",
+            'press' => "Pers en vermeldingen",
             'support' => "Support",
             'sales' => "Verkoop",
             'compareDex' => "Monica versus Dex",
@@ -121,6 +122,20 @@ return [
                 'title' => "Twee mensen,",
                 'accent' => "één persoonlijke database.",
                 'description' => "Hoe het project begon, en waarom het open source, onafhankelijk en vrij van advertenties blijft.",
+            ],
+        ],
+
+        'press' => [
+            'title' => "Pers en vermeldingen: wat mensen over Monica schrijven",
+            'description' => "Artikelen, reviews, tutorials, video’s en lezingen over Monica sinds 2017, in meerdere talen, met een persmap voor journalisten.",
+            'ogTitle' => "Monica over de hele wereld",
+            'ogDescription' => "Wat mensen sinds 2017 over Monica hebben geschreven en gefilmd, en een persmap.",
+
+            'ogImage' => [
+                'eyebrow' => "Pers en vermeldingen",
+                'title' => "Monica",
+                'accent' => "wereldwijd.",
+                'description' => "Wat mensen sinds 2017 over Monica hebben geschreven en gefilmd, en een persmap.",
             ],
         ],
 
@@ -1289,6 +1304,16 @@ return [
                 'pulling' => "Image ophalen… klaar",
                 'running' => "Draait op je eigen server",
             ],
+        ],
+
+        // Between the privacy and the pricing sections. The names under it come
+        // from source/_press/selections.json. Never call them partners,
+        // customers or people who recommend Monica.
+        'press' => [
+            'title' => "Mensen praten over ons.",
+            'body' => "Sinds 2017 schrijven mensen over de hele wereld over Monica en delen ze hun verhalen.",
+            'count' => ":count+ vermeldingen op het web",
+            'link' => "Bekijk alle vermeldingen",
         ],
 
         // The prices themselves are not here: the Cloud card reads them from
@@ -5694,6 +5719,7 @@ return [
         'privacy' => "Privacy",
         'terms' => "Voorwaarden",
         'team' => "Team",
+        'press' => "Pers en vermeldingen",
         'support' => "Support",
         'status' => "Status",
         'about' => "Over ons",
@@ -5930,6 +5956,116 @@ return [
             "Bedankt dat je een kijkje bij het project hebt genomen.",
         ],
         'art' => "Een wereldbol gezien vanaf boven de Atlantische Oceaan: een panda onder de vlag van Québec, een andere bij de Eiffeltoren in Frankrijk en een papieren vliegtuigje dat de stippellijn tussen beide volgt",
+    ],
+
+    // The press page, and the words its catalogue needs. What others wrote is
+    // not here: it is in source/_press/, titles as published.
+    'press' => [
+        'title' => "Monica over de hele wereld",
+        'lede' => "Sinds 2017 schrijven mensen over de hele wereld over Monica, delen ze hun ervaringen en helpen ze anderen om het te ontdekken.",
+
+        // Each goes after its number.
+        'figures' => ['mentions' => "vermeldingen", 'sources' => "bronnen", 'languages' => "talen", 'countries' => "landen"],
+
+        'selected' => "Uitgelichte publicaties",
+        'all' => "Bekijk alle vermeldingen",
+
+        'search' => "Zoek in titels, bronnen, auteurs en beschrijvingen",
+        'filters' => [
+            'category' => ['label' => "Categorie", 'all' => "Alle categorieën"],
+            'language' => ['label' => "Taal", 'all' => "Alle talen"],
+            'country' => ['label' => "Land", 'all' => "Alle landen"],
+            'year' => ['label' => "Jaar", 'all' => "Alle jaren"],
+            'version' => ['label' => "Versie van Monica", 'all' => "Alle versies"],
+        ],
+        'count' => ":count vermeldingen",
+        'countFiltered' => ":count van :total vermeldingen",
+        'clear' => "Zoekopdracht en filters wissen",
+        'emptyTitle' => "Niets gevonden",
+        'emptyBody' => "Probeer een ander woord of verwijder een filter.",
+
+        'categories' => [
+            'press' => "Pers en media",
+            'reviews' => "Reviews en vergelijkingen",
+            'personal-stories' => "Persoonlijke verhalen",
+            'tutorials' => "Tutorials en handleidingen",
+            'videos' => "Video’s",
+            'podcasts-talks' => "Podcasts en lezingen",
+            'community' => "Communitydiscussies",
+            'directories' => "Directory’s en overzichten",
+            'open-source' => "Open source-ecosysteem",
+            'archives' => "Archieven",
+        ],
+
+        // One publication of each category, on the selected cards.
+        'types' => [
+            'press' => "Artikel",
+            'reviews' => "Review",
+            'personal-stories' => "Persoonlijk verhaal",
+            'tutorials' => "Tutorial",
+            'videos' => "Video",
+            'podcasts-talks' => "Podcast of lezing",
+            'community' => "Discussie",
+            'directories' => "Directoryvermelding",
+            'open-source' => "Open source",
+            'archives' => "Archief",
+        ],
+
+        'relations' => ['team' => "Door het Monica-team", 'partner' => "Door een partner", 'competitor' => "Door een concurrent", 'sponsored' => "Gesponsord"],
+        'access' => ['paywalled' => "Alleen voor abonnees", 'restricted' => "Inloggen om te lezen"],
+
+        // Another address of the same publication, and its language.
+        'kinds' => ['reprint' => "Ook hier verschenen", 'translation' => "Vertaling", 'recording' => "Opname", 'page' => "Gerelateerde pagina"],
+        'kindLanguage' => ":kind (:language)",
+
+        'contribute' => [
+            'title' => "Heb je over Monica geschreven?",
+            'body' => "Laat het ons weten, dan zetten we je publicatie op deze pagina.",
+            'button' => "Publicatie voorstellen",
+        ],
+
+        'kit' => [
+            'title' => "Persmap",
+            'lede' => "Voor journalisten en iedereen die iets over Monica maakt. Heb je een vraag? Dan kun je :link.",
+            'contact' => "ons schrijven",
+            'short' => "In één zin",
+            'long' => "In één alinea",
+            'longText' => "Monica is een persoonlijke CRM en database. Het bewaart de mensen die je kent, de dingen die je hebt en alles wat je wilt onthouden. Régis schreef de eerste versie in 2017 om zijn eigen vrienden en familie bij te houden, en zette de code op GitHub. Hij bouwt eraan met Alexis. Monica is open source onder de AGPL: je kunt het op je eigen server draaien of de gehoste versie gebruiken.",
+            'history' => "Geschiedenis en oprichters",
+            'historyText' => "Lees :story en maak kennis met :team.",
+            'story' => "het verhaal van Monica",
+            'team' => "Régis en Alexis",
+            'logoAlt' => "Het logo van Monica, de kop van een panda",
+            'screenshotAlt' => "Het dashboard van een Monica-kluis, met de tijdlijn",
+            'files' => "Bestanden om te downloaden",
+            'logo' => "Logo",
+            'pandas' => "Panda-illustratie",
+            'screenshots' => "Screenshots, alleen voorbeeldgegevens",
+            'day' => "Dag",
+            'night' => "Nacht",
+            'dashboard' => "Dashboard",
+            'list' => "Slimme lijst",
+            'terms' => "Gebruik ze om over Monica te praten. Pas ze niet aan en wek niet de indruk dat wij onderschrijven wat je publiceert.",
+        ],
+
+        // Codes of ISO 639 and ISO 3166, named as Unicode does. A code the
+        // catalogue uses and this list lacks fails the build.
+        'languages' => [
+            'de' => "Duits", 'en' => "Engels", 'es' => "Spaans", 'fr' => "Frans", 'id' => "Indonesisch",
+            'ja' => "Japans", 'nl' => "Nederlands", 'pl' => "Pools", 'ru' => "Russisch", 'sl' => "Sloveens",
+            'sv' => "Zweeds", 'zh' => "Chinees",
+        ],
+        'countries' => [
+            'AE' => "Verenigde Arabische Emiraten", 'AT' => "Oostenrijk", 'AU' => "Australië", 'BE' => "België",
+            'BR' => "Brazilië", 'CA' => "Canada", 'CH' => "Zwitserland", 'CN' => "China", 'CO' => "Colombia",
+            'CY' => "Cyprus", 'DE' => "Duitsland", 'EE' => "Estland", 'ES' => "Spanje", 'FR' => "Frankrijk",
+            'GB' => "Verenigd Koninkrijk", 'HU' => "Hongarije", 'ID' => "Indonesië", 'IE' => "Ierland", 'IL' => "Israël",
+            'IN' => "India", 'IT' => "Italië", 'JP' => "Japan", 'KE' => "Kenia", 'KH' => "Cambodja",
+            'LT' => "Litouwen", 'MA' => "Marokko", 'MT' => "Malta", 'MX' => "Mexico", 'NL' => "Nederland",
+            'NO' => "Noorwegen", 'NZ' => "Nieuw-Zeeland", 'PE' => "Peru", 'PL' => "Polen", 'RO' => "Roemenië",
+            'RS' => "Servië", 'RU' => "Rusland", 'SE' => "Zweden", 'SG' => "Singapore", 'SI' => "Slovenië",
+            'SV' => "El Salvador", 'TR' => "Turkije", 'TW' => "Taiwan", 'US' => "Verenigde Staten", 'VE' => "Venezuela",
+        ],
     ],
 
     /**

@@ -1,0 +1,51 @@
+[
+    {
+        "id": "mikes-blog-2020-monicahq",
+        "source_id": "mikes-blog",
+        "title": "Stay on Top Of Your Relationships with MonicaHQ",
+        "url": "https://mikesblog.com/monicahq/",
+        "authors": [
+            "Michael Michelini"
+        ],
+        "description": "Why he left a paid service that would not export his birthdays, and the parts of Monica he uses on his own server.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2020-12-22",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "linux-pratique-2020-monica",
+        "source_id": "linux-pratique",
+        "title": "Gérez vos contacts personnels avec Monica",
+        "url": "https://connect.ed-diamond.com/Linux-Pratique/lphs-047/gerez-vos-contacts-personnels-avec-monica",
+        "category": "press",
+        "language": "fr",
+        "published_year": 2020,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "sales-success-stories-2020-86",
+        "source_id": "sales-success-stories",
+        "title": "86: The Single Most Time Conscious Salesperson with Matt Du Pont",
+        "url": "https://episodes.top1.fm/episode/86-the-single-most-time-conscious-salesperson-with-matt-du-pont",
+        "authors": [
+            "Matt Du Pont"
+        ],
+        "description": "A salesperson explains that Monica makes up for his memory with the people he meets outside of his sales.",
+        "category": "podcasts-talks",
+        "language": "en",
+        "published_at": "2020-02-04",
+        "tags": [
+            "work"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

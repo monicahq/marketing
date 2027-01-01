@@ -72,7 +72,7 @@
      * everything else is an ordinary WebPage, including a
      * post, which carries its BlogPosting as a separate node.
      */
-    $webPageType = ['blog' => 'CollectionPage', 'handbook' => 'CollectionPage', 'guides' => 'CollectionPage', 'team' => 'AboutPage', 'about' => 'AboutPage', 'support' => 'ContactPage'][$page->page] ?? 'WebPage';
+    $webPageType = ['blog' => 'CollectionPage', 'handbook' => 'CollectionPage', 'guides' => 'CollectionPage', 'press' => 'CollectionPage', 'team' => 'AboutPage', 'about' => 'AboutPage', 'support' => 'ContactPage'][$page->page] ?? 'WebPage';
 
     $structuredData = [
         '@context' => 'https://schema.org',

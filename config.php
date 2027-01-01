@@ -1564,6 +1564,19 @@ return [
             'ru' => 'instrumenty/obedinenie-vcard',
         ],
 
+        // "Monica around the world": everything others have published about
+        // Monica, from the catalogue in source/_press/, with the press kit.
+        'press' => [
+            'en' => 'press',
+            'fr' => 'presse',
+            'de' => 'presse',
+            'es' => 'prensa',
+            'pt' => 'imprensa',
+            'nl' => 'pers',
+            'zh' => 'press',
+            'ru' => 'pressa',
+        ],
+
         // How the project is run and why, as its maintainer writes it down.
         // Built from $handbookSlugs above, which names the locales its
         // articles are written in. The header and the footer link to it
@@ -1601,7 +1614,7 @@ return [
     'llms' => [
         'Product' => ['home', 'pricing', 'personalData', 'aiMemory', 'mcpServer', 'personalCrm'],
         'Features' => ['people', 'templates', 'details', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages'],
-        'Company' => ['about', 'team', 'contribute', 'support', 'changes', 'sales', 'signIn'],
+        'Company' => ['about', 'team', 'press', 'contribute', 'support', 'changes', 'sales', 'signIn'],
         'Compare' => ['compareDex', 'compareFolk', 'compareMesh'],
         'Tools' => ['vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger'],
         'Handbook' => ['handbook'],
@@ -1633,7 +1646,7 @@ return [
      * `pageless` needs none either, because it has no page to date.
      */
     'lastmod' => [
-        'home' => '2026-11-20',
+        'home' => '2027-01-01',
         'pricing' => '2026-11-20',
         'terms' => '2026-11-20',
         'team' => '2026-08-06',
@@ -1675,8 +1688,9 @@ return [
         'compareDex' => '2026-12-14',
         'compareFolk' => '2026-12-14',
         'compareMesh' => '2026-12-14',
-        'changes' => '2026-12-30',
+        'changes' => '2027-01-01',
         'signIn' => '2026-11-24',
+        'press' => '2027-01-01',
     ],
 
     // ------------------------------------------------------------------ links
@@ -1722,6 +1736,9 @@ return [
         // The footer's Status link: the uptime page.
         'status' => 'https://status.monicahq.com/',
         'skills' => 'https://github.com/monicahq/monica/tree/main/.claude',
+        // The press page's form to suggest a publication, in this site's own
+        // repository: .github/ISSUE_TEMPLATE/press-mention.yml.
+        'suggestMention' => 'https://github.com/monicahq/marketing/issues/new?template=press-mention.yml',
     ],
 
     // ---------------------------------------------------------------- support
@@ -1825,6 +1842,26 @@ return [
         };
 
         return $fill($value);
+    },
+
+    /**
+     * What others have published about Monica, for the press page and the
+     * homepage: `$page->press()->mentions`. Read and checked once per build,
+     * and an entry that breaks a rule stops it. See scripts/press/catalogue.php.
+     */
+    'press' => function () {
+        static $catalogue = null;
+
+        if ($catalogue === null) {
+            require_once __DIR__ . '/scripts/press/catalogue.php';
+            $catalogue = new PressCatalogue(__DIR__ . '/source/_press', __DIR__ . '/source/_partials/flag.blade.php');
+
+            foreach ($catalogue->warnings as $warning) {
+                echo "  [press] {$warning}\n";
+            }
+        }
+
+        return $catalogue;
     },
 
     /**

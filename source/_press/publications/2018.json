@@ -1,0 +1,66 @@
+[
+    {
+        "id": "merca20-2018-sitio-del-dia",
+        "source_id": "merca20",
+        "title": "Sitio del día: Un CRM para uso personal y con código abierto",
+        "url": "https://www.merca20.com/sitio-del-dia-un-crm-para-uso-personal-y-con-codigo-abierto/",
+        "authors": [
+            "Abrahami Jaramillo"
+        ],
+        "description": "The site of the day in a Mexican marketing magazine: birthdays, debts and anniversaries nobody should forget, hosted or on your own server.",
+        "category": "press",
+        "language": "es",
+        "published_at": "2018-07-25",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "synopsys-2018-rookies",
+        "source_id": "synopsys",
+        "url": "https://news.synopsys.com/2018-03-20-Synopsys-Announces-2018-Open-Source-Rookies-of-the-Year",
+        "category": "press",
+        "language": "en",
+        "published_year": 2018,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "linux-magazin-2018-rookies",
+        "source_id": "linux-magazin",
+        "title": "Synopsys kürt Open Source Rookies",
+        "url": "https://www.linux-magazin.de/news/synopsis-kuert-open-source-rookies/",
+        "authors": [
+            "Ulrich Bantle"
+        ],
+        "description": "News of the 2018 Open Source Rookies award, with Monica among the projects named.",
+        "category": "press",
+        "language": "de",
+        "published_at": "2018-04-10",
+        "tags": [
+            "award"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "tencent-cloud-2018-rookies",
+        "source_id": "tencent-cloud-developer",
+        "title": "Synopsys 选出 2018 年最具潜力与创新力开源项目",
+        "url": "https://developer.cloud.tencent.com/news/160134",
+        "authors": [
+            "开源中国"
+        ],
+        "description": "The 2018 Open Source Rookies in Chinese, from a text by OSChina. Monica is the sixth project.",
+        "category": "press",
+        "language": "zh",
+        "published_at": "2018-03-25",
+        "tags": [
+            "award"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

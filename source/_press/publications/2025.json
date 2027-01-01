@@ -1,0 +1,44 @@
+[
+    {
+        "id": "fluctlight-2025-monica-hq-chandler",
+        "source_id": "fluctlight",
+        "title": "Monica (HQ? Chandler?)",
+        "url": "https://fluctlight.net/monica",
+        "description": "A critical look at a project split at the time between two versions, which the author found too confusing to recommend.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-04-13",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "steven-glab-2025-foss-friday",
+        "source_id": "steven-glab",
+        "title": "FOSS Friday: Monica (Personal CRM)",
+        "url": "https://www.linkedin.com/pulse/foss-friday-monica-personal-crm-steven-glab-pajec",
+        "authors": [
+            "Steven Glab"
+        ],
+        "description": "Who needs a personal CRM and who does not, by somebody who struggles with birthdays and gifts. He also notes that development looked slow.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-11-22",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "devtrends-2025-monica",
+        "source_id": "devtrends",
+        "title": "Monica - Ваш личный CRM для жизни, чтобы ничего не забыть",
+        "url": "https://devtrends.ru/php/monicahq-monica",
+        "description": "A long presentation of Monica in a Russian catalogue of open source projects.",
+        "category": "directories",
+        "language": "ru",
+        "published_at": "2025-12-10",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

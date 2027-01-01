@@ -51,6 +51,7 @@
                 ['label' => $page->t('nav.resourcesMenu.guides.title'), 'href' => $page->route('guides')],
                 ['label' => $page->t('nav.handbook'), 'href' => $page->route('handbook', $handbookLocale), 'locale' => $handbookLocale],
                 ['label' => $page->t('footer.team'), 'href' => $page->route('team')],
+                ['label' => $page->t('footer.press'), 'href' => $page->route('press')],
                 ['label' => $page->t('nav.contribute'), 'href' => $page->route('contribute')],
                 ['label' => $page->t('footer.support'), 'href' => $page->route('support')],
                 ['label' => $page->t('footer.status'), 'href' => $page->links['status']],

@@ -1,0 +1,281 @@
+[
+    {
+        "id": "the-blue-book-relationship-management",
+        "source_id": "the-blue-book",
+        "title": "Relationship Management",
+        "url": "https://lyz-code.github.io/blue-book/relationship_management/",
+        "authors": [
+            "Lyz"
+        ],
+        "description": "A personal method for staying close to people. The author plans to move it to Monica, which is mentioned at the end.",
+        "category": "personal-stories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "charlie-taylor-notion-personal-crm",
+        "source_id": "charlie-taylor",
+        "url": "https://medium.com/%40ukcharlietaylor/using-notion-as-a-personal-crm-7c6ddd7c95a6",
+        "category": "personal-stories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "pikapods-monica-basics",
+        "source_id": "pikapods",
+        "title": "Get Started with Monica - A CRM for your Personal Relations",
+        "url": "https://help.pikapods.com/tutorials/productivity/monica-1-basics",
+        "description": "First steps in the application: adding a contact, a relationship and a life event. By a company that hosts open source applications.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "ciilii-monica",
+        "source_id": "ciilii",
+        "url": "https://bt.ciilii.com/show/news-1904.html",
+        "category": "directories",
+        "language": "zh",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "bypeople-monica",
+        "source_id": "bypeople",
+        "title": "Monica: CRM For Personal & Family Relationships",
+        "url": "https://www.bypeople.com/free-personal-crm/",
+        "description": "A short entry in a catalogue of resources for designers and developers.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "mikes-blog-monica-review-video",
+        "source_id": "mikes-blog",
+        "title": "Using Monica Personal CRM (Open Source, Review)",
+        "url": "https://www.youtube.com/watch?v=xprrUu-0ncg",
+        "authors": [
+            "Michael Michelini"
+        ],
+        "description": "A filmed review that goes with the post on his blog.",
+        "category": "videos",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "nathan-ganser-monica-review",
+        "source_id": "nathan-ganser",
+        "title": "Monica: Personal CRM Full Review",
+        "url": "https://www.youtube.com/watch?v=X_203WziBZo",
+        "authors": [
+            "Nathan Ganser"
+        ],
+        "description": "A filmed review by the founder of Nat, another personal CRM.",
+        "category": "videos",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "pikapods-monica-video",
+        "source_id": "pikapods",
+        "title": "Monica Open Source App: Manage Your Contacts with Ease",
+        "url": "https://www.youtube.com/watch?v=yYu4YYWXe6k",
+        "description": "A demonstration by a company that hosts open source applications.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "gitgenie-monica",
+        "source_id": "gitgenie",
+        "title": "How to Install & Use This Open-Source PRM (CRM) for Personal Connections",
+        "url": "https://www.youtube.com/watch?v=d2JBKG5cLo4",
+        "authors": [
+            "Pankaj Dadure"
+        ],
+        "description": "A video on installing and using Monica.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "codeaz-monica",
+        "source_id": "codeaz",
+        "title": "Monica: Free Personal CRM That Outshines Paid Subscriptions",
+        "url": "https://www.youtube.com/watch?v=QNCA5oH4hII",
+        "description": "A video that presents Monica as an alternative to paid services.",
+        "category": "videos",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "code-with-luis-monica",
+        "source_id": "code-with-luis",
+        "title": "Laravel: Monica CRM [Review del Código y Funcionamiento]",
+        "url": "https://www.youtube.com/watch?v=U9oLh5xRZzQ",
+        "description": "A review of how Monica works and of the Laravel code behind it.",
+        "category": "videos",
+        "language": "es",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "akamai-developers-monica-docker",
+        "source_id": "akamai-developers",
+        "title": "Monica Setup on Docker | A Personal Relationship Manager Open Source CRM",
+        "url": "https://www.youtube.com/watch?v=czhioZfyQ9I",
+        "description": "A video on setting up Monica with Docker.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "db-tech-monica-docker",
+        "source_id": "db-tech",
+        "title": "Monica PRM (Personal Relationship Manager) on Docker",
+        "url": "https://www.youtube.com/watch?v=tg8jszUvIqs",
+        "description": "A video on running Monica with Docker.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "strykerbytes-monica-portainer",
+        "source_id": "strykerbytes",
+        "title": "How to Install Monica on Docker using Portainer",
+        "url": "https://www.youtube.com/watch?v=b8W_WGrLtk8",
+        "description": "A video on installing Monica with Docker and Portainer.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "portainer"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "drivemeca-monica",
+        "source_id": "drivemeca",
+        "title": "Instala Monica CRM: La mejor alternativa Open Source",
+        "url": "https://www.youtube.com/watch?v=xKYWpPGUkCw",
+        "authors": [
+            "Manuel Cabrera Caballero"
+        ],
+        "description": "A video on installing Monica.",
+        "category": "videos",
+        "language": "es",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "steves-tech-stuff-monica",
+        "source_id": "steves-tech-stuff",
+        "title": "Deploying Monica CRM with Nginx via Portainer",
+        "url": "https://www.youtube.com/watch?v=c_oSVskJCjU",
+        "description": "A video on deploying Monica with Nginx and Portainer.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "portainer"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "deployn-monica",
+        "source_id": "deployn",
+        "title": "Dein eigenes CRM für Freunde: Monica PRM mit Docker",
+        "url": "https://www.youtube.com/watch?v=5gDtJ9Pwiyw",
+        "description": "A video on running Monica with Docker.",
+        "category": "videos",
+        "language": "de",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "compute-for-humans-self-hosted-apps",
+        "source_id": "compute-for-humans",
+        "title": "8 Free Self-Hosted Apps I Can’t Live Without (In 8 Minutes)",
+        "url": "https://www.youtube.com/watch?v=NjB3k9OesBg&t=186s",
+        "description": "A selection of eight applications to host yourself. Monica comes at 3:06.",
+        "category": "videos",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "dex-ten-personal-crms",
+        "source_id": "dex",
+        "title": "I Ranked the 10 Best Personal CRMs in 2026",
+        "url": "https://www.youtube.com/watch?v=Z0O5SYAZxVc&t=382s",
+        "description": "A ranking of personal CRMs by the publisher of one of them. Monica comes at 6:22.",
+        "category": "videos",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-01"
+    }
+]

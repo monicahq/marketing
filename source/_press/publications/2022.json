@@ -1,0 +1,66 @@
+[
+    {
+        "id": "paolo-belcastro-2022-atomic-review",
+        "source_id": "paolo-belcastro",
+        "title": "Atomic Review: Monica Personal CRM",
+        "url": "https://paolo.blog/atomic-review-monica-personal-crm/",
+        "authors": [
+            "Paolo Belcastro"
+        ],
+        "description": "A one minute review of the design, the speed and the features. He decides not to use it, and to keep an eye on it.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2022-02-22",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "t3n-2022-crm-fuers-privatleben",
+        "source_id": "t3n",
+        "title": "CRM fürs Privatleben: Monica hilft euch, dass nichts untergeht",
+        "url": "https://t3n.de/news/crm-fuers-privatleben-monica-open-source-organisation-1513454/",
+        "authors": [
+            "Elisabeth Urban"
+        ],
+        "description": "A presentation of Monica, of its two founders in Montreal and of the version they were working on at the time.",
+        "category": "press",
+        "language": "de",
+        "published_at": "2022-11-23",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "its-foss-2022-monica",
+        "source_id": "its-foss",
+        "title": "Monica: An Open-Source App for Personal Relationship Management",
+        "url": "https://itsfoss.com/monica/",
+        "authors": [
+            "Ankush Das"
+        ],
+        "description": "An introduction for Linux and open source readers: what Monica records, and how to host it or subscribe.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2022-12-02",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "ubunlog-2022-monica",
+        "source_id": "ubunlog",
+        "title": "Monica: Un interesante CRM personal de código abierto",
+        "url": "https://ubunlog.com/monica/",
+        "authors": [
+            "Jose Albert"
+        ],
+        "description": "A presentation of Monica and ten of its features, for Spanish speaking readers of a site about Ubuntu.",
+        "category": "press",
+        "language": "es",
+        "published_at": "2022-12-12",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    }
+]

@@ -27,7 +27,7 @@ One `@graph` per page, nodes referencing each other by `@id`. Site-wide nodes ke
 | :--- | :--- | :--- |
 | `Organization` | every page | `/#organization` |
 | `WebSite` | every page | `/#website` |
-| `WebPage` | every page (`CollectionPage` for the blog, handbook and guides indexes, `AboutPage` for team and about) | `<canonical>#webpage` |
+| `WebPage` | every page (`CollectionPage` for the blog, handbook and guides indexes and the press page, `AboutPage` for team and about) | `<canonical>#webpage` |
 | `BreadcrumbList` | more than one crumb (never the homepage) | `<canonical>#breadcrumb` |
 | `SoftwareApplication` | homepage, pricing and the product feature pages | `/#software` |
 | `BlogPosting` | posts, alongside their `WebPage` | `<canonical>#post` |

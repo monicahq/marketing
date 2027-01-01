@@ -33,6 +33,7 @@ return [
             'blog' => "博客",
             'terms' => "使用条款",
             'team' => "团队",
+            'press' => "媒体与报道",
             'support' => "支持",
             'sales' => "销售",
             'compareDex' => "Monica 对比 Dex",
@@ -141,6 +142,20 @@ return [
                 'title' => "两个人，",
                 'accent' => "一个个人数据库。",
                 'description' => "项目如何开始，以及它为何保持开源、独立、没有广告。",
+            ],
+        ],
+
+        'press' => [
+            'title' => "媒体与报道：大家笔下的 Monica",
+            'description' => "2017 年以来关于 Monica 的文章、评测、教程、视频和演讲，涵盖多种语言，另有供记者使用的媒体资料包。",
+            'ogTitle' => "世界各地的 Monica",
+            'ogDescription' => "2017 年以来大家为 Monica 写下和拍下的内容，以及一份媒体资料包。",
+
+            'ogImage' => [
+                'eyebrow' => "媒体与报道",
+                'title' => "Monica",
+                'accent' => "在世界各地。",
+                'description' => "2017 年以来大家为 Monica 写下和拍下的内容，以及一份媒体资料包。",
             ],
         ],
 
@@ -1313,6 +1328,16 @@ return [
                 'pulling' => "正在拉取镜像…… 完成",
                 'running' => "正在你的服务器上运行",
             ],
+        ],
+
+        // Between the privacy and the pricing sections. The names under it come
+        // from source/_press/selections.json. Never call them partners,
+        // customers or people who recommend Monica.
+        'press' => [
+            'title' => "大家在谈论我们。",
+            'body' => "2017 年以来，世界各地的人一直在写 Monica，分享自己的故事。",
+            'count' => "全网 :count+ 条报道",
+            'link' => "查看全部报道",
         ],
 
         // The prices themselves are not here: the Cloud card reads them from
@@ -5715,6 +5740,7 @@ return [
         'privacy' => "隐私",
         'terms' => "条款",
         'team' => "团队",
+        'press' => "媒体与报道",
         'support' => "支持",
         'status' => "状态",
         'about' => "关于",
@@ -5956,6 +5982,116 @@ return [
             "感谢你来了解这个项目。",
         ],
         'art' => "从大西洋上空看到的地球仪：一只熊猫在魁北克旗帜下，另一只在法国的埃菲尔铁塔旁，一架纸飞机沿着两者之间的虚线飞行",
+    ],
+
+    // The press page, and the words its catalogue needs. What others wrote is
+    // not here: it is in source/_press/, titles as published.
+    'press' => [
+        'title' => "世界各地的 Monica",
+        'lede' => "2017 年以来，世界各地的人一直在写 Monica，分享使用体验，帮助更多人发现它。",
+
+        // Each goes after its number.
+        'figures' => ['mentions' => "条报道", 'sources' => "个来源", 'languages' => "种语言", 'countries' => "个国家和地区"],
+
+        'selected' => "精选报道",
+        'all' => "查看全部报道",
+
+        'search' => "搜索标题、来源、作者和简介",
+        'filters' => [
+            'category' => ['label' => "类别", 'all' => "所有类别"],
+            'language' => ['label' => "语言", 'all' => "所有语言"],
+            'country' => ['label' => "国家和地区", 'all' => "所有国家和地区"],
+            'year' => ['label' => "年份", 'all' => "所有年份"],
+            'version' => ['label' => "Monica 版本", 'all' => "所有版本"],
+        ],
+        'count' => "共 :count 条报道",
+        'countFiltered' => ":total 条报道中的 :count 条",
+        'clear' => "清除搜索和筛选",
+        'emptyTitle' => "没有匹配的内容",
+        'emptyBody' => "换个词试试，或去掉一个筛选条件。",
+
+        'categories' => [
+            'press' => "新闻与媒体",
+            'reviews' => "评测与对比",
+            'personal-stories' => "个人故事",
+            'tutorials' => "教程与指南",
+            'videos' => "视频",
+            'podcasts-talks' => "播客与演讲",
+            'community' => "社区讨论",
+            'directories' => "目录与收录",
+            'open-source' => "开源生态",
+            'archives' => "存档",
+        ],
+
+        // One publication of each category, on the selected cards.
+        'types' => [
+            'press' => "文章",
+            'reviews' => "评测",
+            'personal-stories' => "个人故事",
+            'tutorials' => "教程",
+            'videos' => "视频",
+            'podcasts-talks' => "播客或演讲",
+            'community' => "讨论",
+            'directories' => "目录条目",
+            'open-source' => "开源",
+            'archives' => "存档",
+        ],
+
+        'relations' => ['team' => "Monica 团队发布", 'partner' => "合作伙伴发布", 'competitor' => "竞争对手发布", 'sponsored' => "赞助内容"],
+        'access' => ['paywalled' => "仅限订阅者", 'restricted' => "登录后阅读"],
+
+        // Another address of the same publication, and its language.
+        'kinds' => ['reprint' => "另见此处发布", 'translation' => "译文", 'recording' => "回放", 'page' => "相关页面"],
+        'kindLanguage' => ":kind（:language）",
+
+        'contribute' => [
+            'title' => "你写过 Monica 吗？",
+            'body' => "告诉我们，我们会把你的作品添加到本页。",
+            'button' => "提交作品",
+        ],
+
+        'kit' => [
+            'title' => "媒体资料包",
+            'lede' => "供记者以及任何正在创作 Monica 相关内容的人使用。如有问题，欢迎:link。",
+            'contact' => "给我们写信",
+            'short' => "一句话介绍",
+            'long' => "一段话介绍",
+            'longText' => "Monica 是一个个人 CRM 和数据库。它记下你认识的人、你拥有的东西，以及你想记住的一切。Régis 在 2017 年写出第一个版本，用来记录自己的朋友和家人，并把代码放到了 GitHub 上。他和 Alexis 一起开发 Monica。Monica 是开源的，采用 AGPL 许可：你可以在自己的服务器上运行它，也可以使用托管版。",
+            'history' => "历史与创始人",
+            'historyText' => "阅读 :story，认识 :team。",
+            'story' => "Monica 的故事",
+            'team' => "Régis 和 Alexis",
+            'logoAlt' => "Monica 的标志：一张熊猫脸",
+            'screenshotAlt' => "Monica 保险库的仪表盘及其时间线",
+            'files' => "可下载文件",
+            'logo' => "标志",
+            'pandas' => "熊猫插画",
+            'screenshots' => "截图，仅含示例数据",
+            'day' => "日间",
+            'night' => "夜间",
+            'dashboard' => "仪表盘",
+            'list' => "智能列表",
+            'terms' => "请用这些文件来介绍 Monica。请勿改动，也不要暗示我们认可你发布的内容。",
+        ],
+
+        // Codes of ISO 639 and ISO 3166, named as Unicode does. A code the
+        // catalogue uses and this list lacks fails the build.
+        'languages' => [
+            'de' => "德语", 'en' => "英语", 'es' => "西班牙语", 'fr' => "法语", 'id' => "印度尼西亚语",
+            'ja' => "日语", 'nl' => "荷兰语", 'pl' => "波兰语", 'ru' => "俄语", 'sl' => "斯洛文尼亚语",
+            'sv' => "瑞典语", 'zh' => "中文",
+        ],
+        'countries' => [
+            'AE' => "阿拉伯联合酋长国", 'AT' => "奥地利", 'AU' => "澳大利亚", 'BE' => "比利时",
+            'BR' => "巴西", 'CA' => "加拿大", 'CH' => "瑞士", 'CN' => "中国", 'CO' => "哥伦比亚",
+            'CY' => "塞浦路斯", 'DE' => "德国", 'EE' => "爱沙尼亚", 'ES' => "西班牙", 'FR' => "法国",
+            'GB' => "英国", 'HU' => "匈牙利", 'ID' => "印度尼西亚", 'IE' => "爱尔兰", 'IL' => "以色列",
+            'IN' => "印度", 'IT' => "意大利", 'JP' => "日本", 'KE' => "肯尼亚", 'KH' => "柬埔寨",
+            'LT' => "立陶宛", 'MA' => "摩洛哥", 'MT' => "马耳他", 'MX' => "墨西哥", 'NL' => "荷兰",
+            'NO' => "挪威", 'NZ' => "新西兰", 'PE' => "秘鲁", 'PL' => "波兰", 'RO' => "罗马尼亚",
+            'RS' => "塞尔维亚", 'RU' => "俄罗斯", 'SE' => "瑞典", 'SG' => "新加坡", 'SI' => "斯洛文尼亚",
+            'SV' => "萨尔瓦多", 'TR' => "土耳其", 'TW' => "台湾", 'US' => "美国", 'VE' => "委内瑞拉",
+        ],
     ],
 
     /**

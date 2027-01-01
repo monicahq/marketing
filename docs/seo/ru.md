@@ -1,6 +1,6 @@
 # Monica SEO sheets for ru
 
-These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 183 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -95,6 +95,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-a-new-version-is-coming-ru.jpg?v=1624375e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Скоро выйдет новая Monica |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/birthdays-in-other-calendars/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/birthdays-in-other-calendars/ |
+| Canonical | https://www.monicahq.com/ru/blog/birthdays-in-other-calendars/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Теперь вы можете записывать дни рождения в китайском, корейском, еврейском, исламском или персидском календаре — блог Monica |
+| Meta description | Храните день рождения или годовщину в том календаре, по которому их отмечают. Monica сама вычислит, на какой день по григорианскому календарю они приходятся каждый год, и напомнит вам в этот день. |
+| H1 | Теперь вы можете записывать дни рождения в китайском, корейском, еврейском, исламском или персидском календаре |
+| OG title | Теперь вы можете записывать дни рождения в китайском, корейском, еврейском, исламском или персидском календаре |
+| OG description | Храните день рождения или годовщину в том календаре, по которому их отмечают. Monica сама вычислит, на какой день по григорианскому календарю они приходятся каждый год, и напомнит вам в этот день. |
+| OG image | https://www.monicahq.com/og/blog-birthdays-in-other-calendars-ru.jpg?v=e216b9b0 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Теперь вы можете записывать дни рождения в китайском, корейском, еврейском, исламском или персидском календаре |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -232,6 +251,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/blog/docker-hub-rate-limit/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/docker-hub-rate-limit/ |
+| Canonical | https://www.monicahq.com/ru/blog/docker-hub-rate-limit/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Building Monica: наш набор тестов упёрся в лимит загрузок Docker Hub — блог Monica |
+| Meta description | Наш CI начал падать ещё до запуска первого теста из-за ответа 429 от Docker Hub. Почему так бывает на общих раннерах и какое небольшое изменение мы внесли, чтобы не зависеть от анонимных загрузок. |
+| H1 | Building Monica: наш набор тестов упёрся в лимит загрузок Docker Hub |
+| OG title | Building Monica: наш набор тестов упёрся в лимит загрузок Docker Hub |
+| OG description | Наш CI начал падать ещё до запуска первого теста из-за ответа 429 от Docker Hub. Почему так бывает на общих раннерах и какое небольшое изменение мы внесли, чтобы не зависеть от анонимных загрузок. |
+| OG image | https://www.monicahq.com/og/blog-docker-hub-rate-limit-ru.jpg?v=a5379f5e (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Building Monica: наш набор тестов упёрся в лимит загрузок Docker Hub |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/blog/documentation-translations/
 
 | Field | Content |
@@ -285,6 +323,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-ru.jpg?v=0c11825e (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Теперь вы можете показывать Gravatar контактов без фотографии |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/happy-new-year/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/happy-new-year/ |
+| Canonical | https://www.monicahq.com/ru/blog/happy-new-year/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | С Новым годом от команды Monica — блог Monica |
+| Meta description | Благодарность сообществу Monica, несколько слов о том, что мы создаём с августа, и наши пожелания на 2027 год. В январе мы вернёмся к работе на полной скорости. |
+| H1 | С Новым годом от команды Monica |
+| OG title | С Новым годом от команды Monica |
+| OG description | Благодарность сообществу Monica, несколько слов о том, что мы создаём с августа, и наши пожелания на 2027 год. В январе мы вернёмся к работе на полной скорости. |
+| OG image | https://www.monicahq.com/og/blog-happy-new-year-ru.jpg?v=af2a0b41 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | С Новым годом от команды Monica |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -593,6 +650,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /ru/blog/official-plugins/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/official-plugins/ |
+| Canonical | https://www.monicahq.com/ru/blog/official-plugins/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | У Monica появились официальные плагины для ChatGPT и Claude — блог Monica |
+| Meta description | Monica теперь есть в каталогах плагинов ChatGPT и Claude. Нажмите «Подключить», войдите в аккаунт, и ваш ассистент сможет делать всё, что можете вы в Monica. |
+| H1 | У Monica появились официальные плагины для ChatGPT и Claude |
+| OG title | У Monica появились официальные плагины для ChatGPT и Claude |
+| OG description | Monica теперь есть в каталогах плагинов ChatGPT и Claude. Нажмите «Подключить», войдите в аккаунт, и ваш ассистент сможет делать всё, что можете вы в Monica. |
+| OG image | https://www.monicahq.com/og/blog-official-plugins-ru.jpg?v=200c7709 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | У Monica появились официальные плагины для ChatGPT и Claude |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /ru/blog/open-to-everyone/
 
 | Field | Content |
@@ -684,6 +760,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-registration-is-closed-ru.jpg?v=666c675f (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Регистрация сейчас закрыта |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /ru/blog/smart-lists/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/blog/smart-lists/ |
+| Canonical | https://www.monicahq.com/ru/blog/smart-lists/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Теперь вы можете создавать умные списки, которые сами собирают людей — блог Monica |
+| Meta description | Опишите, кто должен попасть в список, например друзья, которых вы не видели три месяца, и Monica будет поддерживать его в актуальном состоянии по мере изменения ваших контактов. Больше не нужно добавлять людей вручную. |
+| H1 | Теперь вы можете создавать умные списки, которые сами собирают людей |
+| OG title | Теперь вы можете создавать умные списки, которые сами собирают людей |
+| OG description | Опишите, кто должен попасть в список, например друзья, которых вы не видели три месяца, и Monica будет поддерживать его в актуальном состоянии по мере изменения ваших контактов. Больше не нужно добавлять людей вручную. |
+| OG image | https://www.monicahq.com/og/blog-smart-lists-ru.jpg?v=86cb9cc3 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Теперь вы можете создавать умные списки, которые сами собирают людей |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -1502,6 +1597,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, ContactPage, BreadcrumbList |
 | Primary keyword | поддержка Monica |
 | Secondary keywords | помощь Monica, документация Monica |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
+
+## /ru/pressa/
+
+| Field | Content |
+| --- | --- |
+| Slug | /ru/pressa/ |
+| Canonical | https://www.monicahq.com/ru/pressa/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Пресса и упоминания: что пишут о Monica |
+| Meta description | Статьи, обзоры, руководства, видео и выступления о Monica с 2017 года на разных языках, а также пресс-кит для журналистов. |
+| H1 | Monica по всему миру |
+| OG title | Monica по всему миру |
+| OG description | Что писали и снимали о Monica с 2017 года, а также пресс-кит. |
+| OG image | https://www.monicahq.com/og/press-ru.jpg?v=e7ca4639 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica в прессе |
+| Secondary keywords | материалы для прессы Monica, статьи о Monica, отзывы о Monica |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/ru.php; retain the existing H1. |
 

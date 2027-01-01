@@ -1,6 +1,6 @@
 # Monica SEO sheets for zh
 
-These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 183 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -133,6 +133,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-a-new-version-is-coming-zh.jpg?v=ed9ad0f8 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 全新的 Monica 即将到来 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/birthdays-in-other-calendars/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/birthdays-in-other-calendars/ |
+| Canonical | https://www.monicahq.com/zh/blog/birthdays-in-other-calendars/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 现在你可以用农历、韩国农历、希伯来历、伊斯兰历或波斯历记录生日：Monica 博客 |
+| Meta description | 把生日或纪念日记在庆祝它的那种历法里。Monica 会算出它每年落在哪一天公历，并在那天提醒你。 |
+| H1 | 现在你可以用农历、韩国农历、希伯来历、伊斯兰历或波斯历记录生日 |
+| OG title | 现在你可以用农历、韩国农历、希伯来历、伊斯兰历或波斯历记录生日 |
+| OG description | 把生日或纪念日记在庆祝它的那种历法里。Monica 会算出它每年落在哪一天公历，并在那天提醒你。 |
+| OG image | https://www.monicahq.com/og/blog-birthdays-in-other-calendars-zh.jpg?v=963c1b42 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 现在你可以用农历、韩国农历、希伯来历、伊斯兰历或波斯历记录生日 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -270,6 +289,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/blog/docker-hub-rate-limit/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/docker-hub-rate-limit/ |
+| Canonical | https://www.monicahq.com/zh/blog/docker-hub-rate-limit/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Building Monica：我们的测试套件撞上了 Docker Hub 的拉取限制：Monica 博客 |
+| Meta description | CI 在一个测试都没跑之前就开始失败，原因是 Docker Hub 返回的 429。为什么共享 runner 上会出现这种情况，以及我们做的一处小改动，让我们不再依赖匿名拉取。 |
+| H1 | Building Monica：我们的测试套件撞上了 Docker Hub 的拉取限制 |
+| OG title | Building Monica：我们的测试套件撞上了 Docker Hub 的拉取限制 |
+| OG description | CI 在一个测试都没跑之前就开始失败，原因是 Docker Hub 返回的 429。为什么共享 runner 上会出现这种情况，以及我们做的一处小改动，让我们不再依赖匿名拉取。 |
+| OG image | https://www.monicahq.com/og/blog-docker-hub-rate-limit-zh.jpg?v=14448f71 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Building Monica：我们的测试套件撞上了 Docker Hub 的拉取限制 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/blog/documentation-translations/
 
 | Field | Content |
@@ -323,6 +361,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-zh.jpg?v=239c3f19 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 现在你可以为没有照片的联系人显示 Gravatar 头像了 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/happy-new-year/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/happy-new-year/ |
+| Canonical | https://www.monicahq.com/zh/blog/happy-new-year/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 来自 Monica 团队的新年祝福：Monica 博客 |
+| Meta description | 感谢 Monica 社区，聊聊我们自 8 月以来一直在打造的东西，并送上我们对 2027 年的祝愿。我们一月就会全速回归。 |
+| H1 | 来自 Monica 团队的新年祝福 |
+| OG title | 来自 Monica 团队的新年祝福 |
+| OG description | 感谢 Monica 社区，聊聊我们自 8 月以来一直在打造的东西，并送上我们对 2027 年的祝愿。我们一月就会全速回归。 |
+| OG image | https://www.monicahq.com/og/blog-happy-new-year-zh.jpg?v=ce17dff6 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 来自 Monica 团队的新年祝福 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -631,6 +688,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /zh/blog/official-plugins/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/official-plugins/ |
+| Canonical | https://www.monicahq.com/zh/blog/official-plugins/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica 现已推出 ChatGPT 和 Claude 的官方插件：Monica 博客 |
+| Meta description | Monica 现已上架 ChatGPT 和 Claude 的插件目录。点击“连接”并登录，你的助手就能做你在 Monica 中能做的一切。 |
+| H1 | Monica 现已推出 ChatGPT 和 Claude 的官方插件 |
+| OG title | Monica 现已推出 ChatGPT 和 Claude 的官方插件 |
+| OG description | Monica 现已上架 ChatGPT 和 Claude 的插件目录。点击“连接”并登录，你的助手就能做你在 Monica 中能做的一切。 |
+| OG image | https://www.monicahq.com/og/blog-official-plugins-zh.jpg?v=12ae6b1b (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica 现已推出 ChatGPT 和 Claude 的官方插件 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /zh/blog/open-to-everyone/
 
 | Field | Content |
@@ -722,6 +798,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-registration-is-closed-zh.jpg?v=775a8051 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | 目前暂停注册 |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /zh/blog/smart-lists/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/blog/smart-lists/ |
+| Canonical | https://www.monicahq.com/zh/blog/smart-lists/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | 现在你可以创建智能列表，让 Monica 替你把人聚在一起：Monica 博客 |
+| Meta description | 描述哪些人应该出现在列表里，比如三个月没见的朋友，Monica 会随着联系人的变化让列表保持最新。再也不用手动添加人了。 |
+| H1 | 现在你可以创建智能列表，让 Monica 替你把人聚在一起 |
+| OG title | 现在你可以创建智能列表，让 Monica 替你把人聚在一起 |
+| OG description | 描述哪些人应该出现在列表里，比如三个月没见的朋友，Monica 会随着联系人的变化让列表保持最新。再也不用手动添加人了。 |
+| OG image | https://www.monicahq.com/og/blog-smart-lists-zh.jpg?v=aab0bc29 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | 现在你可以创建智能列表，让 Monica 替你把人聚在一起 |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3155,6 +3250,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, SoftwareApplication |
 | Primary keyword | 个人信息管理软件 |
 | Secondary keywords | 个人数据管理, 个人数据库, 数字生活整理工具 |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
+
+## /zh/press/
+
+| Field | Content |
+| --- | --- |
+| Slug | /zh/press/ |
+| Canonical | https://www.monicahq.com/zh/press/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | 媒体与报道：大家笔下的 Monica |
+| Meta description | 2017 年以来关于 Monica 的文章、评测、教程、视频和演讲，涵盖多种语言，另有供记者使用的媒体资料包。 |
+| H1 | 世界各地的 Monica |
+| OG title | 世界各地的 Monica |
+| OG description | 2017 年以来大家为 Monica 写下和拍下的内容，以及一份媒体资料包。 |
+| OG image | https://www.monicahq.com/og/press-zh.jpg?v=1acac8e5 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica 媒体报道 |
+| Secondary keywords | Monica 媒体资料包, 关于 Monica 的文章, Monica 评测 |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/zh.php; retain the existing H1. |
 

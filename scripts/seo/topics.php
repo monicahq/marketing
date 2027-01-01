@@ -42,6 +42,7 @@ $english = [
     'compareFolk' => ['Monica vs folk', ['folk alternative', 'folk vs Monica personal CRM'], ['personal CRM vs team CRM', 'self-hosted folk alternative']],
     'compareMesh' => ['Monica vs Mesh', ['Clay.earth alternative', 'Mesh personal CRM alternative'], ['Clay personal CRM vs Monica', 'self-hosted Clay alternative']],
     'changes' => ['Monica website changes', ['Monica website changelog'], []],
+    'press' => ['Monica press', ['Monica press kit', 'articles about Monica'], ['Monica personal CRM reviews', 'Monica tutorials and videos']],
     'sales' => ['Monica sales', ['contact Monica sales', 'Monica demo'], []],
     'handbook' => ['Monica handbook', ['Monica project principles', 'running Monica'], ['independent open source project']],
     'guides' => ['Monica guides', ['practical guides to relationships', 'personal organization guides'], ['remember birthdays', 'keep in touch with friends']],
@@ -53,7 +54,7 @@ $english = [
 
 // Each line follows the route order below. These terms describe the existing
 // translated content; they do not add product claims to it.
-$keys = ['home', 'pricing', 'personalCrm', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides', 'vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger'];
+$keys = ['home', 'pricing', 'personalCrm', 'templates', 'details', 'reminders', 'timeline', 'relationships', 'vaults', 'sharing', 'api', 'privacyFeatures', 'languages', 'about', 'team', 'contribute', 'support', 'privacy', 'terms', 'blog', 'personalData', 'aiMemory', 'mcpServer', 'handbook', 'people', 'timelineReminders', 'possessions', 'inventory', 'locations', 'maintenanceLoans', 'knowledge', 'notes', 'lists', 'folders', 'signIn', 'sales', 'compareDex', 'compareFolk', 'compareMesh', 'changes', 'guides', 'vcardToCsv', 'csvToVcard', 'vcardViewer', 'vcardMerger', 'press'];
 $localized = [
     'fr' => <<<'TERMS'
 CRM personnel|base de données personnelle|CRM personnel open source
@@ -101,6 +102,7 @@ convertisseur vCard en CSV|convertir VCF en CSV|VCF vers Excel
 convertisseur CSV en vCard|convertir CSV en VCF|Excel vers vCard
 visionneuse vCard|ouvrir un fichier VCF en ligne|lire un fichier VCF
 fusion vCard|fusionner des fichiers VCF|combiner des fichiers vCard
+presse Monica|dossier de presse Monica|articles sur Monica|avis sur Monica
 TERMS,
     'de' => <<<'TERMS'
 persönliches CRM|persönliche Datenbank|Open-Source-CRM
@@ -148,6 +150,7 @@ vCard zu CSV Konverter|VCF in CSV umwandeln|VCF in Excel
 CSV zu vCard Konverter|CSV in VCF umwandeln|Excel in vCard
 vCard Viewer|VCF Datei online öffnen|VCF Datei anzeigen
 vCard zusammenführen|VCF-Dateien zusammenführen|vCard-Dateien kombinieren
+Monica Presse|Monica Pressekit|Artikel über Monica|Erfahrungen mit Monica
 TERMS,
     'es' => <<<'TERMS'
 CRM personal|base de datos personal|CRM personal de código abierto
@@ -195,6 +198,7 @@ convertidor de vCard a CSV|convertir VCF a CSV|VCF a Excel
 convertidor de CSV a vCard|convertir CSV a VCF|Excel a vCard
 visor de vCard|abrir archivo VCF en línea|ver archivo VCF
 unir vCard|unir archivos VCF|combinar archivos vCard
+prensa Monica|kit de prensa de Monica|artículos sobre Monica|opiniones sobre Monica
 TERMS,
     'pt' => <<<'TERMS'
 CRM pessoal|banco de dados pessoal|CRM pessoal de código aberto
@@ -242,6 +246,7 @@ conversor de vCard para CSV|converter VCF para CSV|VCF para Excel
 conversor de CSV para vCard|converter CSV para VCF|Excel para vCard
 visualizador de vCard|abrir arquivo VCF online|ver arquivo VCF
 juntar vCard|juntar arquivos VCF|combinar arquivos vCard
+imprensa Monica|kit de imprensa da Monica|artigos sobre a Monica|avaliações da Monica
 TERMS,
     'nl' => <<<'TERMS'
 persoonlijk CRM|persoonlijke database|open source persoonlijk CRM
@@ -289,6 +294,7 @@ vCard naar CSV converter|VCF naar CSV omzetten|VCF naar Excel
 CSV naar vCard converter|CSV naar VCF omzetten|Excel naar vCard
 vCard viewer|VCF bestand online openen|VCF bestand bekijken
 vCard samenvoegen|VCF-bestanden samenvoegen|vCard-bestanden combineren
+Monica pers|perskit van Monica|artikelen over Monica|ervaringen met Monica
 TERMS,
     'zh' => <<<'TERMS'
 个人 CRM|个人数据库|开源个人 CRM
@@ -336,6 +342,7 @@ vCard 转 CSV 工具|VCF 转 CSV|VCF 转 Excel
 CSV 转 vCard 工具|CSV 转 VCF|Excel 转 vCard
 vCard 查看器|在线打开 VCF 文件|查看 VCF 文件
 vCard 合并|合并 VCF 文件|合并多个 vCard 文件
+Monica 媒体报道|Monica 媒体资料包|关于 Monica 的文章|Monica 评测
 TERMS,
     'ru' => <<<'TERMS'
 персональная CRM|личная база данных|персональная CRM с открытым кодом
@@ -383,6 +390,7 @@ Monica и Mesh|альтернатива Clay.earth|альтернатива Mesh
 конвертер CSV в vCard|перевести CSV в VCF|Excel в vCard
 просмотр vCard|открыть файл VCF онлайн|просмотр файла VCF
 объединение vCard|объединить файлы VCF|склеить файлы vCard
+Monica в прессе|материалы для прессы Monica|статьи о Monica|отзывы о Monica
 TERMS,
 ];
 

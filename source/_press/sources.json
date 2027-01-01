@@ -1,0 +1,209 @@
+{
+    "akamai-developers": {
+        "name": "Akamai Developers",
+        "website_url": "https://www.youtube.com/@AkamaiDevelopers"
+    },
+    "astonishing-elixirs": {
+        "name": "AstonishingElixirs",
+        "website_url": "https://ckhoward.github.io/"
+    },
+    "benjamin-radan": {
+        "name": "Benjamin Radan",
+        "website_url": "https://www.benjaminradan.de/"
+    },
+    "bypeople": {
+        "name": "ByPeople",
+        "website_url": "https://www.bypeople.com/",
+        "country": "CO",
+        "country_source": "https://www.bypeople.com/about"
+    },
+    "charlie-taylor": {
+        "name": "Charlie Taylor on Medium"
+    },
+    "ciilii": {
+        "name": "西里网",
+        "website_url": "https://bt.ciilii.com/"
+    },
+    "code-with-luis": {
+        "name": "Code with Luis",
+        "website_url": "https://www.youtube.com/@codewithluis"
+    },
+    "codeaz": {
+        "name": "CodeAZ",
+        "website_url": "https://www.youtube.com/@codeaz95"
+    },
+    "compute-for-humans": {
+        "name": "Compute For Humans",
+        "website_url": "https://www.youtube.com/@computeforhumans"
+    },
+    "daniel-bachhuber": {
+        "name": "Daniel Bachhuber",
+        "website_url": "https://danielbachhuber.com/",
+        "country": "US",
+        "country_source": "https://danielbachhuber.com/"
+    },
+    "db-tech": {
+        "name": "DB Tech",
+        "website_url": "https://www.youtube.com/@DBTechYT"
+    },
+    "deployn": {
+        "name": "Deployn",
+        "website_url": "https://www.youtube.com/@deployn_de"
+    },
+    "desdelinux": {
+        "name": "Desde Linux",
+        "website_url": "https://blog.desdelinux.net/"
+    },
+    "devtrends": {
+        "name": "DevTrends",
+        "website_url": "https://devtrends.ru/"
+    },
+    "dex": {
+        "name": "Dex",
+        "website_url": "https://getdex.com/"
+    },
+    "digital-ideas": {
+        "name": "Digital Ideas",
+        "website_url": "https://luma.com/568no7ok"
+    },
+    "drivemeca": {
+        "name": "Manuel Cabrera Caballero",
+        "website_url": "https://www.youtube.com/@DriveMeca"
+    },
+    "ergaster": {
+        "name": "Ergaster",
+        "website_url": "https://ergaster.org/"
+    },
+    "fluctlight": {
+        "name": "素粒子",
+        "website_url": "https://fluctlight.net/"
+    },
+    "fosdem": {
+        "name": "FOSDEM",
+        "website_url": "https://fosdem.org/",
+        "country": "BE",
+        "country_source": "https://archive.fosdem.org/2019/about/"
+    },
+    "gitgenie": {
+        "name": "GitGenie",
+        "website_url": "https://www.youtube.com/@GitGenie"
+    },
+    "its-foss": {
+        "name": "It’s FOSS",
+        "website_url": "https://itsfoss.com/",
+        "country": "IN",
+        "country_source": "https://itsfoss.com/impressum/"
+    },
+    "kevin-quinn": {
+        "name": "Kevin Quinn",
+        "website_url": "https://kevinquinn.fun/",
+        "country": "US",
+        "country_source": "https://kevinquinn.fun/about"
+    },
+    "laravel-news": {
+        "name": "Laravel News",
+        "website_url": "https://laravel-news.com/"
+    },
+    "linux-magazin": {
+        "name": "Linux-Magazin",
+        "website_url": "https://www.linux-magazin.de/",
+        "country": "DE",
+        "country_source": "https://www.linux-magazin.de/impressum/"
+    },
+    "linux-pratique": {
+        "name": "Linux Pratique",
+        "website_url": "https://connect.ed-diamond.com/linux-pratique"
+    },
+    "lukas-rosenstock": {
+        "name": "Lukas Rosenstock’s Blog",
+        "website_url": "https://lukasrosenstock.net/"
+    },
+    "marko-zivanovic": {
+        "name": "Marko Zivanovic",
+        "website_url": "https://markozivanovic.com/",
+        "country": "DE",
+        "country_source": "https://markozivanovic.com/"
+    },
+    "medevel": {
+        "name": "MEDevel",
+        "website_url": "https://medevel.com/"
+    },
+    "merca20": {
+        "name": "Merca2.0",
+        "website_url": "https://www.merca20.com/",
+        "country": "MX",
+        "country_source": "https://www.merca20.com/privacidad/"
+    },
+    "mikes-blog": {
+        "name": "Mike’s Blog",
+        "website_url": "https://mikesblog.com/"
+    },
+    "mobileviews": {
+        "name": "MobileViews",
+        "website_url": "https://www.mobileviews.com/blog/"
+    },
+    "nathan-ganser": {
+        "name": "Nathan Ganser",
+        "website_url": "https://www.youtube.com/@nathanganser"
+    },
+    "paolo-belcastro": {
+        "name": "Paolo Belcastro",
+        "website_url": "https://paolo.blog/",
+        "country": "AT",
+        "country_source": "https://paolo.blog/"
+    },
+    "pikapods": {
+        "name": "PikaPods",
+        "website_url": "https://www.pikapods.com/"
+    },
+    "sales-success-stories": {
+        "name": "Sales Success Stories",
+        "website_url": "https://top1.fm/"
+    },
+    "spinach-forest": {
+        "name": "Spinach Forest",
+        "website_url": "https://records.dodgson.org/"
+    },
+    "steven-glab": {
+        "name": "Steven Glab on LinkedIn",
+        "website_url": "https://www.linkedin.com/in/stevenglab"
+    },
+    "steves-tech-stuff": {
+        "name": "Steve’s Tech Stuff",
+        "website_url": "https://www.youtube.com/@StevesTechStuff"
+    },
+    "strykerbytes": {
+        "name": "StrykerBytes",
+        "website_url": "https://www.youtube.com/@StrykerBytes"
+    },
+    "synopsys": {
+        "name": "Synopsys",
+        "website_url": "https://www.synopsys.com/"
+    },
+    "t3n": {
+        "name": "t3n",
+        "website_url": "https://t3n.de/",
+        "country": "DE",
+        "country_source": "https://t3n.de/impressum/"
+    },
+    "tencent-cloud-developer": {
+        "name": "腾讯云开发者社区",
+        "website_url": "https://developer.cloud.tencent.com/"
+    },
+    "the-blue-book": {
+        "name": "The Blue Book",
+        "website_url": "https://lyz-code.github.io/blue-book/"
+    },
+    "ubunlog": {
+        "name": "Ubunlog",
+        "website_url": "https://ubunlog.com/"
+    },
+    "will-webberley": {
+        "name": "Will Webberley",
+        "website_url": "https://wilw.dev/"
+    },
+    "zendot": {
+        "name": "Zendot",
+        "website_url": "https://zendot.org/"
+    }
+}

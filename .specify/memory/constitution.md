@@ -48,6 +48,11 @@ its route declares. Layouts MUST NOT be pinned to English label lengths. The lan
 `.claude/CLAUDE.md` (Chinese `zh-Hans` tag and spacing, Russian plurals phrased as label and number,
 the forms of address) are binding.
 
+One exception, the owner's decision of 2027-01-01: the description of a publication in the press
+catalogue (`source/_press/`) is written in English and MAY be published before its translations. A
+page in another language then shows the English text, marked `lang="en"`. Nothing else on that page,
+and no other text on the site, may use this exception.
+
 Rationale: an untranslated string is a broken page for part of the readers, and a page missing in one
 language is a dead link in every hreflang cluster that names it.
 
@@ -167,7 +172,8 @@ Copy on this site MUST NOT contradict them; when the application amends one, the
 - The layout is described in `.claude/CLAUDE.md` ("Where things go"). New work goes where that table
   says; a new top level directory, or a new place for copy, URLs or SEO, requires an amendment.
 - Copy lives in `lang/<locale>.php`, routes, helpers and locales in `config.php`, posts in
-  `source/_posts_<locale>/`, handbook articles in `source/_handbook_<locale>/`.
+  `source/_posts_<locale>/`, handbook articles in `source/_handbook_<locale>/`, the descriptions of
+  publications about Monica in `source/_press/`.
 - The support address is never written into a template, a `lang/` file or the JSON-LD.
 - Analytics MUST be cookieless and MUST load on the production domain only.
 
@@ -218,4 +224,4 @@ Compliance is reviewed at pull request time. A reviewer MUST be able to point at
 which of the eleven principles the change had to satisfy. Complexity that steps outside these
 principles MUST be justified in the pull request or removed.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-07 | **Last Amended**: 2026-12-07
+**Version**: 1.1.0 | **Ratified**: 2026-12-07 | **Last Amended**: 2027-01-01
