@@ -13,6 +13,7 @@
  */
 
 return [
+    ['at' => '2027-01-01 09:46', 'summary' => 'Published the post on why open source should stay open to external contributions in the age of AI, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-30 09:55', 'summary' => 'Published the New Year message from the Monica team, thanking the community and saying when development picks up again, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-18 13:07', 'summary' => 'Moved the post about our test suite running into Docker Hub’s pull limit to its real publication date, December 16, in every language.', 'pages' => ['blog']],
     ['at' => '2026-12-18 13:03', 'summary' => 'Published the post announcing Monica’s official plugins for ChatGPT and Claude, in every language.', 'pages' => ['blog']],
