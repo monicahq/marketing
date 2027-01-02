@@ -47,6 +47,16 @@
                 "url": "https://blog.desdelinux.net/sv/Hantera-personliga-relationer-Monica/",
                 "kind": "translation",
                 "language": "sv"
+            },
+            {
+                "url": "https://blog.desdelinux.net/nl/Beheer-persoonlijke-relaties-Monica/",
+                "kind": "translation",
+                "language": "nl"
+            },
+            {
+                "url": "https://blog.desdelinux.net/sl/Upravljajte-osebne-odnose-Monica/",
+                "kind": "translation",
+                "language": "sl"
             }
         ],
         "authors": [
@@ -62,5 +72,32 @@
         "status": "published",
         "verification_status": "verified",
         "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "hacker-news-2017-show-hn",
+        "source_id": "hacker-news",
+        "title": "Show HN: Monica, an open-source CRM to manage friends and family",
+        "url": "https://news.ycombinator.com/item?id=14497295",
+        "description": "The public launch of Monica, by its founder. More than five hundred comments debate the idea of a CRM for friends.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2017-06-06",
+        "relation": "team",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yunohost-forum-2017-package",
+        "source_id": "yunohost-forum",
+        "title": "[Monica] Personal Relationship Manager",
+        "url": "https://forum.yunohost.org/t/monica-personal-relationship-manager/3041",
+        "description": "The thread where the Monica package for YunoHost was announced, days after the public launch.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2017-06-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
     }
 ]

@@ -88,5 +88,1051 @@
         "status": "published",
         "verification_status": "verified",
         "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "schoenfelder-edv-2026-docker",
+        "source_id": "schoenfelder-edv",
+        "title": "Monica CRM mit Docker installieren: Persönliches CRM zum Verwalten von Kontakten",
+        "url": "https://s-edv.com/anleitungen/monica-crm-docker-persoenliches-crm",
+        "authors": [
+            "Marcel Schönfelder"
+        ],
+        "description": "A tested installation with Docker Compose and MariaDB, in German, with HTTPS, backups and closed registration.",
+        "category": "tutorials",
+        "language": "de",
+        "published_at": "2026-07-05",
+        "monica_version": "4.1.2",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "selfhosting-sh-2026-docker-compose",
+        "source_id": "selfhosting-sh",
+        "title": "Self-Hosting Monica CRM with Docker Compose",
+        "url": "https://selfhosting.sh/apps/monica/",
+        "authors": [
+            "Alex Thornton"
+        ],
+        "description": "Who Monica suits, and how to run it with Docker Compose.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2026-02-11",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howpremium-2026-ubuntu-vps",
+        "source_id": "howpremium",
+        "title": "How to Self-Host Monica Personal CRM on an Ubuntu VPS",
+        "url": "https://howpremium.com/how-to-self-host-monica-personal-crm-on-an-ubuntu-vps/",
+        "description": "How to run Monica with Docker Compose on an Ubuntu server, behind a reverse proxy.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2026-10-15",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "ubuntu"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "self-host-setup-2026-docker",
+        "source_id": "self-host-setup",
+        "title": "Self-Hosting Monica CRM: Personal Relationship Manager with Docker",
+        "url": "https://selfhostsetup.com/posts/self-hosting-monica-crm-personal-relationship-manager/",
+        "description": "A guide to deploying Monica with Docker, which opens with the names and birthdays everybody forgets.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2026-03-21",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "linuxserver-2026-deprecation",
+        "source_id": "linuxserver",
+        "title": "Monica Deprecation Notice",
+        "url": "https://info.linuxserver.io/issues/2026-07-03-monica/",
+        "description": "LinuxServer.io announces that it stops maintaining its own Monica image, for lack of development at the time.",
+        "category": "open-source",
+        "language": "en",
+        "published_at": "2026-07-03",
+        "tags": [
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "selfhosted-guides-2026-self-hosted-crm",
+        "source_id": "selfhosted-guides",
+        "title": "Monica: The Self-Hosted Personal CRM for Your Relationships",
+        "url": "https://www.selfhostedguides.com/monica-personal-crm/",
+        "description": "A guide that starts from the details people forget about each other, then hosts Monica to keep them.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2026-03-04",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "simafri-2026-managed-vps",
+        "source_id": "simafri",
+        "title": "Self-host Monica on a managed VPS: a personal CRM of your own",
+        "url": "https://www.simafri.com/en/guides/self-host-monica/",
+        "authors": [
+            "Simon Vasconcelos Lee"
+        ],
+        "description": "How to run the preview of version 6 on a managed server, including closed sign-ups and backups. By a hosting company.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2026-12-28",
+        "monica_version": "6",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-monica-review",
+        "source_id": "dex",
+        "title": "Monica Review 2026: Pricing, Features, and Who It's For",
+        "url": "https://getdex.com/blog/monica-review/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "A review by a competitor. It praises the depth of personal details, and finds the manual entry and the hosting demanding.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-04-06",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-dex-vs-monica",
+        "source_id": "dex",
+        "title": "Dex vs Monica: Best Personal CRM in 2026?",
+        "url": "https://getdex.com/blog/dex-vs-monica/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Dex compares itself with Monica: reminders and follow-ups on one side, a private record of family life on the other.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-07-07",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dextr-2026-monica-review",
+        "source_id": "dextr",
+        "title": "Monica CRM Review and Self-Hosting Options",
+        "url": "https://dextr.app/reviews/monica-review/",
+        "authors": [
+            "Phillip Parker"
+        ],
+        "description": "A review by the publisher of another personal CRM. It describes a structured memory of people, and notes that hosted registration was closed at the time.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-11-08",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dextr-2026-covve-vs-monica",
+        "source_id": "dextr",
+        "title": "Covve vs Monica",
+        "url": "https://dextr.app/comparisons/covve-vs-monica/",
+        "authors": [
+            "Phillip Parker"
+        ],
+        "description": "Covve’s habit of reaching out compared with Monica’s memory of people, by the publisher of a third application.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-11-10",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dench-2026-monica-review",
+        "source_id": "dench",
+        "title": "Monica CRM Review: Personal CRM Done Simply",
+        "url": "https://www.dench.com/blog/monica-crm-review",
+        "description": "A review that finds Monica focused and private, lists its limits, and says when to look elsewhere.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-03-26",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yourpond-2026-yourpond-vs-monica",
+        "source_id": "yourpond",
+        "title": "YourPond vs Monica: Which Personal CRM Should You Choose?",
+        "url": "https://www.yourpond.io/personal-crm-vs-monica",
+        "authors": [
+            "Emily Hyeamang"
+        ],
+        "description": "YourPond compares itself with Monica, and says where each one wins.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-05-26",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "front-of-mind-2026-front-of-mind-vs-monica",
+        "source_id": "front-of-mind",
+        "title": "FRONT OF MIND vs Monica: A Monica Personal CRM Alternative",
+        "url": "https://stayfrontofmind.com/blog/front-of-mind-vs-monica/",
+        "authors": [
+            "Brett Kaufman"
+        ],
+        "description": "The author of a competing application names what Monica does better, and what it leaves out.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-27",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "kinu-2026-monica-alternative",
+        "source_id": "kinu",
+        "title": "Monica CRM Alternative: Skip the Server, Keep the Privacy (2026)",
+        "url": "https://kinu.care/blog/monica-crm-alternative",
+        "authors": [
+            "Urh Meza"
+        ],
+        "description": "Kinu presents itself as an alternative for those who want privacy without running a server, and discusses the strengths of Monica.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-03-22",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "renou-2026-renou-vs-monica",
+        "source_id": "renou",
+        "title": "renou vs Monica",
+        "url": "https://renou.ai/compare/renou-vs-monica",
+        "description": "Renou, made for professional relationships, compares itself with Monica.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-03-22",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "betterpal-2026-monica-alternative",
+        "source_id": "betterpal",
+        "title": "Monica alternative: betterpal vs Monica CRM",
+        "url": "https://betterpal.app/learn/monica-alternative",
+        "description": "A native application for iPhone and Mac compares itself with Monica, which it recommends for open source and self-hosting.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-09-23",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "meaningful-2026-monica-vs-meaningful",
+        "source_id": "meaningful",
+        "title": "Monica vs Meaningful: Open-Source Personal CRM or a Hosted App?",
+        "url": "https://someaningful.com/blog/monica-personal-crm-vs-meaningful",
+        "authors": [
+            "Bogdan Tudorache"
+        ],
+        "description": "Meaningful compares its hosted application with Monica, for those who hesitate to run a server.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-11-30",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dhaga-2026-dhaga-vs-monica",
+        "source_id": "dhaga",
+        "title": "Dhaga vs Monica: Personal CRM Compared",
+        "url": "https://www.dhaga.app/blog/guides/dhaga-vs-monica",
+        "authors": [
+            "Anchit Shrivastava"
+        ],
+        "description": "A mature journal of relationships written by hand, compared with an application built on artificial intelligence, by the publisher of the second.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-07-24",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lifelong-network-2026-lifelong-vs-monica",
+        "source_id": "lifelong-network",
+        "title": "LifeLong Network vs Monica",
+        "url": "https://lifelong.network/compare/lifelong-vs-monica/",
+        "description": "LifeLong Network compares its voice notes for work contacts with Monica, which it sees as a log of personal life.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-01",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lifelong-network-2026-monica-alternative",
+        "source_id": "lifelong-network",
+        "title": "The best Monica alternative",
+        "url": "https://lifelong.network/alternatives/monica-alternative/",
+        "description": "LifeLong Network presents itself as an alternative for professional networks.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-01",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "folk-2026-top-5",
+        "source_id": "folk",
+        "title": "Le top 5 des CRM personnels pour vos relations",
+        "url": "https://www.folk.app/fr/articles/why-you-need-personal-crm",
+        "description": "Five personal CRMs compared in French by the publisher of one of them. Monica is fifth, for private relationships.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2026-12-07",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tera-chat-2026-comparison",
+        "source_id": "tera-chat",
+        "title": "Les meilleures applis de CRM personnel en 2026, comparées",
+        "url": "https://terachat.co/fr/blog/meilleur-crm-personnel-comparatif/",
+        "description": "A comparison in French by the publisher of one of the applications. Monica is its choice for privacy and control.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2026-10-20",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tera-chat-2026-friends",
+        "source_id": "tera-chat",
+        "title": "CRM personnel pour tes amis : comment garder le lien avec les gens que tu aimes",
+        "url": "https://terachat.co/fr/blog/crm-personnel-pour-amis-garder-le-lien/",
+        "description": "What a personal CRM for friends should know, and how five approaches compare. In French.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2026-10-20",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tera-chat-2026-dex-alternatives",
+        "source_id": "tera-chat",
+        "title": "Alternatives à Dex : des CRM personnels pour ceux qui ne vivent pas sur LinkedIn",
+        "url": "https://terachat.co/fr/blog/alternatives-a-dex-crm-personnel/",
+        "description": "Alternatives to Dex in French. Monica is suggested to those who care about privacy and accept to type.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2026-10-20",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wave-connect-2026-6-tools",
+        "source_id": "wave-connect",
+        "title": "Die besten persönlichen CRM-Tools 2026: 6 Apps im Praxistest",
+        "url": "https://wavecnct.com/de/blog/die-besten-personlichen-crm-tools-2026-6-apps-im-praxistest",
+        "authors": [
+            "George El-Hage"
+        ],
+        "description": "Six personal CRMs tested, in German. Monica is the choice for open source and control over your data.",
+        "category": "reviews",
+        "language": "de",
+        "published_at": "2026-02-16",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "relavo-2026-freelancers",
+        "source_id": "relavo",
+        "title": "Personal CRM: Kontakte pflegen als Selbstständiger",
+        "url": "https://relavo.de/personal-crm/",
+        "description": "How the self-employed can look after their contacts, in German. Monica appears in a table of tools that is not a ranking.",
+        "category": "reviews",
+        "language": "de",
+        "published_at": "2026-11-03",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "fit-small-business-2026-best-personal-crm",
+        "source_id": "fit-small-business",
+        "title": "Best Personal CRM Software for Small Businesses in 2026",
+        "url": "https://fitsmallbusiness.com/best-personal-crm/",
+        "authors": [
+            "Agatha Aviso"
+        ],
+        "description": "A comparison for small businesses, where Monica is recommended for relationships outside of sales.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-06-29",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "salesflare-2026-9-apps",
+        "source_id": "salesflare",
+        "title": "9 Best Personal CRM Apps for Keeping in Touch",
+        "url": "https://blog.salesflare.com/best-personal-crm",
+        "authors": [
+            "Jeroen Corthout"
+        ],
+        "description": "Nine applications scored on a grid. Monica is eighth, its reminders and logging being manual.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-12-16",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "onepagecrm-2026-7-tools",
+        "source_id": "onepagecrm",
+        "title": "7 Best Personal CRM Tools in 2026: Reviews, Cost, and Features",
+        "url": "https://www.onepagecrm.com/blog/best-personal-crm/",
+        "authors": [
+            "Samuel Oyebode"
+        ],
+        "description": "Seven tools reviewed by the publisher of one of them. Monica is the choice for users who care about privacy.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-04-17",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "outrightcrm-2026-what-is",
+        "source_id": "outrightcrm",
+        "title": "What Is Personal CRM? Features, benefits, and Top Platforms You Need",
+        "url": "https://store.outrightcrm.com/blog/what-is-personal-crm/",
+        "authors": [
+            "Ashish Dwivedi"
+        ],
+        "description": "What a personal CRM is, and a few products. Monica is named best open source platform.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-01-21",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "the-finance-base-2026-5-best",
+        "source_id": "the-finance-base",
+        "title": "5 Best Personal CRM Tools: Clay, Dex, Monica, folk and Covve",
+        "url": "https://thefinancebase.com/5-best-personal-crm-tools-in-2026/",
+        "description": "Five tools compared. Monica is third, for privacy and data ownership, with more setup and maintenance.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-01",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howpremium-2026-5-best",
+        "source_id": "howpremium",
+        "title": "5 Best Personal CRM Tools: Clay, Dex, Monica and More",
+        "url": "https://howpremium.com/5-best-personal-crm-tools-in-2026/",
+        "description": "Five tools compared. Monica is third, for those who put data ownership before ready made integrations.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-09-14",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "the-curio-post-2026-friends",
+        "source_id": "the-curio-post",
+        "title": "The App That Remembers Your Friends Better Than You Do: Personal CRM Tools That Actually Feel Human",
+        "url": "https://www.thecuriopost.com/post/the-app-that-remembers-your-friends-better-than-you-do-personal-crm-tools-that-actually-feel-human",
+        "description": "An article on applications that help people stay close to their friends. Monica feels like a private journal to the author, who warns that it takes effort.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-06-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "mogul-2026-6-apps",
+        "source_id": "mogul",
+        "title": "Personal CRM Apps in 2026: A Source-Checked Shortlist",
+        "url": "https://www.mogulnetworking.com/blog/best-personal-crm-apps",
+        "authors": [
+            "Chris Raroque"
+        ],
+        "description": "Six applications compared from their own documentation, by the publisher of one of them. Monica stands for inspectable code and personal details.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-08-20",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yourpond-2026-5-best",
+        "source_id": "yourpond",
+        "title": "The 5 Best Personal CRM Apps in 2026, Tested Hands-On",
+        "url": "https://www.yourpond.io/blog/best-personal-crm-apps-2026",
+        "authors": [
+            "Emily Hyeamang"
+        ],
+        "description": "Five applications tried by the publisher of one of them. Monica is found personal, and its hosting a responsibility.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-03-22",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dextr-2026-iphone",
+        "source_id": "dextr",
+        "title": "Best Personal CRM Apps for iPhone",
+        "url": "https://dextr.app/articles/best-personal-crm-apps-in-2026/",
+        "authors": [
+            "Phillip Parker"
+        ],
+        "description": "Personal CRMs for iPhone users. Monica is suggested, on the web, for open source and self-hosting.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-12-31",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dextr-2026-12-apps",
+        "source_id": "dextr",
+        "title": "12 Personal CRM Apps Compared",
+        "url": "https://dextr.app/comparisons/personal-crm-apps-compared/",
+        "authors": [
+            "Phillip Parker"
+        ],
+        "description": "A ranking by the publisher of the first application in it. Monica is twelfth, because registration was closed and hosting takes work.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-11-07",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "front-of-mind-2026-best-personal-crm",
+        "source_id": "front-of-mind",
+        "title": "Best Personal CRM in 2026 for People Paid by Their Network",
+        "url": "https://stayfrontofmind.com/blog/best-personal-crm/",
+        "authors": [
+            "Brett Kaufman"
+        ],
+        "description": "Seven tools judged on whether they tell you whom to contact today, by the publisher of one of them.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-27",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "vyakti-2026-freelancers",
+        "source_id": "vyakti",
+        "title": "The best personal CRM apps in 2026, compared for people who work for themselves",
+        "url": "https://vyakti.app/blog/best-personal-crm-apps/",
+        "authors": [
+            "Mandar Thosar"
+        ],
+        "description": "Applications compared for people who work for themselves, by the publisher of one of them. Monica suits those who want open source.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-12-06",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "articuler-2026-6-tools",
+        "source_id": "articuler",
+        "title": "Best Personal CRM in 2026: Dex, Mesh (Formerly Clay), Monica and More",
+        "url": "https://www.articuler.ai/resources/compare/best-personal-crm/",
+        "description": "Six ways of keeping track of people compared. Monica is named best for privacy.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-09-17",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lifelong-network-2026-relationship-tools",
+        "source_id": "lifelong-network",
+        "title": "Best relationship intelligence tools (2026)",
+        "url": "https://lifelong.network/best-relationship-intelligence-tools/",
+        "description": "Tools for professional relationships ranked by the publisher of one of them. Monica is the open source choice.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-01",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lifelong-network-2026-after-uphabit",
+        "source_id": "lifelong-network",
+        "title": "UpHabit has shut down: what to use instead",
+        "url": "https://lifelong.network/compare/lifelong-vs-uphabit/",
+        "description": "Where users of a service that closed can go. Monica is the answer for those who want to own their data.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-01",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-free",
+        "source_id": "dex",
+        "title": "7 Best Free Personal CRM Apps to Try in 2026",
+        "url": "https://getdex.com/blog/best-free-personal-crm/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Seven free applications, by the publisher of one of them. Monica comes first as the fully free option, if you host it.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-05-04",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-freelancers",
+        "source_id": "dex",
+        "title": "5 Best Personal CRMs for Freelancers (To Win More Clients)",
+        "url": "https://getdex.com/blog/5-best-personal-crms-for-freelancers-to-win-more-clients/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Five tools for freelancers, by the publisher of one of them. Monica is suggested to those whose client relationships are personal.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-02-16",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-networking",
+        "source_id": "dex",
+        "title": "10 Best Personal CRMs for Networking in 2026",
+        "url": "https://getdex.com/blog/personal-crm-for-networking/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Ten tools for networking, by the publisher of one of them. Monica is the only open source one on the list.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-01-16",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-6-types",
+        "source_id": "dex",
+        "title": "What Is a Personal CRM? Comparing 6 Types of Contact Systems",
+        "url": "https://getdex.com/blog/what-is-a-personal-crm/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Six ways of managing contacts. Monica represents open source software you host yourself.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-10-05",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2026-contact-management",
+        "source_id": "dex",
+        "title": "Contact Management Software: The 7 Best Options for 2026, Plus the Best Apps for iPhone and Android",
+        "url": "https://getdex.com/blog/contact-management-software/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "Seven contact managers, by the publisher of one of them. Monica is called a legitimate option for technical users.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2026-04-13",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "codot-2026-free-options",
+        "source_id": "codot",
+        "title": "Meilleure app de CRM personnel (2026) : options gratuites pour iPhone et Android",
+        "url": "https://codot.ai/fr/blog/voice-productivity-hacks/best-personal-crm-app-2026-free-options-for-iphone-and-android",
+        "description": "A comparison in French by the publisher of one of the applications. It notes that Monica had closed hosted registration during its rebuild.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2026-11-03",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "redreamality-2026-weekend",
+        "source_id": "redreamality",
+        "title": "Self-hosted open source worth a weekend: 8 notes on Automatisch, Monica, PeerServer, telegram-files, WsgiDAV and more",
+        "url": "https://dev.to/redreamality_dev/self-hosted-open-source-worth-a-weekend-8-notes-on-automatisch-monica-peerserver-i91",
+        "authors": [
+            "Redreamality"
+        ],
+        "description": "Notes on eight projects to host over a weekend, Monica being one of them.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2026-11-02",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "stackademic-2026-homelab",
+        "source_id": "stackademic",
+        "title": "The Ultimate Homelab Setup: Running 50+ Docker Containers on a Raspberry Pi",
+        "url": "https://stackademic.com/blog/the-ultimate-homelab-setup-running-50-docker-containers-on-a-raspberry-pi",
+        "description": "A tour of more than fifty services on one small computer. The author likes the idea of Monica, and admits lacking the discipline to write everything down.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2026-06-02",
+        "tags": [
+            "self-hosting",
+            "homelab",
+            "raspberry-pi"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "shikhar-sachdev-2026-i-hate-personal-crms",
+        "source_id": "shikhar-sachdev",
+        "title": "I Hate Personal CRMs. I Might Need One.",
+        "url": "https://shikharsachdev.substack.com/p/i-hate-personal-crms-i-might-need",
+        "authors": [
+            "Shikhar Sachdev"
+        ],
+        "description": "Why does organizing friendships feel embarrassing? The author jokes about the promises of Monica, then wonders whether such help is a bad thing.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2026-06-19",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "memorypilot-2026-personal-crm",
+        "source_id": "memorypilot",
+        "title": "Encore oublié le prénom de ses enfants ? Ce n’est pas ta mémoire : il te faut un CRM personnel (et non, ce n’est pas glauque)",
+        "url": "https://www.memorypilot.fr/blog/crm-personnel",
+        "authors": [
+            "Brian-Clarky Biendou"
+        ],
+        "description": "Why write down what matters to the people close to you, in French. Monica and Dex are named as the dedicated applications.",
+        "category": "press",
+        "language": "fr",
+        "published_at": "2026-11-15",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "alex-harris-2026-ai-saas",
+        "source_id": "alex-harris",
+        "title": "AI isn’t just killing SaaS - it’s killing AI tools too. I know because I’m doing it.",
+        "url": "https://alexdharris.substack.com/p/ai-isnt-just-killing-saas-its-killing",
+        "authors": [
+            "Alex Harris"
+        ],
+        "description": "He replaced several applications with tools of his own. A text file kept by an assistant stands in for Clay, Dex or Monica.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2026-02-18",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "leo-riviera-2026-moving-with-intent",
+        "source_id": "leo-riviera",
+        "title": "2026: moving with intent",
+        "url": "https://blog.cowsay.io/2026-moving-with-intent/",
+        "authors": [
+            "Leo Riviera"
+        ],
+        "description": "A personal manifesto for the year. He considers hosting Monica to remember the people he knows, and how he knows them.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2026-01-05",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2026-rebuilding",
+        "source_id": "hacker-news",
+        "title": "We are rebuilding Monica",
+        "url": "https://news.ycombinator.com/item?id=49509655",
+        "description": "Readers question the decision to start again from scratch.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2026-08-31",
+        "relation": "team",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2026-new-version",
+        "source_id": "hacker-news",
+        "title": "New version of Monica, the personal CRM",
+        "url": "https://news.ycombinator.com/item?id=50893978",
+        "description": "Reactions to the new version. One reader, tired of waiting, had built a replacement.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2026-12-14",
+        "relation": "team",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "forums-du-libre-2026-simple-crm",
+        "source_id": "forums-du-libre",
+        "title": "Des suggestions de CRM \"simple\"?",
+        "url": "https://forumsdulibre.quebec/t/des-suggestions-de-crm-simple/1552/19",
+        "authors": [
+            "millette"
+        ],
+        "description": "An answer in a French speaking forum from Quebec recommends Monica as made there.",
+        "category": "community",
+        "language": "fr",
+        "published_at": "2026-09-22",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "arxiv-2026-envpilot",
+        "source_id": "arxiv",
+        "title": "EnvPilot: Systematic Design and Evaluation of an Experience-Augmented Agent for Software Environment Setup",
+        "url": "https://arxiv.org/pdf/2609.07357#page=44",
+        "description": "Research on agents that set up software by themselves. Monica is in the list of repositories studied.",
+        "category": "open-source",
+        "language": "en",
+        "published_year": 2026,
+        "country": "CN",
+        "country_source": "https://arxiv.org/pdf/2609.07357",
+        "tags": [
+            "research"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "krazybean-2026-untangled",
+        "source_id": "krazybean",
+        "title": "Untangled",
+        "url": "https://dev.to/krazybean/untangled-28jm",
+        "authors": [
+            "krazybean"
+        ],
+        "description": "The author of a tool that draws the dependencies of a program tries it on the code of Monica.",
+        "category": "open-source",
+        "language": "en",
+        "published_at": "2026-10-22",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "noureddine-ramdi-2026-design",
+        "source_id": "noureddine-ramdi",
+        "title": "Every time you try to build a personal CRM, you hit complex domain logic and data consistency challenges",
+        "url": "https://www.linkedin.com/posts/noureddine-ramdi_every-time-you-try-to-build-a-personal-crm-activity-7456824559875432448-JgHq",
+        "authors": [
+            "Noureddine R."
+        ],
+        "description": "A comment on the design of Monica and on how its data is organized.",
+        "category": "open-source",
+        "language": "en",
+        "published_at": "2026-05-03",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pickopensource-2026-monica",
+        "source_id": "pickopensource",
+        "title": "Monica",
+        "url": "https://pickopensource.com/fr/project/monica",
+        "description": "A presentation in French, with installation and alternatives.",
+        "category": "directories",
+        "language": "fr",
+        "published_at": "2026-09-18",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "infraverket-2026-monica",
+        "source_id": "infraverket",
+        "title": "Monica",
+        "url": "https://infraverket.eu/programvara/monica/",
+        "description": "A long entry in Swedish on what Monica records, how to host it and its interfaces.",
+        "category": "directories",
+        "language": "sv",
+        "published_at": "2026-12-29",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unsubbed-2026-monica",
+        "source_id": "unsubbed",
+        "title": "Monica",
+        "url": "https://unsubbed.co/tools/monica/",
+        "authors": [
+            "Ivan Protsko"
+        ],
+        "description": "A long review, with the people Monica suits best.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2026-03-18",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "weekly-project-news-2026-report",
+        "source_id": "weekly-project-news",
+        "title": "Weekly GitHub Report for Monica: September 21, 2026 - September 28, 2026 (20:38:50)",
+        "url": "https://buttondown.com/weekly-project-news/archive/weekly-github-report-for-monica-september-21-2026-6933/",
+        "description": "A series of automatic reports on the activity of the Monica repository. This is the latest one found.",
+        "category": "archives",
+        "language": "en",
+        "published_year": 2026,
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
     }
 ]

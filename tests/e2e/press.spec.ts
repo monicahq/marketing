@@ -52,8 +52,10 @@ test('combines a search with filters, in an address that gives the same result e
 test('finds a tag no row shows, and a word without its accent', async ({ page }) => {
     await open(page, '/en/press/');
     await search(page).fill('carddav');
-    await expect(visible(page)).toHaveCount(1);
-    await expect(visible(page)).not.toContainText(/carddav/i);
+    const tagged = page.locator('#ergaster-2026-monica-crm-is-back');
+    await expect(tagged).toBeVisible();
+    await expect(tagged).not.toContainText(/carddav/i);
+    await expect(page.locator('#deployn-monica')).toBeHidden();
 
     await search(page).fill('codigo revision');
     await expect(visible(page)).toHaveCount(0);

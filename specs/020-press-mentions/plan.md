@@ -81,7 +81,7 @@ specs/020-press-mentions/import.csv     one line per census address: number, add
 2. Page and head in English, then eight languages.
 3. Homepage section, search and filters, selection.
 4. Press kit, contribution form, weekly procedure.
-5. Census entries 001 to 050, which hold the press and the personal stories, then the launch: a page announcing ten mentions would prove the opposite of what it says.
+5. The whole census, entries 001 to 411, then the launch: a page announcing ten mentions would prove the opposite of what it says.
 6. The rest of the census in batches of about 50, one pull request each. The person approving a batch gives the human validation of FR-008.
 
 ## Complexity Tracking

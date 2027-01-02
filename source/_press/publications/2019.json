@@ -41,5 +41,44 @@
         "status": "published",
         "verification_status": "verified",
         "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "hacker-news-2019-open-source-personal-crm",
+        "source_id": "hacker-news",
+        "title": "Monica: Open-source personal CRM",
+        "url": "https://news.ycombinator.com/item?id=21850155",
+        "description": "How people remember the names that matter, especially once children arrive.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-12-21",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2019-ask-2019",
+        "source_id": "hacker-news",
+        "title": "Ask HN: What do you use as your personal CRM?",
+        "url": "https://news.ycombinator.com/item?id=19650368",
+        "description": "A question to all. One answer comes from somebody who pays for Monica and uses it heavily.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-04-13",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "mac-power-users-2019-personal-crm",
+        "source_id": "mac-power-users",
+        "title": "A personal CRM - can't find a good solution",
+        "url": "https://talk.macpowerusers.com/t/a-personal-crm-cant-find-a-good-solution/10519",
+        "description": "Somebody looks for a place to keep notes on friends and family, and finds the Monica of the time clunky.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-01-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
     }
 ]

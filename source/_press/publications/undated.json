@@ -277,5 +277,2172 @@
         "status": "published",
         "verification_status": "partial",
         "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "underpath-synology",
+        "source_id": "underpath",
+        "title": "Monica on Synology",
+        "url": "https://github.com/Underpath/Monica_on_Synology",
+        "description": "Installation notes for a Synology NAS, kept in a GitHub repository.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "synology"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "selfhost-recipes-docker-compose",
+        "source_id": "selfhost-recipes",
+        "title": "Monica Personal CRM",
+        "url": "https://selfhostrecipes.com/productivity/monica-crm",
+        "description": "A Docker Compose recipe for Monica with its database, and a log of the versions tested.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "keepittechie-docker-compose",
+        "source_id": "keepittechie",
+        "title": "Monica CRM Service with Docker Compose",
+        "url": "https://wiki.kitpro.us/en/services/monica",
+        "description": "A wiki page that describes a Docker Compose setup with Apache and MariaDB.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "laradock-docker",
+        "source_id": "laradock",
+        "title": "Run Monica CRM on Docker",
+        "url": "https://laradock.io/docs/monica-crm-on-docker/",
+        "authors": [
+            "Mahmoud Zalt"
+        ],
+        "description": "What Monica needs to run, and how to provide it with Laradock, a set of Docker containers for PHP projects.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "the-blue-book-installation",
+        "source_id": "the-blue-book",
+        "title": "Monica",
+        "url": "https://lyz-code.github.io/blue-book/linux/monica/",
+        "authors": [
+            "Lyz"
+        ],
+        "description": "Personal notes on installing Monica with Docker, by an author who keeps a public notebook.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "framework-repositories-docker",
+        "source_id": "framework-repositories",
+        "title": "Monica Docker",
+        "url": "https://frameworks.readthedocs.io/en/latest/framework/crm/monicaDocker.html",
+        "description": "A short page of commands to start Monica and its database with Docker.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "levelrail-docker",
+        "source_id": "levelrail",
+        "title": "Self-host Monica with Docker",
+        "url": "https://docs.levelrail.com/self-host/monica",
+        "description": "A page of the Levelrail documentation on hosting Monica with Docker.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tiredofit-docker-image",
+        "source_id": "tiredofit",
+        "title": "docker-monica",
+        "url": "https://github.com/tiredofit/docker-monica",
+        "description": "An independent Docker image for Monica. Its author archived the repository in May 2026.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "superstrong-docker",
+        "source_id": "superstrong",
+        "title": "Installing Monica on Docker",
+        "url": "https://github.com/superstrong/monica-wiki/blob/master/Installing-Monica-on-Docker.md",
+        "description": "A page of a community wiki on installing Monica with Docker.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "linuxserver-docker-image",
+        "source_id": "linuxserver",
+        "title": "linuxserver/monica",
+        "url": "https://docs.linuxserver.io/deprecated_images/docker-monica/",
+        "description": "The documentation of the Docker image that LinuxServer.io used to maintain. The image is deprecated.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howtoforge-ubuntu-18-04",
+        "source_id": "howtoforge",
+        "title": "How to Install Monica Personal Relationship Manager on Ubuntu 18.04 LTS",
+        "url": "https://www.howtoforge.com/how-to-install-monica-on-ubuntu-1804/",
+        "authors": [
+            "Hitesh Jethva"
+        ],
+        "description": "A manual installation on Ubuntu 18.04, with Nginx, MariaDB and PHP.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "ubuntu",
+            "nginx"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howtoforge-debian-11",
+        "source_id": "howtoforge",
+        "title": "How to Install Monica Personal Relationship Manager on Debian 11",
+        "url": "https://www.howtoforge.com/how-to-install-monica-personal-crm-on-debian-11/",
+        "authors": [
+            "Arvid L"
+        ],
+        "description": "A manual installation on Debian 11, with Nginx, MariaDB and PHP.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "debian",
+            "nginx"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howtoforge-debian-12",
+        "source_id": "howtoforge",
+        "title": "How to Install Monica Personal CRM on Debian 12",
+        "url": "https://www.howtoforge.com/how-to-install-monica-personal-crm-on-debian-12/",
+        "authors": [
+            "Navjot Singh"
+        ],
+        "description": "A manual installation on Debian 12, from the firewall to the certificate.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "debian",
+            "nginx"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "howtoforge-rocky-linux-9",
+        "source_id": "howtoforge",
+        "title": "How to Install Monica Personal CRM on Rocky Linux 9",
+        "url": "https://www.howtoforge.com/tutorial/how-to-install-monica-personal-crm-on-rocky-linux-9/",
+        "authors": [
+            "Navjot Singh"
+        ],
+        "description": "The same installation as the Debian 12 guide, for Rocky Linux 9.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "rocky-linux",
+            "nginx"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "gitmanual-install",
+        "source_id": "gitmanual",
+        "title": "How to install monica from GitHub (monicahq/monica)",
+        "url": "https://gitmanual.com/monicahq/monica",
+        "description": "Installation steps for macOS, Windows and Linux, drawn from the repository.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pikapods-help",
+        "source_id": "pikapods",
+        "title": "Monica",
+        "url": "https://help.pikapods.com/apps/monica",
+        "description": "Tips and fixes for Monica on PikaPods, a hosting service, starting with sending emails.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-docs",
+        "source_id": "cloudron",
+        "title": "Monica",
+        "url": "https://docs.cloudron.io/packages/monica/",
+        "description": "The settings of Monica on Cloudron, a platform for running applications on your own server.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "coolify-one-click",
+        "source_id": "coolify",
+        "title": "Self-host Monica with Coolify (One-click Docker)",
+        "url": "https://coolify.io/docs/services/monica",
+        "description": "The page of the Coolify documentation on its ready to use Monica template.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "homelabos-docs",
+        "source_id": "homelabos",
+        "title": "Monica",
+        "url": "https://www.homelabos.com/docs/software/monicahq/",
+        "description": "How to set up Monica in HomelabOS, a collection of services to host at home.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "homelab"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "community-scripts-proxmox",
+        "source_id": "community-scripts",
+        "title": "Monica",
+        "url": "https://community-scripts.org/scripts/monica?id=monica",
+        "description": "The entry for Monica in a collection of installation scripts kept by the Proxmox community.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "proxmox"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "mynixos-config",
+        "source_id": "mynixos",
+        "title": "services.monica.config",
+        "url": "https://mynixos.com/nixpkgs/option/services.monica.config",
+        "description": "The reference of the Monica settings in NixOS, a Linux distribution.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "nixos"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "openports-openbsd",
+        "source_id": "openports",
+        "title": "The productivity/monica port",
+        "url": "https://openports.pl/path/productivity/monica",
+        "description": "The Monica port for OpenBSD, with its description and its dependencies.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "openbsd"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unraid-community-apps-monica",
+        "source_id": "unraid-community-apps",
+        "title": "Monica for Unraid",
+        "url": "https://ca.unraid.net/apps/monica-1j5699j0uvnby3",
+        "description": "The entry for Monica in the application library of Unraid.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "unraid"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yunohost-catalogue",
+        "source_id": "yunohost",
+        "title": "Monica",
+        "url": "https://apps.yunohost.org/app/monica",
+        "description": "The entry for Monica in the catalogue of YunoHost, a system for hosting your own services.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "icestore-monica",
+        "source_id": "icestore",
+        "title": "Monica",
+        "url": "https://icestore.app/app/monica/",
+        "authors": [
+            "Harman Singh Hira"
+        ],
+        "description": "Monica in an application store for home servers, with what to change before installing it.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "casaos"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "gabe565-helm-chart",
+        "source_id": "gabe565",
+        "title": "Monica",
+        "url": "https://charts.gabe565.com/charts/monica/",
+        "alternate_urls": [
+            {
+                "url": "https://artifacthub.io/packages/helm/gabe565/monica",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "description": "A package for installing Monica on Kubernetes, with its settings.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "kubernetes"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "samipsolutions-helm-chart",
+        "source_id": "samipsolutions",
+        "title": "monica",
+        "url": "https://artifacthub.io/packages/helm/samipsolutions/monica",
+        "description": "Another community package for installing Monica on Kubernetes.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "kubernetes"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "easypanel-template",
+        "source_id": "easypanel",
+        "title": "Deploy Monica on your own server",
+        "url": "https://easypanel.io/templates/monica",
+        "description": "The Monica template of Easypanel, a server control panel.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "railway-template",
+        "source_id": "railway",
+        "title": "Monica, Open-Source Personal Relationship Manager",
+        "url": "https://railway.com/deploy/monica",
+        "description": "One of three community templates for running Monica on Railway.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "railway-template-crm",
+        "source_id": "railway",
+        "title": "Monica, Self-Hosted Personal Relationship CRM",
+        "url": "https://railway.com/deploy/monica-self-hosted-personal-relationship-crm--monica-relationship-manager",
+        "description": "A second community template for running Monica on Railway.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "railway-template-queue",
+        "source_id": "railway",
+        "title": "Deploy Monica",
+        "url": "https://railway.com/deploy/monica-railway",
+        "description": "A third template for Railway, which adds a queue and a mail catcher.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "saplo-docs",
+        "source_id": "saplo",
+        "title": "Stack: Monica",
+        "url": "https://docs.saplo.pl/stacks/monica/",
+        "description": "The documentation, in Polish, of the Monica setup at the host Saplo.",
+        "category": "tutorials",
+        "language": "pl",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "flylink-marketplace",
+        "source_id": "flylink",
+        "title": "MonicaHQ",
+        "url": "https://flylink.uk/marketplace/monicahq",
+        "description": "Monica in the marketplace of a cloud host.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hostman-marketplace",
+        "source_id": "hostman",
+        "title": "MonicaHQ",
+        "url": "https://hostman.com/fr/marketplace/monicahq/",
+        "description": "The French page for Monica in the marketplace of a cloud host.",
+        "category": "directories",
+        "language": "fr",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yundera-one-click",
+        "source_id": "yundera",
+        "title": "How to Self-Host Monica in One Click on Your Own Server",
+        "url": "https://www.yundera.com/install-monica-on-yundera",
+        "description": "What Monica replaces, and how to install it, by the provider of the server.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "serveros-compose",
+        "source_id": "serveros",
+        "title": "Monica",
+        "url": "https://serveros.com/apps/monica",
+        "description": "A configuration with MariaDB for a rented server, installed in one click or by hand.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "snapdock-docker",
+        "source_id": "snapdock",
+        "title": "Monica",
+        "url": "https://snapdock.info/projects/monica",
+        "description": "A short recipe for starting Monica with Docker.",
+        "category": "tutorials",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hostinger-vps",
+        "source_id": "hostinger",
+        "title": "Deploy Monica in one click installation",
+        "url": "https://www.hostinger.com/ca/applications/monica",
+        "description": "The page of a hosting company on its Monica template.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "seed-box-monica",
+        "source_id": "seed-box",
+        "title": "Monica",
+        "url": "https://www.seed.box/fr/apps/monica",
+        "description": "Monica among the applications that Seed.box installs on a private server.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "zap-hosting-vps",
+        "source_id": "zap-hosting",
+        "title": "Serveur VPS Monica CRM à louer",
+        "url": "https://zap-hosting.com/fr/hebergement-monica-crm",
+        "description": "The French page of a hosting company on servers with Monica installed.",
+        "category": "directories",
+        "language": "fr",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "danian-managed-hosting",
+        "source_id": "danian",
+        "title": "Fully Managed Monica HQ as a Service",
+        "url": "https://danian.co/monicahq",
+        "description": "The offer of a company that hosts and maintains Monica for its customers.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "n8n-node",
+        "source_id": "n8n",
+        "title": "Monica CRM",
+        "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.monicacrm/",
+        "alternate_urls": [
+            {
+                "url": "https://docs.n8n.io/integrations/builtin/credentials/monicacrm/",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "description": "The operations that n8n, an automation tool, can run in Monica: activities, calls, notes, tasks and more.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "automation",
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "n8n-integrations",
+        "source_id": "n8n",
+        "title": "Integrate Monica CRM with 2,000+ apps and services",
+        "url": "https://n8n.io/integrations/monica-crm/",
+        "description": "The page where n8n presents what Monica can be connected to.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "automation"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pipedream-integration",
+        "source_id": "pipedream",
+        "title": "Build with Monica CRM",
+        "url": "https://pipedream.com/apps/monica-crm",
+        "description": "The page of Pipedream, an integration platform, on connecting agents and programs to Monica.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "automation",
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "apis-io-reference-app",
+        "source_id": "apis-io",
+        "title": "Monica",
+        "url": "https://apis.io/applications/calendar-contacts/monica/",
+        "description": "Monica as an example application in a catalogue of programming interfaces.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wavepal-clay-vs-monica",
+        "source_id": "wavepal",
+        "title": "Clay (now Mesh) vs Monica",
+        "url": "https://wavepal.app/clay-vs-monica",
+        "description": "Two opposite ideas of a personal CRM, automatic or written by hand, compared by the publisher of a third one.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wavepal-dex-vs-monica",
+        "source_id": "wavepal",
+        "title": "Dex vs Monica",
+        "url": "https://wavepal.app/dex-vs-monica",
+        "description": "A professional network on one side, friends and family on the other. By the publisher of a third application.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wavepal-wavepal-vs-monica",
+        "source_id": "wavepal",
+        "title": "Wavepal vs Monica",
+        "url": "https://wavepal.app/wavepal-vs-monica",
+        "description": "Wavepal compares itself with Monica, which it says shares its values: hosted with nudges, or on your own server.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wavepal-monica-alternatives",
+        "source_id": "wavepal",
+        "title": "Best Monica alternatives",
+        "url": "https://wavepal.app/monica-alternatives",
+        "description": "Why people look for something else than Monica, and where to look, by the publisher of one of the alternatives.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "specifiction-kinu-vs-monica",
+        "source_id": "specifiction",
+        "title": "Kinu vs Monica",
+        "url": "https://specifiction.org/vs/kinu-vs-monica/",
+        "description": "Kinu and Monica side by side, from what each publisher says about its product.",
+        "category": "reviews",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "personalcrm-me-personalcrm-vs-monica",
+        "source_id": "personalcrm-me",
+        "title": "PersonalCRM vs Monica",
+        "url": "https://personalcrm.me/vs/monica",
+        "description": "PersonalCRM explains when to choose Monica and when to choose its own service.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "keep-close-keep-close-vs-monica",
+        "source_id": "keep-close",
+        "title": "Keep Close vs Monica: Which Personal CRM Is Right for You?",
+        "url": "https://keepclose.me/vs-monica?lang=en",
+        "description": "Keep Close compares its own application with Monica, and lists what each one does better.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "position-is-everything-monica-alternatives",
+        "source_id": "position-is-everything",
+        "title": "Alternatives to Monica",
+        "url": "https://www.positioniseverything.net/tools/monica/alternatives/",
+        "description": "A summary of what Monica does, followed by other personal CRMs.",
+        "category": "reviews",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pally-ai-friends",
+        "source_id": "pally",
+        "title": "Les meilleurs outils d’IA pour garder le contact avec vos amis en 2026",
+        "url": "https://pally.com/fr/guides/ai-to-keep-in-touch-with-friends?lang=fr",
+        "description": "Tools for keeping in touch with friends, in French, by the publisher of one of them. Monica is named the best open source option.",
+        "category": "reviews",
+        "language": "fr",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pally-busy",
+        "source_id": "pally",
+        "title": "Comment garder le contact avec vos amis quand la vie s’accélère",
+        "url": "https://pally.com/fr/guides/keep-in-touch-with-friends-when-busy?lang=fr",
+        "description": "Advice in French on staying in touch when life is busy, with a few tools. Monica is one of them.",
+        "category": "reviews",
+        "language": "fr",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "fabric-best-personal-crm",
+        "source_id": "fabric",
+        "title": "Best personal CRM in 2026",
+        "url": "https://fabric.so/fr/comparison/best-personal-crm",
+        "description": "A comparison of personal CRMs that gives much room to Monica and to the ownership of data.",
+        "category": "reviews",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "serkle-best-personal-crm",
+        "source_id": "serkle",
+        "title": "Best personal CRM in 2026: Serkle, Dex, Monica and Mesh (formerly Clay) compared",
+        "url": "https://serkle.me/best-personal-crm",
+        "description": "Four personal CRMs compared by the publisher of one of them.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "wavepal-best-personal-crm",
+        "source_id": "wavepal",
+        "title": "The best personal CRM",
+        "url": "https://wavepal.app/best-personal-crm",
+        "description": "A choice by need, by the publisher of one of the applications. Monica is the one to host yourself.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "vault-prm-guide",
+        "source_id": "vault-prm",
+        "title": "The Best Personal CRM Tools",
+        "url": "https://www.vaultprm.com/guides/best-personal-crm",
+        "description": "What the main personal CRMs are built for, by the publisher of one of them.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "intriq-personal-crm",
+        "source_id": "intriq",
+        "title": "Personal CRM: What It Is and the Apps Worth Using",
+        "url": "https://www.intriq.app/personal-crm/",
+        "description": "What a personal CRM is, and a comparison by the publisher of one of them.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "orvo-best-personal-crm",
+        "source_id": "orvo",
+        "title": "Best Personal CRM in 2027: An Honest Comparison (From Someone Who Built One)",
+        "url": "https://www.getorvo.com/learn/best-personal-crm",
+        "authors": [
+            "Sorin Ciornei"
+        ],
+        "description": "A comparison by the author of one of the tools. Monica is his answer for full control and self-hosting.",
+        "category": "reviews",
+        "language": "en",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "teqqy-little-known-tools",
+        "source_id": "teqqy",
+        "title": "Selfhosted-Tools, die (fast) niemand kennt",
+        "url": "https://www.teqqy.de/selfhosted-tools-die-niemand-kennt/",
+        "description": "Little known tools to host yourself, in German. Monica is named as the one readers may have met, and whose development seemed to have stopped.",
+        "category": "directories",
+        "language": "de",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lfx-insights-health",
+        "source_id": "lfx-insights",
+        "title": "Monica",
+        "url": "https://insights.linuxfoundation.org/project/monicahq-monica",
+        "description": "Figures of the Linux Foundation on the activity and the contributors of the project.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "betalist-monica",
+        "source_id": "betalist",
+        "title": "Monica",
+        "url": "https://betalist.com/startups/monicahq",
+        "description": "The entry for Monica on a site that presents young products.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "sourceforge-monica-crm",
+        "source_id": "sourceforge",
+        "title": "Monica CRM",
+        "url": "https://sourceforge.net/software/product/Monica-CRM/",
+        "alternate_urls": [
+            {
+                "url": "https://sourceforge.net/software/product/Monica-CRM/alternatives",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "description": "The entry for Monica in the software directory of SourceForge.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hellogithub-monica",
+        "source_id": "hellogithub",
+        "title": "monicahq/monica",
+        "url": "https://hellogithub.com/en/repository/monicahq/monica",
+        "description": "Monica in a catalogue of open source projects.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ossalt-monica",
+        "source_id": "ossalt",
+        "title": "Monica",
+        "url": "https://ossalt.jp/tools/monica/",
+        "description": "What Monica is, who it suits and what to check before choosing it, in Japanese.",
+        "category": "directories",
+        "language": "ja",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "selfstack-monica",
+        "source_id": "selfstack",
+        "title": "Monica",
+        "url": "https://selfstack.com.br/en/projects/monica",
+        "description": "An entry with a maturity score, which puts Monica at the level of reference projects.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-store",
+        "source_id": "cloudron",
+        "title": "MonicaHQ",
+        "url": "https://www.cloudron.io/store/monicahq.html",
+        "description": "The entry for Monica in the Cloudron store, with the history of the package.",
+        "category": "directories",
+        "language": "en",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ossroster-monica",
+        "source_id": "ossroster",
+        "title": "Monica",
+        "url": "https://ossroster.com/tools/monica",
+        "description": "An entry that presents Monica as an open source personal CRM for private life.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pickyourtech-monica",
+        "source_id": "pickyourtech",
+        "title": "Monica",
+        "url": "https://www.pickyourtech.com/projects/gh-monicahq-monica",
+        "description": "Monica as an open source alternative to Clay, Covve and Dex.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "startups-fm-monica",
+        "source_id": "startups-fm",
+        "title": "Monica",
+        "url": "https://startups.fm/startups/monica-crm",
+        "description": "A short company profile.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "warmindex-monica",
+        "source_id": "warmindex",
+        "title": "Personal CRM done right - Monica",
+        "url": "https://warmindex.com/p/monicahq",
+        "description": "An entry in a directory of products.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "facts-dev-monica",
+        "source_id": "facts-dev",
+        "title": "Monica",
+        "url": "https://www.facts.dev/p/monica/",
+        "description": "A project sheet with a summary of what Monica does.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "talira-monicahq",
+        "source_id": "talira",
+        "title": "Monica",
+        "url": "https://talira.ai/orgs/monicahq",
+        "description": "A page on the project and its two maintainers, in a directory of developer tools.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "awesome-alternatives-monica",
+        "source_id": "awesome-alternatives",
+        "title": "Monica",
+        "url": "https://awesome-alternatives.com/tools/monica/",
+        "description": "An entry in the CRM category, with the latest releases of Monica.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "awesome-repositories-monica",
+        "source_id": "awesome-repositories",
+        "title": "monicahq/monica",
+        "url": "https://awesome-repositories.com/repository/monicahq-monica",
+        "description": "What Monica does and which projects resemble it, in a catalogue of repositories.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "open-awesome-monica",
+        "source_id": "open-awesome",
+        "title": "Monica",
+        "url": "https://open-awesome.com/projects/monicahq-monica",
+        "description": "An entry on what Monica is, who uses it and why developers choose it.",
+        "category": "directories",
+        "language": "en",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "kegbi-monica-companion",
+        "source_id": "kegbi",
+        "title": "Monica Companion",
+        "url": "https://github.com/kegbi/monica-companion",
+        "description": "Send a voice note after a call, and the assistant files it under the right contact in Monica.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dm-christie-magicmirror",
+        "source_id": "dm-christie",
+        "title": "MMM-MonicaCRM",
+        "url": "https://github.com/dm-christie/MMM-MonicaCRM",
+        "description": "A module that shows upcoming birthdays and reminders from Monica on a smart mirror.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jmcker-monica2neo4j",
+        "source_id": "jmcker",
+        "title": "monica2neo4j",
+        "url": "https://github.com/jmcker/monica2neo4j",
+        "description": "A script that turns the people and relationships in Monica into a graph.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "antonplagemann-google-sync",
+        "source_id": "antonplagemann",
+        "title": "Google to Monica contact syncing script",
+        "url": "https://github.com/antonplagemann/GoogleMonicaSync",
+        "description": "A script that copies Google contacts to Monica, in one direction.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "basskillin-freepbx",
+        "source_id": "basskillin",
+        "title": "FreePBX_CID-to-Monica",
+        "url": "https://github.com/basskillin/CID-to-Monica_FreePBX",
+        "description": "A way to record the number of each incoming call in Monica.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "andylobban-carddav-fix",
+        "source_id": "andylobban",
+        "title": "Monica CardDAV UID Fix",
+        "url": "https://github.com/andylobban/monica-carddav-uid-fix",
+        "description": "A community fix for the duplicate contacts that appear when iPhones and Macs synchronize with Monica.",
+        "category": "open-source",
+        "language": "en",
+        "monica_version": "4.1.2",
+        "tags": [
+            "carddav"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "teo-baranga-android",
+        "source_id": "teo-baranga",
+        "title": "Monica",
+        "url": "https://github.com/teobaranga/monica",
+        "alternate_urls": [
+            {
+                "url": "https://monica.teobaranga.com/",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Teo Baranga"
+        ],
+        "description": "An unofficial Android application that also works without a connection, in development.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "mobile"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jimternet-ios",
+        "source_id": "jimternet",
+        "title": "Monica iOS Client MVP",
+        "url": "https://github.com/jimternet/monicahq-ios-client",
+        "description": "A prototype for iPhone to search and read contacts kept in Monica.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "mobile"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jacob-stokes-mcp",
+        "source_id": "jacob-stokes",
+        "title": "Monica MCP",
+        "url": "https://github.com/Jacob-Stokes/monica-mcp",
+        "authors": [
+            "Jacob Stokes"
+        ],
+        "description": "A server that lets artificial intelligence assistants work with Monica 4.",
+        "category": "open-source",
+        "language": "en",
+        "monica_version": "4",
+        "tags": [
+            "api",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jacob-stokes-server-stack",
+        "source_id": "jacob-stokes",
+        "title": "Monica Server Stack",
+        "url": "https://github.com/Jacob-Stokes/monica-server-stack",
+        "authors": [
+            "Jacob Stokes"
+        ],
+        "description": "Monica 4 and a server for assistants, installed together with Docker Compose.",
+        "category": "open-source",
+        "language": "en",
+        "monica_version": "4",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jclement-mcp-gateway",
+        "source_id": "jclement",
+        "title": "Monica MCP (multi-user gateway)",
+        "url": "https://github.com/jclement/monica-mcp",
+        "description": "A gateway that gives several people’s assistants access to their own Monica account.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jimternet-mcp",
+        "source_id": "jimternet",
+        "title": "MonicaHQ MCP Server",
+        "url": "https://github.com/jimternet/monicahq-mcp",
+        "description": "Another server that connects assistants to Monica.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unbraind-cli",
+        "source_id": "unbraind",
+        "title": "monica-cli",
+        "url": "https://github.com/unbraind/monica-cli",
+        "description": "A command line client for Monica, designed for agents.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "ai"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "sajben94-python-client",
+        "source_id": "sajben94",
+        "title": "MonicaHQ Client",
+        "url": "https://github.com/sajben94/monicahq-client",
+        "alternate_urls": [
+            {
+                "url": "https://pypi.org/project/monicahq-client/",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Darko Sajben"
+        ],
+        "description": "A Python library for the Monica API.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "python"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tmbo-python-client",
+        "source_id": "tmbo",
+        "title": "Monica Python Client",
+        "url": "https://github.com/tmbo/monica-client",
+        "description": "Another Python library for the Monica API.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "api",
+            "python"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tronsington-startos",
+        "source_id": "tronsington",
+        "title": "monica-startos",
+        "url": "https://github.com/tronsington/monica-startos",
+        "description": "The package that installs Monica on StartOS, a system for personal servers.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "rs22-sandstorm",
+        "source_id": "rs22",
+        "title": "Monica Sandstorm Package",
+        "url": "https://github.com/rs22/monica-sandstorm",
+        "description": "The package that installs Monica on Sandstorm, a platform for hosting web applications.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "nogara-docker",
+        "source_id": "nogara",
+        "title": "Running Monica using Docker Compose",
+        "url": "https://github.com/nogara/monica-docker",
+        "description": "A Docker Compose configuration based on the examples of the project.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lurst-docker",
+        "source_id": "lurst",
+        "title": "Dockerized MonicaHQ",
+        "url": "https://github.com/LuRsT/dockerized_monica",
+        "description": "A repository that holds all it takes to start Monica with Docker.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "arantespp-server",
+        "source_id": "arantespp",
+        "title": "Monica",
+        "url": "https://github.com/arantespp/monica",
+        "description": "The configuration of a personal server, with the restoration of a backup.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "backup"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yunohost-package",
+        "source_id": "yunohost",
+        "title": "Monica, packaged for YunoHost",
+        "url": "https://github.com/YunoHost-Apps/monica_ynh",
+        "description": "The source code of the Monica package for YunoHost.",
+        "category": "open-source",
+        "language": "en",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "servorbit-vps",
+        "source_id": "servorbit",
+        "url": "https://servorbit.com/blog/self-host-monica-crm-vps",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "senate-docker",
+        "source_id": "senate",
+        "url": "https://senate.sh/apps/monica",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "computingforgeeks-ubuntu",
+        "source_id": "computingforgeeks",
+        "url": "https://computingforgeeks.com/install-monica-crm-on-ubuntu/",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "geek-rewind-ubuntu-nginx",
+        "source_id": "geek-rewind",
+        "url": "https://geekrewind.com/how-to-install-monica-personal-crm-on-ubuntu-linux-with-nginx/",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "computingpost-centos-8",
+        "source_id": "computingpost",
+        "url": "https://computingpost.medium.com/how-to-install-monica-personal-relationship-manager-on-centos-8-e5fb2de82c31",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "alibaba-cloud-set-up",
+        "source_id": "alibaba-cloud",
+        "url": "https://alibaba-cloud.medium.com/how-to-install-and-set-up-monica-51b5b454ff0e",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "hysen-labs-install",
+        "source_id": "hysen-labs",
+        "url": "https://hysenlabs.com/projects/monicahq-monica",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "zeabur-template",
+        "source_id": "zeabur",
+        "url": "https://zeabur.com/templates/VD9PWF",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "microsoft-marketplace-hossted",
+        "source_id": "microsoft-marketplace",
+        "url": "https://marketplace.microsoft.com/en-gb/product/meanio.linnovate-monicahq?tab=Overview",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "pipedream-mcp",
+        "source_id": "pipedream",
+        "url": "https://mcp.pipedream.com/app/monica_crm",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "tmbo-pypi",
+        "source_id": "tmbo",
+        "url": "https://pypi.org/project/monica-client/",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "deepwiki-api",
+        "source_id": "deepwiki",
+        "url": "https://deepwiki.com/monicahq/monica/6-api-and-integrations",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "deepwiki-mcp",
+        "source_id": "deepwiki",
+        "url": "https://deepwiki.com/monicahq/monica/6.3-mcp-server-and-agent-tools",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "deepwiki-docker",
+        "source_id": "deepwiki",
+        "url": "https://deepwiki.com/monicahq/docker/2-getting-started",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "dayze-dayze-vs-monica",
+        "source_id": "dayze",
+        "url": "https://dayze.com/blog/dayze-vs-monica",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "softr-5-tools",
+        "source_id": "softr",
+        "url": "https://www.softr.io/blog/personal-crm",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "saasworthy-guide",
+        "source_id": "saasworthy",
+        "url": "https://www.saasworthy.com/blog/personal-crm-guide",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "grip-best-personal-crm",
+        "source_id": "grip",
+        "url": "https://trygrip.io/blog/best-personal-crm/",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "mantas-kazlauskas-professionals",
+        "source_id": "mantas-kazlauskas",
+        "url": "https://medium.com/%40kazlauskas/personal-crm-for-professionals-in-2025-my-guide-to-building-stronger-relationships-ea06873ac4b4",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "maya-benson-adhd",
+        "source_id": "maya-benson",
+        "url": "https://medium.com/%40maya.benson334/4-keep-in-touch-apps-for-adhd-adults-who-forget-to-text-back-2730a7bbf736",
+        "category": "reviews",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "open-source-lab-crm",
+        "source_id": "open-source-lab",
+        "url": "https://opensourcelab.jp/articles/open-source-crm",
+        "category": "directories",
+        "language": "ja",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "medium-h7w-replaced-saas",
+        "source_id": "medium-h7w",
+        "url": "https://medium.com/h7w/the-open-source-tools-that-replaced-entire-paid-saas-products-for-me-68211dd86aef",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "fast-company-remembering-people",
+        "source_id": "fast-company",
+        "url": "https://www.fastcompany.com/91532384/my-secret-to-remembering-people",
+        "category": "press",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "gesellschaft-zwo-why",
+        "source_id": "gesellschaft-zwo",
+        "url": "https://medium.com/%4021st.pioneer/why-you-need-a-personal-crm-no-matter-who-you-are-132bb6e3666a",
+        "category": "press",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "florent-buisson-soloware",
+        "source_id": "florent-buisson",
+        "url": "https://medium.com/%40florent.buisson/using-generative-ai-for-soloware-ef540cbac269",
+        "category": "press",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "betalist-startups-of-july",
+        "source_id": "betalist",
+        "url": "https://medium.com/%40BetaList/startups-of-july-5fbd383fe917",
+        "category": "press",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-adhd",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/ADHD/comments/cs41k9",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-selfhosted-crm",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/q3napl",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-alternative-2023",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/18kigb4/personal_crm_monica_alternative/",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-alternative-2024",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/1buq3uw",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-documentation",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/vezgf4",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-best-github-repos",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/BestGitHubRepos/comments/1xm64rc/monica_personal_crm_remember_everything_about/",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "lemmy-new-version",
+        "source_id": "lemmy",
+        "url": "https://lemmy.world/post/55678364",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "lemmy-return",
+        "source_id": "lemmy",
+        "url": "https://lemmy.world/post/54835841",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "stack-exchange-notes",
+        "source_id": "stack-exchange",
+        "url": "https://softwarerecs.stackexchange.com/questions/52744/app-to-keep-notes-about-people/52747",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "stack-exchange-contacts",
+        "source_id": "stack-exchange",
+        "url": "https://softwarerecs.stackexchange.com/questions/34087/web-based-contact-management-software/84802",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-productivity",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/productivity/comments/teexsu",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-pkms",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/PKMS/comments/1i9fvdq",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-obsidian",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/ObsidianMD/comments/1rtrn7r",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-search",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/1fdf6pn",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-carddav",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/lv3nxf",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-carddav-client",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/rqpaqo",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-docker-tutorial",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/mrllna",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-nginx",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/wwwove",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-install-failures",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/1cuf2ig",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-setup-command",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/nw7e6y",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-portainer",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/o945on",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-traefik",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/qal3z5",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-compose",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/1g721yw",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-wireguard",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/mxkmid",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-mac",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/c2fzsl",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-email",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/pfwdt6",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-unraid",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/14m029q",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "reddit-notifications",
+        "source_id": "reddit",
+        "url": "https://www.reddit.com/r/selfhosted/comments/1uaseij/help_with_monica_notifications/",
+        "category": "community",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "empirical-software-engineering-bug-reports",
+        "source_id": "empirical-software-engineering",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10664-020-09882-z.pdf#page=30",
+        "category": "open-source",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "researchgate-code-size",
+        "source_id": "researchgate",
+        "url": "https://www.researchgate.net/publication/407210065_Analisis_Hubungan_Ukuran_Kode_Sumber_dan_Jumlah_Bug_pada_Proyek_GitHub",
+        "category": "open-source",
+        "language": "id",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "product-hunt-monica",
+        "source_id": "product-hunt",
+        "url": "https://www.producthunt.com/products/monica",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "product-hunt-alternatives",
+        "source_id": "product-hunt",
+        "url": "https://www.producthunt.com/products/monica/alternatives",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "alternativeto-about",
+        "source_id": "alternativeto",
+        "url": "https://alternativeto.net/software/monica/about/",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "alternativeto-alternatives",
+        "source_id": "alternativeto",
+        "url": "https://alternativeto.net/software/monica/",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "g2-reviews",
+        "source_id": "g2",
+        "url": "https://www.g2.com/products/monica/reviews",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "saashub-monica",
+        "source_id": "saashub",
+        "url": "https://www.saashub.com/monica",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "saashub-alternatives",
+        "source_id": "saashub",
+        "url": "https://www.saashub.com/monica-alternatives",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "libhunt-repository",
+        "source_id": "libhunt",
+        "url": "https://www.libhunt.com/r/monica",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "libhunt-self-hosted",
+        "source_id": "libhunt",
+        "url": "https://selfhosted.libhunt.com/monica-alternatives",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "libre-self-hosted-monica",
+        "source_id": "libre-self-hosted",
+        "url": "https://www.libreselfhosted.com/project/monica/",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "congdonglinux-debian-11",
+        "source_id": "congdonglinux",
+        "url": "https://congdonglinux.com/how-to-install-monica-personal-relationship-manager-on-debian-11/",
+        "category": "tutorials",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "class-central-docker",
+        "source_id": "class-central",
+        "url": "https://www.classcentral.com/course/youtube-monica-setup-on-docker-a-personal-relationship-manager-open-source-crm-166221",
+        "category": "videos",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "issuehunt-medium",
+        "source_id": "issuehunt",
+        "url": "https://medium.com/issuehunt/weekly-trending-repositories-on-github-nov-04-nov-10-71ab5285c10c",
+        "category": "archives",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "nocobase-medium-11",
+        "source_id": "nocobase",
+        "url": "https://medium.com/%40nocobase/%EF%B8%8F-top-11-open-source-crm-projects-with-the-most-github-stars-4e3b3a47d1c0",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "nocobase-medium-erp",
+        "source_id": "nocobase",
+        "url": "https://medium.com/%40nocobase/top-10-most-starred-open-source-erp-and-crm-on-github-9a3d585eeb9e",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "nocobase-medium-ai",
+        "source_id": "nocobase",
+        "url": "https://medium.com/%40nocobase/top-10-open-source-ai-crm-projects-with-the-most-github-stars-fbf6271c201f",
+        "category": "directories",
+        "language": "en",
+        "status": "draft",
+        "verification_status": "unreachable"
     }
 ]

@@ -342,7 +342,10 @@ final class PressCatalogue
         $seen = [];
         $warnings = [];
         foreach ($entries as $entry) {
-            $key = $entry['source_id'] . ' ' . mb_strtolower(trim($entry['title'] ?? ''));
+            if (! isset($entry['title'])) {
+                continue;
+            }
+            $key = $entry['source_id'] . ' ' . mb_strtolower(trim($entry['title']));
             if (isset($seen[$key])) {
                 $warnings[] = "[{$entry['id']}] has the title and the source of [{$seen[$key]}].";
             }

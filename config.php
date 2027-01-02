@@ -1646,7 +1646,7 @@ return [
      * `pageless` needs none either, because it has no page to date.
      */
     'lastmod' => [
-        'home' => '2027-01-01',
+        'home' => '2027-01-02',
         'pricing' => '2026-11-20',
         'terms' => '2026-11-20',
         'team' => '2026-08-06',
@@ -1690,7 +1690,7 @@ return [
         'compareMesh' => '2026-12-14',
         'changes' => '2027-01-01',
         'signIn' => '2026-11-24',
-        'press' => '2027-01-01',
+        'press' => '2027-01-02',
     ],
 
     // ------------------------------------------------------------------ links

@@ -1,0 +1,128 @@
+[
+    {
+        "id": "belginux-2024-docker",
+        "source_id": "belginux",
+        "title": "Installer Monica avec Docker",
+        "url": "https://belginux.com/installer-monica-avec-docker/",
+        "authors": [
+            "zarev"
+        ],
+        "description": "An illustrated guide in French to running Monica with Docker, suggested by a member of the site’s community.",
+        "category": "tutorials",
+        "language": "fr",
+        "published_at": "2024-05-19",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "alexin-tech-2024-unraid",
+        "source_id": "alexin-tech",
+        "title": "Comment installer Monica à l'aide de Docker sur Unraid",
+        "url": "https://www.alexin.tech/fr/2024/01/26/comment-installer-monica-a-laide-de-docker-sur-unraid/",
+        "authors": [
+            "AlexIn Tech"
+        ],
+        "description": "How to install Monica with Docker on an Unraid server, in French.",
+        "category": "tutorials",
+        "language": "fr",
+        "published_at": "2024-01-26",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "unraid"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "michael-bianco-2024-docker-compose",
+        "source_id": "michael-bianco",
+        "title": "Learning Docker Compose by Self-hosting Monica",
+        "url": "https://mikebian.co/learning-docker-compose-by-self-hosting-monica/",
+        "authors": [
+            "Michael Bianco"
+        ],
+        "description": "He likes meeting people he runs into online, and used Monica on a Raspberry Pi as the occasion to learn Docker Compose.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2024-02-22",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "raspberry-pi"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "clickup-2024-10-best",
+        "source_id": "clickup",
+        "title": "10 meilleurs outils de CRM personnel en 2025 (Critiques & Prix)",
+        "url": "https://clickup.com/fr-FR/blog/116808/crm-personnel",
+        "authors": [
+            "Sudarshan Somanathan"
+        ],
+        "description": "Ten personal CRMs in French. Monica is fourth, as a free and adaptable tool for private life rather than for work.",
+        "category": "reviews",
+        "language": "fr",
+        "published_at": "2024-10-19",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "laravel-daily-2024-10-projects",
+        "source_id": "laravel-daily",
+        "title": "10 Large Open-Source Projects Built with Laravel",
+        "url": "https://laraveldaily.com/post/large-laravel-open-source-projects",
+        "description": "Ten large open source projects to learn Laravel from. Monica is the first, with the tools its code relies on.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2024-07-13",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "appinn-2024-obsidian",
+        "source_id": "appinn",
+        "title": "过年了，如何记录、直观展示人际关系？Obsidian 又立一功",
+        "url": "https://www.appinn.com/obsidian-personal-manage/",
+        "authors": [
+            "青小蛙"
+        ],
+        "description": "How to draw a map of the people you know, in Chinese. Monica nearly fits, and lacks a visual view of relationships.",
+        "category": "press",
+        "language": "zh",
+        "published_at": "2024-02-07",
+        "tags": [
+            "obsidian"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2024-contacts-2024",
+        "source_id": "hacker-news",
+        "title": "Ask HN: In 2024 what's the best way to manage contacts?",
+        "url": "https://news.ycombinator.com/item?id=41885689",
+        "description": "Methods for managing contacts. Two readers tell how they tried Monica, without success.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2024-10-21",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

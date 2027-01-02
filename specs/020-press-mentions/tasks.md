@@ -87,14 +87,14 @@
 
 ## Phase 11: The rest of the census, one pull request each
 
-- [ ] T040 Read, enter and account for entries 051 to 100 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T041 The same for entries 101 to 150 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T042 The same for entries 151 to 200 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T043 The same for entries 201 to 250 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T044 The same for entries 251 to 300 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T045 The same for entries 301 to 350 in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T046 The same for entries 351 to 411, reprints becoming secondary links, in source/_press/ and specs/020-press-mentions/import.csv
-- [ ] T047 Check that import.csv has 411 outcomes (quickstart 15) in specs/020-press-mentions/import.csv
+- [X] T040 Read, enter and account for entries 051 to 100 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T041 The same for entries 101 to 150 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T042 The same for entries 151 to 200 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T043 The same for entries 201 to 250 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T044 The same for entries 251 to 300 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T045 The same for entries 301 to 350 in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T046 The same for entries 351 to 411, reprints becoming secondary links, in source/_press/ and specs/020-press-mentions/import.csv
+- [X] T047 Check that import.csv has 411 outcomes (quickstart 15) in specs/020-press-mentions/import.csv
 
 ## Dependencies
 
@@ -102,7 +102,7 @@
 - US1 blocks US3, US4, US5 and US6, which add to its page. US2 needs only Phase 2 and the route of T009. US7 needs Phase 2.
 - US3, US4, US5 and US6 are independent of each other, but share lang/: run their translations one after the other.
 - T033 to T035 can start once Phase 2 is done. T026 needs T035. T036 to T039 close the first pull request.
-- T040 to T046 follow the launch, in any order, never two at once: they write the same files.
+- T040 to T046 come before the launch, in any order, never two at once: they write the same files.
 
 **Parallel**: T002 with T003; T013 with T014; T021 and T024 with T022; T029 and T032 with anything.
 

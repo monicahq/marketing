@@ -1,15 +1,101 @@
 {
+    "ahmed-musaad": {
+        "name": "Ahmed Musaad",
+        "website_url": "https://ahmedmusaad.com/",
+        "country": "SE",
+        "country_source": "https://ahmedmusaad.com/about/"
+    },
     "akamai-developers": {
         "name": "Akamai Developers",
         "website_url": "https://www.youtube.com/@AkamaiDevelopers"
+    },
+    "alex-harris": {
+        "name": "Alex Harris on Substack",
+        "website_url": "https://alexdharris.substack.com/"
+    },
+    "alexin-tech": {
+        "name": "AlexIn Tech",
+        "website_url": "https://www.alexin.tech/",
+        "country": "CH",
+        "country_source": "https://www.alexin.tech/"
+    },
+    "alibaba-cloud": {
+        "name": "Alibaba Cloud on Medium",
+        "website_url": "https://alibaba-cloud.medium.com/"
+    },
+    "alternativeto": {
+        "name": "AlternativeTo",
+        "website_url": "https://alternativeto.net/"
+    },
+    "andylobban": {
+        "name": "andylobban on GitHub",
+        "website_url": "https://github.com/andylobban"
+    },
+    "antonplagemann": {
+        "name": "antonplagemann on GitHub",
+        "website_url": "https://github.com/antonplagemann"
+    },
+    "apis-io": {
+        "name": "APIs.io",
+        "website_url": "https://apis.io/"
+    },
+    "appinn": {
+        "name": "小众软件",
+        "website_url": "https://www.appinn.com/"
+    },
+    "arantespp": {
+        "name": "arantespp on GitHub",
+        "website_url": "https://github.com/arantespp"
+    },
+    "articuler": {
+        "name": "Articuler",
+        "website_url": "https://www.articuler.ai/"
+    },
+    "arxiv": {
+        "name": "arXiv",
+        "website_url": "https://arxiv.org/"
+    },
+    "ask-metafilter": {
+        "name": "Ask MetaFilter",
+        "website_url": "https://ask.metafilter.com/"
     },
     "astonishing-elixirs": {
         "name": "AstonishingElixirs",
         "website_url": "https://ckhoward.github.io/"
     },
+    "awesome-alternatives": {
+        "name": "Awesome Alternatives",
+        "website_url": "https://awesome-alternatives.com/"
+    },
+    "awesome-repositories": {
+        "name": "Awesome Repositories",
+        "website_url": "https://awesome-repositories.com/",
+        "country": "RO",
+        "country_source": "https://awesome-repositories.com/press"
+    },
+    "basskillin": {
+        "name": "basskillin on GitHub",
+        "website_url": "https://github.com/basskillin"
+    },
+    "belginux": {
+        "name": "belginux",
+        "website_url": "https://belginux.com/"
+    },
     "benjamin-radan": {
         "name": "Benjamin Radan",
         "website_url": "https://www.benjaminradan.de/"
+    },
+    "betalist": {
+        "name": "BetaList",
+        "website_url": "https://betalist.com/"
+    },
+    "betterpal": {
+        "name": "betterpal",
+        "website_url": "https://betterpal.app/"
+    },
+    "bitrix24": {
+        "name": "Bitrix24",
+        "website_url": "https://www.bitrix24.com/"
     },
     "bypeople": {
         "name": "ByPeople",
@@ -17,12 +103,40 @@
         "country": "CO",
         "country_source": "https://www.bypeople.com/about"
     },
+    "changelog-nightly": {
+        "name": "Changelog Nightly",
+        "website_url": "https://nightly.changelog.com/",
+        "country": "US",
+        "country_source": "https://changelog.com/terms"
+    },
     "charlie-taylor": {
         "name": "Charlie Taylor on Medium"
     },
     "ciilii": {
         "name": "西里网",
         "website_url": "https://bt.ciilii.com/"
+    },
+    "class-central": {
+        "name": "Class Central",
+        "website_url": "https://www.classcentral.com/"
+    },
+    "clickup": {
+        "name": "ClickUp",
+        "website_url": "https://clickup.com/",
+        "country": "US",
+        "country_source": "https://clickup.com/terms"
+    },
+    "cloudjiffy": {
+        "name": "CloudJiffy",
+        "website_url": "https://cloudjiffy.com/"
+    },
+    "cloudron": {
+        "name": "Cloudron",
+        "website_url": "https://www.cloudron.io/"
+    },
+    "cloudron-forum": {
+        "name": "Cloudron Forum",
+        "website_url": "https://forum.cloudron.io/"
     },
     "code-with-luis": {
         "name": "Code with Luis",
@@ -32,9 +146,53 @@
         "name": "CodeAZ",
         "website_url": "https://www.youtube.com/@codeaz95"
     },
+    "codot": {
+        "name": "Codot",
+        "website_url": "https://codot.ai/",
+        "country": "SG",
+        "country_source": "https://www.codot.ai/privacy"
+    },
+    "community-scripts": {
+        "name": "Community Scripts",
+        "website_url": "https://community-scripts.org/"
+    },
     "compute-for-humans": {
         "name": "Compute For Humans",
         "website_url": "https://www.youtube.com/@computeforhumans"
+    },
+    "computingforgeeks": {
+        "name": "ComputingForGeeks",
+        "website_url": "https://computingforgeeks.com/"
+    },
+    "computingpost": {
+        "name": "ComputingPost on Medium",
+        "website_url": "https://computingpost.medium.com/"
+    },
+    "concordia": {
+        "name": "Concordia University",
+        "website_url": "https://www.concordia.ca/"
+    },
+    "congdonglinux": {
+        "name": "CongDongLinux",
+        "website_url": "https://congdonglinux.com/"
+    },
+    "coolify": {
+        "name": "Coolify",
+        "website_url": "https://coolify.io/",
+        "country": "HU",
+        "country_source": "https://coolify.io/dpa"
+    },
+    "crm-org": {
+        "name": "CRM.org",
+        "website_url": "https://crm.org/",
+        "country": "CA",
+        "country_source": "https://crm.org/crmmys/terms-and-conditions"
+    },
+    "danian": {
+        "name": "DANIAN",
+        "website_url": "https://danian.co/",
+        "country": "EE",
+        "country_source": "https://danian.co/terms-and-conditions"
     },
     "daniel-bachhuber": {
         "name": "Daniel Bachhuber",
@@ -42,9 +200,33 @@
         "country": "US",
         "country_source": "https://danielbachhuber.com/"
     },
+    "darragh-oriordan": {
+        "name": "Darragh O’Riordan",
+        "website_url": "https://www.darraghoriordan.com/",
+        "country": "AU",
+        "country_source": "https://www.darraghoriordan.com/about"
+    },
+    "david-buhlman": {
+        "name": "David Buhlman",
+        "website_url": "https://www.davidbuhlman.com/"
+    },
+    "dayze": {
+        "name": "Dayze",
+        "website_url": "https://dayze.com/"
+    },
     "db-tech": {
         "name": "DB Tech",
         "website_url": "https://www.youtube.com/@DBTechYT"
+    },
+    "deepwiki": {
+        "name": "DeepWiki",
+        "website_url": "https://deepwiki.com/"
+    },
+    "dench": {
+        "name": "Dench",
+        "website_url": "https://www.dench.com/",
+        "country": "US",
+        "country_source": "https://www.dench.com/privacy"
     },
     "deployn": {
         "name": "Deployn",
@@ -62,21 +244,94 @@
         "name": "Dex",
         "website_url": "https://getdex.com/"
     },
+    "dextr": {
+        "name": "Dextr",
+        "website_url": "https://dextr.app/"
+    },
+    "dhaga": {
+        "name": "Dhaga",
+        "website_url": "https://www.dhaga.app/",
+        "country": "IN",
+        "country_source": "https://www.dhaga.app/terms"
+    },
     "digital-ideas": {
         "name": "Digital Ideas",
         "website_url": "https://luma.com/568no7ok"
+    },
+    "digitalocean": {
+        "name": "DigitalOcean",
+        "website_url": "https://www.digitalocean.com/"
+    },
+    "dm-christie": {
+        "name": "dm-christie on GitHub",
+        "website_url": "https://github.com/dm-christie"
+    },
+    "doit-software": {
+        "name": "DOIT Software",
+        "website_url": "https://doit.software/",
+        "country": "US",
+        "country_source": "https://doit.software/about-us-llm-info"
+    },
+    "dorin-ai": {
+        "name": "Dorin AI on LinkedIn"
     },
     "drivemeca": {
         "name": "Manuel Cabrera Caballero",
         "website_url": "https://www.youtube.com/@DriveMeca"
     },
+    "easypanel": {
+        "name": "Easypanel",
+        "website_url": "https://easypanel.io/"
+    },
+    "eejournal": {
+        "name": "EEJournal",
+        "website_url": "https://www.eejournal.com/"
+    },
+    "empirical-software-engineering": {
+        "name": "Empirical Software Engineering",
+        "website_url": "https://link.springer.com/journal/10664"
+    },
     "ergaster": {
         "name": "Ergaster",
         "website_url": "https://ergaster.org/"
     },
+    "fabric": {
+        "name": "Fabric",
+        "website_url": "https://fabric.so/",
+        "country": "US",
+        "country_source": "https://fabric.so/info/privacy"
+    },
+    "facts-dev": {
+        "name": "Facts.dev",
+        "website_url": "https://www.facts.dev/"
+    },
+    "fast-company": {
+        "name": "Fast Company",
+        "website_url": "https://www.fastcompany.com/"
+    },
+    "fit-small-business": {
+        "name": "Fit Small Business",
+        "website_url": "https://fitsmallbusiness.com/"
+    },
+    "florent-buisson": {
+        "name": "Florent Buisson on Medium",
+        "website_url": "https://medium.com/@florent.buisson"
+    },
     "fluctlight": {
         "name": "素粒子",
         "website_url": "https://fluctlight.net/"
+    },
+    "flylink": {
+        "name": "Flylink",
+        "website_url": "https://flylink.uk/"
+    },
+    "folk": {
+        "name": "folk",
+        "website_url": "https://www.folk.app/"
+    },
+    "forums-du-libre": {
+        "name": "Forums du libre du Québec",
+        "website_url": "https://forumsdulibre.quebec/"
     },
     "fosdem": {
         "name": "FOSDEM",
@@ -84,9 +339,105 @@
         "country": "BE",
         "country_source": "https://archive.fosdem.org/2019/about/"
     },
+    "framework-repositories": {
+        "name": "Framework Repositories",
+        "website_url": "https://frameworks.readthedocs.io/"
+    },
+    "front-of-mind": {
+        "name": "FRONT OF MIND",
+        "website_url": "https://stayfrontofmind.com/"
+    },
+    "g2": {
+        "name": "G2",
+        "website_url": "https://www.g2.com/"
+    },
+    "gabe565": {
+        "name": "gabe565 Helm Charts",
+        "website_url": "https://charts.gabe565.com/"
+    },
+    "geek-rewind": {
+        "name": "Geek Rewind",
+        "website_url": "https://geekrewind.com/"
+    },
+    "gesellschaft-zwo": {
+        "name": "Gesellschaft Zwo on Medium",
+        "website_url": "https://medium.com/@21st.pioneer"
+    },
     "gitgenie": {
         "name": "GitGenie",
         "website_url": "https://www.youtube.com/@GitGenie"
+    },
+    "gitmanual": {
+        "name": "GitManual",
+        "website_url": "https://gitmanual.com/"
+    },
+    "grip": {
+        "name": "Grip",
+        "website_url": "https://trygrip.io/"
+    },
+    "habr": {
+        "name": "Habr",
+        "website_url": "https://habr.com/"
+    },
+    "hacker-news": {
+        "name": "Hacker News",
+        "website_url": "https://news.ycombinator.com/"
+    },
+    "hellogithub": {
+        "name": "HelloGitHub",
+        "website_url": "https://hellogithub.com/"
+    },
+    "home-assistant-community": {
+        "name": "Home Assistant Community",
+        "website_url": "https://community.home-assistant.io/"
+    },
+    "homelabos": {
+        "name": "HomelabOS",
+        "website_url": "https://www.homelabos.com/"
+    },
+    "hostinger": {
+        "name": "Hostinger",
+        "website_url": "https://www.hostinger.com/"
+    },
+    "hostman": {
+        "name": "Hostman",
+        "website_url": "https://hostman.com/"
+    },
+    "howpremium": {
+        "name": "HowPremium",
+        "website_url": "https://howpremium.com/",
+        "country": "IN",
+        "country_source": "https://howpremium.com/terms"
+    },
+    "howtoforge": {
+        "name": "HowtoForge",
+        "website_url": "https://www.howtoforge.com/",
+        "country": "DE",
+        "country_source": "https://www.howtoforge.com/imprint"
+    },
+    "hysen-labs": {
+        "name": "Hysen Labs",
+        "website_url": "https://hysenlabs.com/"
+    },
+    "icestore": {
+        "name": "IceStore",
+        "website_url": "https://icestore.app/"
+    },
+    "infraverket": {
+        "name": "Infraverket",
+        "website_url": "https://infraverket.eu/",
+        "country": "SE",
+        "country_source": "https://infraverket.eu/english/"
+    },
+    "intriq": {
+        "name": "Intriq",
+        "website_url": "https://www.intriq.app/",
+        "country": "SG",
+        "country_source": "https://www.intriq.app/terms/"
+    },
+    "issuehunt": {
+        "name": "IssueHunt",
+        "website_url": "https://dev.to/issuehunt"
     },
     "its-foss": {
         "name": "It’s FOSS",
@@ -94,15 +445,114 @@
         "country": "IN",
         "country_source": "https://itsfoss.com/impressum/"
     },
+    "jacob-stokes": {
+        "name": "Jacob Stokes on GitHub",
+        "website_url": "https://github.com/Jacob-Stokes"
+    },
+    "jclement": {
+        "name": "jclement on GitHub",
+        "website_url": "https://github.com/jclement"
+    },
+    "jimternet": {
+        "name": "jimternet on GitHub",
+        "website_url": "https://github.com/jimternet"
+    },
+    "jmcker": {
+        "name": "jmcker on GitHub",
+        "website_url": "https://github.com/jmcker"
+    },
+    "jucs": {
+        "name": "Journal of Universal Computer Science"
+    },
+    "jurnal-resti": {
+        "name": "Jurnal RESTI",
+        "website_url": "https://jurnal.iaii.or.id/"
+    },
+    "kay-gosho": {
+        "name": "Kay Gosho on DEV",
+        "website_url": "https://dev.to/acro5piano"
+    },
+    "keep-close": {
+        "name": "Keep Close",
+        "website_url": "https://keepclose.me/"
+    },
+    "keepittechie": {
+        "name": "KeepItTechie",
+        "website_url": "https://wiki.kitpro.us/"
+    },
+    "kegbi": {
+        "name": "kegbi on GitHub",
+        "website_url": "https://github.com/kegbi"
+    },
     "kevin-quinn": {
         "name": "Kevin Quinn",
         "website_url": "https://kevinquinn.fun/",
         "country": "US",
         "country_source": "https://kevinquinn.fun/about"
     },
+    "kinu": {
+        "name": "Kinu",
+        "website_url": "https://kinu.care/",
+        "country": "SI",
+        "country_source": "https://kinu.care/legal/terms-and-conditions"
+    },
+    "krazybean": {
+        "name": "krazybean on DEV",
+        "website_url": "https://dev.to/krazybean"
+    },
+    "laradock": {
+        "name": "Laradock",
+        "website_url": "https://laradock.io/"
+    },
+    "laravel-daily": {
+        "name": "Laravel Daily",
+        "website_url": "https://laraveldaily.com/"
+    },
     "laravel-news": {
         "name": "Laravel News",
         "website_url": "https://laravel-news.com/"
+    },
+    "laurent-mathieu": {
+        "name": "Laurent Mathieu on DEV",
+        "website_url": "https://dev.to/lautmat"
+    },
+    "lemlist": {
+        "name": "lemlist",
+        "website_url": "https://www.lemlist.com/",
+        "country": "FR",
+        "country_source": "https://www.lemlist.com/legal/terms"
+    },
+    "lemmy": {
+        "name": "Lemmy.world",
+        "website_url": "https://lemmy.world/"
+    },
+    "leo-riviera": {
+        "name": "Leo Riviera",
+        "website_url": "https://blog.cowsay.io/"
+    },
+    "levelrail": {
+        "name": "Levelrail",
+        "website_url": "https://docs.levelrail.com/"
+    },
+    "lfx-insights": {
+        "name": "LFX Insights",
+        "website_url": "https://insights.linuxfoundation.org/",
+        "country": "US",
+        "country_source": "https://www.linuxfoundation.org/legal/privacy-policy"
+    },
+    "libhunt": {
+        "name": "LibHunt",
+        "website_url": "https://www.libhunt.com/"
+    },
+    "libre-self-hosted": {
+        "name": "Libre Self-hosted",
+        "website_url": "https://www.libreselfhosted.com/"
+    },
+    "lifelong-network": {
+        "name": "LifeLong Network",
+        "website_url": "https://lifelong.network/",
+        "country": "CA",
+        "country_source": "https://lifelong.network/facts/"
     },
     "linux-magazin": {
         "name": "Linux-Magazin",
@@ -114,9 +564,45 @@
         "name": "Linux Pratique",
         "website_url": "https://connect.ed-diamond.com/linux-pratique"
     },
+    "linuxserver": {
+        "name": "LinuxServer.io",
+        "website_url": "https://www.linuxserver.io/"
+    },
     "lukas-rosenstock": {
         "name": "Lukas Rosenstock’s Blog",
         "website_url": "https://lukasrosenstock.net/"
+    },
+    "lurst": {
+        "name": "LuRsT on GitHub",
+        "website_url": "https://github.com/LuRsT"
+    },
+    "mac-power-users": {
+        "name": "MPU Talk",
+        "website_url": "https://talk.macpowerusers.com/"
+    },
+    "made-with-laravel": {
+        "name": "Made with Laravel",
+        "website_url": "https://madewithlaravel.com/",
+        "country": "AT",
+        "country_source": "https://madewithlaravel.com/imprint"
+    },
+    "maivens": {
+        "name": "M(AI)VENS",
+        "website_url": "https://womenai.substack.com/"
+    },
+    "management-org": {
+        "name": "Management.org",
+        "website_url": "https://management.org/"
+    },
+    "mantas-kazlauskas": {
+        "name": "Mantas Kazlauskas on Medium",
+        "website_url": "https://medium.com/@kazlauskas"
+    },
+    "marius-hosting": {
+        "name": "Marius Hosting",
+        "website_url": "https://mariushosting.com/",
+        "country": "RO",
+        "country_source": "https://mariushosting.com/author/marius/"
     },
     "marko-zivanovic": {
         "name": "Marko Zivanovic",
@@ -124,15 +610,49 @@
         "country": "DE",
         "country_source": "https://markozivanovic.com/"
     },
+    "maya-benson": {
+        "name": "Maya Benson on Medium",
+        "website_url": "https://medium.com/@maya.benson334"
+    },
+    "meaningful": {
+        "name": "Meaningful",
+        "website_url": "https://someaningful.com/"
+    },
     "medevel": {
         "name": "MEDevel",
         "website_url": "https://medevel.com/"
+    },
+    "medium-h7w": {
+        "name": "Medium",
+        "website_url": "https://medium.com/"
+    },
+    "memorypilot": {
+        "name": "MemoryPilot",
+        "website_url": "https://www.memorypilot.fr/",
+        "country": "FR",
+        "country_source": "https://www.memorypilot.fr/en/contact"
     },
     "merca20": {
         "name": "Merca2.0",
         "website_url": "https://www.merca20.com/",
         "country": "MX",
         "country_source": "https://www.merca20.com/privacidad/"
+    },
+    "michael-bianco": {
+        "name": "Michael Bianco",
+        "website_url": "https://mikebian.co/",
+        "country": "US",
+        "country_source": "https://mikebian.co/about/"
+    },
+    "microsoft-community-hub": {
+        "name": "Microsoft Community Hub",
+        "website_url": "https://techcommunity.microsoft.com/",
+        "country": "US",
+        "country_source": "https://www.microsoft.com/en-us/legal/terms-of-use"
+    },
+    "microsoft-marketplace": {
+        "name": "Microsoft Marketplace",
+        "website_url": "https://marketplace.microsoft.com/"
     },
     "mikes-blog": {
         "name": "Mike’s Blog",
@@ -142,9 +662,90 @@
         "name": "MobileViews",
         "website_url": "https://www.mobileviews.com/blog/"
     },
+    "mogul": {
+        "name": "Mogul",
+        "website_url": "https://www.mogulnetworking.com/",
+        "country": "US",
+        "country_source": "https://www.mogulnetworking.com/about"
+    },
+    "mynixos": {
+        "name": "MyNixOS",
+        "website_url": "https://mynixos.com/",
+        "country": "NO",
+        "country_source": "https://mynixos.com/terms/"
+    },
+    "n8n": {
+        "name": "n8n",
+        "website_url": "https://n8n.io/",
+        "country": "DE",
+        "country_source": "https://n8n.io/imprint/"
+    },
+    "n8n-community": {
+        "name": "n8n Community",
+        "website_url": "https://community.n8n.io/"
+    },
     "nathan-ganser": {
         "name": "Nathan Ganser",
         "website_url": "https://www.youtube.com/@nathanganser"
+    },
+    "nocobase": {
+        "name": "NocoBase",
+        "website_url": "https://www.nocobase.com/"
+    },
+    "nogara": {
+        "name": "nogara on GitHub",
+        "website_url": "https://github.com/nogara"
+    },
+    "noureddine-ramdi": {
+        "name": "Noureddine R. on LinkedIn"
+    },
+    "obsidian-forum": {
+        "name": "Obsidian Forum",
+        "website_url": "https://forum.obsidian.md/"
+    },
+    "onepagecrm": {
+        "name": "OnePageCRM",
+        "website_url": "https://www.onepagecrm.com/",
+        "country": "IE",
+        "country_source": "https://www.onepagecrm.com/terms/"
+    },
+    "open-awesome": {
+        "name": "Open Awesome",
+        "website_url": "https://open-awesome.com/"
+    },
+    "open-source-lab": {
+        "name": "Open Source Lab",
+        "website_url": "https://opensourcelab.jp/"
+    },
+    "openports": {
+        "name": "OpenPorts",
+        "website_url": "https://openports.pl/"
+    },
+    "orvo": {
+        "name": "Orvo",
+        "website_url": "https://www.getorvo.com/",
+        "country": "PL",
+        "country_source": "https://www.getorvo.com/privacy"
+    },
+    "ossalt": {
+        "name": "ossalt.jp",
+        "website_url": "https://ossalt.jp/"
+    },
+    "ossroster": {
+        "name": "OSSroster",
+        "website_url": "https://ossroster.com/"
+    },
+    "outrightcrm": {
+        "name": "OutRightCRM",
+        "website_url": "https://store.outrightcrm.com/",
+        "country": "IN",
+        "country_source": "https://store.outrightcrm.com/privacy-policy/"
+    },
+    "pally": {
+        "name": "Pally",
+        "website_url": "https://pally.com/",
+        "country": "US",
+        "country_source": "https://pally.com/terms"
     },
     "paolo-belcastro": {
         "name": "Paolo Belcastro",
@@ -152,17 +753,241 @@
         "country": "AT",
         "country_source": "https://paolo.blog/"
     },
+    "peppe8o": {
+        "name": "peppe8o",
+        "website_url": "https://peppe8o.com/",
+        "country": "IT",
+        "country_source": "https://peppe8o.com/info/"
+    },
+    "personalcrm-me": {
+        "name": "PersonalCRM",
+        "website_url": "https://personalcrm.me/"
+    },
+    "pickopensource": {
+        "name": "PickOpenSource",
+        "website_url": "https://pickopensource.com/",
+        "country": "IN",
+        "country_source": "https://pickopensource.com/terms"
+    },
+    "pickyourtech": {
+        "name": "PickYourTech",
+        "website_url": "https://www.pickyourtech.com/"
+    },
     "pikapods": {
         "name": "PikaPods",
         "website_url": "https://www.pikapods.com/"
+    },
+    "pipedream": {
+        "name": "Pipedream",
+        "website_url": "https://pipedream.com/"
+    },
+    "pointer": {
+        "name": "Pointer",
+        "website_url": "https://pointerio.substack.com/"
+    },
+    "position-is-everything": {
+        "name": "Position Is Everything",
+        "website_url": "https://www.positioniseverything.net/",
+        "country": "IN",
+        "country_source": "https://www.positioniseverything.net/terms/"
+    },
+    "privacy-guides": {
+        "name": "Privacy Guides Community",
+        "website_url": "https://discuss.privacyguides.net/"
+    },
+    "product-hunt": {
+        "name": "Product Hunt",
+        "website_url": "https://www.producthunt.com/"
+    },
+    "railway": {
+        "name": "Railway",
+        "website_url": "https://railway.com/"
+    },
+    "reddit": {
+        "name": "Reddit",
+        "website_url": "https://www.reddit.com/"
+    },
+    "redreamality": {
+        "name": "Redreamality on DEV",
+        "website_url": "https://dev.to/redreamality_dev"
+    },
+    "relavo": {
+        "name": "Relavo",
+        "website_url": "https://relavo.de/",
+        "country": "DE",
+        "country_source": "https://relavo.de/impressum/"
+    },
+    "renou": {
+        "name": "renou",
+        "website_url": "https://renou.ai/",
+        "country": "AE",
+        "country_source": "https://renou.ai/terms"
+    },
+    "researchgate": {
+        "name": "ResearchGate",
+        "website_url": "https://www.researchgate.net/"
+    },
+    "rolisz": {
+        "name": "rolisz’s blog",
+        "website_url": "https://rolisz.ro/",
+        "country": "RO",
+        "country_source": "https://rolisz.ro/about-me/"
+    },
+    "rs22": {
+        "name": "rs22 on GitHub",
+        "website_url": "https://github.com/rs22"
+    },
+    "saashub": {
+        "name": "SaaSHub",
+        "website_url": "https://www.saashub.com/"
+    },
+    "saasworthy": {
+        "name": "SaaSworthy",
+        "website_url": "https://www.saasworthy.com/"
+    },
+    "sajben94": {
+        "name": "sajben94 on GitHub",
+        "website_url": "https://github.com/sajben94"
     },
     "sales-success-stories": {
         "name": "Sales Success Stories",
         "website_url": "https://top1.fm/"
     },
+    "salesdorado": {
+        "name": "Salesdorado",
+        "website_url": "https://salesdorado.com/"
+    },
+    "salesflare": {
+        "name": "Salesflare",
+        "website_url": "https://blog.salesflare.com/",
+        "country": "BE",
+        "country_source": "https://salesflare.com/terms.html"
+    },
+    "samipsolutions": {
+        "name": "samipsolutions on Artifact Hub",
+        "website_url": "https://artifacthub.io/"
+    },
+    "saplo": {
+        "name": "Saplo",
+        "website_url": "https://docs.saplo.pl/",
+        "country": "PL",
+        "country_source": "https://saplo.pl/regulamin"
+    },
+    "schoenfelder-edv": {
+        "name": "Schönfelder EDV",
+        "website_url": "https://s-edv.com/",
+        "country": "DE",
+        "country_source": "https://s-edv.com/impressum"
+    },
+    "seed-box": {
+        "name": "Seed.box",
+        "website_url": "https://www.seed.box/",
+        "country": "IE",
+        "country_source": "https://www.seed.box/de/pricing"
+    },
+    "self-host-setup": {
+        "name": "Self Host Setup",
+        "website_url": "https://selfhostsetup.com/"
+    },
+    "selfhost-cloud": {
+        "name": "selfhost.cloud",
+        "website_url": "https://selfhost.cloud/",
+        "country": "GB",
+        "country_source": "https://selfhost.cloud/about/"
+    },
+    "selfhost-recipes": {
+        "name": "Selfhost Recipes",
+        "website_url": "https://selfhostrecipes.com/"
+    },
+    "selfhosted-guides": {
+        "name": "Selfhosted Guides",
+        "website_url": "https://www.selfhostedguides.com/"
+    },
+    "selfhosting-sh": {
+        "name": "selfhosting.sh",
+        "website_url": "https://selfhosting.sh/"
+    },
+    "selfstack": {
+        "name": "SelfStack",
+        "website_url": "https://selfstack.com.br/"
+    },
+    "senate": {
+        "name": "Senate",
+        "website_url": "https://senate.sh/"
+    },
+    "serkle": {
+        "name": "Serkle",
+        "website_url": "https://serkle.me/"
+    },
+    "serveros": {
+        "name": "ServerOS",
+        "website_url": "https://serveros.com/",
+        "country": "GB",
+        "country_source": "https://serveros.com/about"
+    },
+    "servorbit": {
+        "name": "Servorbit",
+        "website_url": "https://servorbit.com/"
+    },
+    "shapehost": {
+        "name": "Shapehost",
+        "website_url": "https://shape.host/",
+        "country": "RO",
+        "country_source": "https://shape.host/privacy-policy"
+    },
+    "shikhar-sachdev": {
+        "name": "Shikhar Sachdev on Substack",
+        "website_url": "https://shikharsachdev.substack.com/"
+    },
+    "simafri": {
+        "name": "Simafri",
+        "website_url": "https://www.simafri.com/",
+        "country": "US",
+        "country_source": "https://www.simafri.com/en/about-us/"
+    },
+    "snapdock": {
+        "name": "SnapDock",
+        "website_url": "https://snapdock.info/"
+    },
+    "softr": {
+        "name": "Softr",
+        "website_url": "https://www.softr.io/"
+    },
+    "sonu-goswami": {
+        "name": "Sonu Goswami on DEV",
+        "website_url": "https://dev.to/sonu_goswami"
+    },
+    "sourceforge": {
+        "name": "SourceForge",
+        "website_url": "https://sourceforge.net/",
+        "country": "US",
+        "country_source": "https://slashdotmedia.com/contact/"
+    },
+    "specifiction": {
+        "name": "Specifiction",
+        "website_url": "https://specifiction.org/",
+        "country": "IN",
+        "country_source": "https://specifiction.org/terms"
+    },
     "spinach-forest": {
         "name": "Spinach Forest",
         "website_url": "https://records.dodgson.org/"
+    },
+    "spreadsimple": {
+        "name": "SpreadSimple",
+        "website_url": "https://spreadsimple.com/"
+    },
+    "stack-exchange": {
+        "name": "Software Recommendations, Stack Exchange",
+        "website_url": "https://softwarerecs.stackexchange.com/"
+    },
+    "stackademic": {
+        "name": "Stackademic",
+        "website_url": "https://stackademic.com/"
+    },
+    "startups-fm": {
+        "name": "Startups.fm",
+        "website_url": "https://startups.fm/"
     },
     "steven-glab": {
         "name": "Steven Glab on LinkedIn",
@@ -176,6 +1001,10 @@
         "name": "StrykerBytes",
         "website_url": "https://www.youtube.com/@StrykerBytes"
     },
+    "superstrong": {
+        "name": "superstrong on GitHub",
+        "website_url": "https://github.com/superstrong"
+    },
     "synopsys": {
         "name": "Synopsys",
         "website_url": "https://www.synopsys.com/"
@@ -186,21 +1015,159 @@
         "country": "DE",
         "country_source": "https://t3n.de/impressum/"
     },
+    "talira": {
+        "name": "Talira",
+        "website_url": "https://talira.ai/"
+    },
+    "tech-decode": {
+        "name": "Tech Decode",
+        "website_url": "https://techdecode.online/"
+    },
+    "techradar": {
+        "name": "TechRadar",
+        "website_url": "https://www.techradar.com/",
+        "country": "GB",
+        "country_source": "https://www.techradar.com/news/about-us"
+    },
     "tencent-cloud-developer": {
         "name": "腾讯云开发者社区",
         "website_url": "https://developer.cloud.tencent.com/"
+    },
+    "teo-baranga": {
+        "name": "Teo Baranga on GitHub",
+        "website_url": "https://github.com/teobaranga"
+    },
+    "teqqy": {
+        "name": "teqqy",
+        "website_url": "https://www.teqqy.de/",
+        "country": "DE",
+        "country_source": "https://www.teqqy.de/impressum/"
+    },
+    "tera-chat": {
+        "name": "Tera Chat",
+        "website_url": "https://terachat.co/"
     },
     "the-blue-book": {
         "name": "The Blue Book",
         "website_url": "https://lyz-code.github.io/blue-book/"
     },
+    "the-curio-post": {
+        "name": "The Curio Post",
+        "website_url": "https://www.thecuriopost.com/"
+    },
+    "the-finance-base": {
+        "name": "The Finance Base",
+        "website_url": "https://thefinancebase.com/",
+        "country": "IN",
+        "country_source": "https://thefinancebase.com/terms"
+    },
+    "themeselection": {
+        "name": "ThemeSelection on DEV",
+        "website_url": "https://dev.to/themeselection"
+    },
+    "tiredofit": {
+        "name": "tiredofit on GitHub",
+        "website_url": "https://github.com/tiredofit"
+    },
+    "tmbo": {
+        "name": "tmbo on GitHub",
+        "website_url": "https://github.com/tmbo"
+    },
+    "tronsington": {
+        "name": "tronsington on GitHub",
+        "website_url": "https://github.com/tronsington"
+    },
     "ubunlog": {
         "name": "Ubunlog",
         "website_url": "https://ubunlog.com/"
     },
+    "ubuntu-server-com": {
+        "name": "Ubuntu-Server.com",
+        "website_url": "https://www.ubuntu-server.com/"
+    },
+    "unbraind": {
+        "name": "unbraind on GitHub",
+        "website_url": "https://github.com/unbraind"
+    },
+    "underpath": {
+        "name": "Underpath on GitHub",
+        "website_url": "https://github.com/Underpath"
+    },
+    "unraid-community-apps": {
+        "name": "Unraid Community Apps",
+        "website_url": "https://ca.unraid.net/",
+        "country": "US",
+        "country_source": "https://unraid.net/about/"
+    },
+    "unraid-forums": {
+        "name": "Unraid Forums",
+        "website_url": "https://forums.unraid.net/"
+    },
+    "unsubbed": {
+        "name": "unsubbed.co",
+        "website_url": "https://unsubbed.co/"
+    },
+    "v2ex": {
+        "name": "V2EX",
+        "website_url": "https://v2ex.com/"
+    },
+    "vault-prm": {
+        "name": "Vault PRM",
+        "website_url": "https://www.vaultprm.com/"
+    },
+    "vyakti": {
+        "name": "Vyakti",
+        "website_url": "https://vyakti.app/",
+        "country": "IN",
+        "country_source": "https://vyakti.app/about/"
+    },
+    "warmindex": {
+        "name": "WarmIndex",
+        "website_url": "https://warmindex.com/"
+    },
+    "wave-connect": {
+        "name": "Wave Connect",
+        "website_url": "https://wavecnct.com/"
+    },
+    "wavepal": {
+        "name": "Wavepal",
+        "website_url": "https://wavepal.app/"
+    },
+    "weekly-project-news": {
+        "name": "Weekly Project News",
+        "website_url": "https://buttondown.com/weekly-project-news"
+    },
     "will-webberley": {
         "name": "Will Webberley",
         "website_url": "https://wilw.dev/"
+    },
+    "yourpond": {
+        "name": "YourPond",
+        "website_url": "https://www.yourpond.io/"
+    },
+    "yundera": {
+        "name": "Yundera",
+        "website_url": "https://www.yundera.com/",
+        "country": "FR",
+        "country_source": "https://www.yundera.com/fr/legal"
+    },
+    "yunohost": {
+        "name": "YunoHost",
+        "website_url": "https://apps.yunohost.org/"
+    },
+    "yunohost-forum": {
+        "name": "YunoHost Forum",
+        "website_url": "https://forum.yunohost.org/"
+    },
+    "zap-hosting": {
+        "name": "ZAP-Hosting",
+        "website_url": "https://zap-hosting.com/",
+        "country": "DE",
+        "country_source": "https://zap-hosting.com/en/imprint"
+    },
+    "zeabur": {
+        "name": "Zeabur",
+        "website_url": "https://zeabur.com/"
     },
     "zendot": {
         "name": "Zendot",
