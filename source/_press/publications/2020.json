@@ -1,0 +1,258 @@
+[
+    {
+        "id": "mikes-blog-2020-monicahq",
+        "source_id": "mikes-blog",
+        "title": "Stay on Top Of Your Relationships with MonicaHQ",
+        "url": "https://mikesblog.com/monicahq/",
+        "authors": [
+            "Michael Michelini"
+        ],
+        "description": "Why he left a paid service that would not export his birthdays, and the parts of Monica he uses on his own server.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2020-12-22",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "linux-pratique-2020-monica",
+        "source_id": "linux-pratique",
+        "title": "Gérez vos contacts personnels avec Monica",
+        "url": "https://connect.ed-diamond.com/Linux-Pratique/lphs-047/gerez-vos-contacts-personnels-avec-monica",
+        "category": "press",
+        "language": "fr",
+        "published_year": 2020,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "sales-success-stories-2020-86",
+        "source_id": "sales-success-stories",
+        "title": "86: The Single Most Time Conscious Salesperson with Matt Du Pont",
+        "url": "https://episodes.top1.fm/episode/86-the-single-most-time-conscious-salesperson-with-matt-du-pont",
+        "authors": [
+            "Matt Du Pont"
+        ],
+        "description": "A salesperson explains that Monica makes up for his memory with the people he meets outside of his sales.",
+        "category": "podcasts-talks",
+        "language": "en",
+        "published_at": "2020-02-04",
+        "tags": [
+            "work"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "laurent-mathieu-2020-aws",
+        "source_id": "laurent-mathieu",
+        "title": "Monica CRM goes on AWS with a low-cost docker deployment using ECS, S3, SES and Aurora",
+        "url": "https://dev.to/lautmat/monica-crm-goes-on-aws-with-a-low-cost-docker-deployment-using-ecs-s3-ses-and-aurora-4183",
+        "alternate_urls": [
+            {
+                "url": "https://github.com/lautmat/docker-monicacrm-aws",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Laurent Mathieu"
+        ],
+        "description": "A fan of Monica deploys it on Amazon’s cloud with containers, at a low cost, and explains each building block.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2020-09-08",
+        "tags": [
+            "docker",
+            "aws"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ahmed-musaad-2020-self-hosting",
+        "source_id": "ahmed-musaad",
+        "title": "Self Hosting Monica",
+        "url": "https://ahmedmusaad.com/self-host-monica/",
+        "alternate_urls": [
+            {
+                "url": "https://fiberghost.wordpress.com/2020/05/07/self-hosting-monica/",
+                "kind": "reprint",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Ahmed Musaad"
+        ],
+        "description": "The commands to install Monica on a server, from the database to the first start.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2020-05-07",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "n8n-community-2020-integration-request",
+        "source_id": "n8n-community",
+        "title": "Monica Personal CRM Intergration [GOT CREATED]",
+        "url": "https://community.n8n.io/t/monica-personal-crm-intergration-got-created/1566",
+        "description": "A user asks for a Monica integration in n8n. The thread follows it until it is released.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-06-13",
+        "tags": [
+            "automation"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "bitrix24-2020-free-tools",
+        "source_id": "bitrix24",
+        "title": "Free Personal CRM Software Tools for 2026",
+        "url": "https://www.bitrix24.com/articles/free-personal-crm-software-tools.php",
+        "description": "Free personal CRMs listed by a CRM publisher. Monica is seventh, for family and friends rather than professional circles.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2020-04-14",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "medevel-2020-23-crm",
+        "source_id": "medevel",
+        "title": "Top 23 Open-source Free CRM Self-hosted systems",
+        "url": "https://medevel.com/23-os-crm/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "Twenty three CRMs to host yourself, Monica among them.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2020-12-29",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2020-personal-crm",
+        "source_id": "hacker-news",
+        "title": "Monica: Personal CRM. Remember everything about your friends, family and etc.",
+        "url": "https://news.ycombinator.com/item?id=25270001",
+        "description": "One reader credits Monica for staying in touch with dozens of people. Others describe simpler methods.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-12-01",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2020-automations",
+        "source_id": "hacker-news",
+        "title": "Ask HN: What's are your personal automations?",
+        "url": "https://news.ycombinator.com/item?id=25381191",
+        "description": "People list what they have automated. For one of them, Monica sends the reminder to get in touch.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-12-11",
+        "tags": [
+            "automation"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ask-metafilter-2020-rolodex",
+        "source_id": "ask-metafilter",
+        "title": "Best personal CRM / Rolodex app?",
+        "url": "https://ask.metafilter.com/341485/Best-personal-CRM-Rolodex-app",
+        "description": "A search for a modern address book. A fan of Monica recommends it.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-01-29",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-forum-2020-dav",
+        "source_id": "cloudron-forum",
+        "title": "DAV support",
+        "url": "https://forum.cloudron.io/topic/2977/dav-support",
+        "description": "Users of Cloudron work out how to synchronize Monica with their address books.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-08-04",
+        "tags": [
+            "carddav"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-forum-2020-updates",
+        "source_id": "cloudron-forum",
+        "title": "Monica - Package Updates",
+        "url": "https://forum.cloudron.io/topic/2557/monica-package-updates",
+        "description": "The thread that records the updates of the Monica package on Cloudron.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-05-23",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unraid-forums-2020-setup",
+        "source_id": "unraid-forums",
+        "title": "RESOLVED: MonicaHQ CRM Setup Help?",
+        "url": "https://forums.unraid.net/topic/90947-resolved-monicahq-crm-setup-help/",
+        "description": "A newcomer to Docker sets up Monica with help from other users.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-04-12",
+        "tags": [
+            "unraid",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unraid-forums-2020-template",
+        "source_id": "unraid-forums",
+        "title": "[Support] selfhosters.net's Template Repository",
+        "url": "https://forums.unraid.net/topic/87798-support-selfhostersnets-template-repository/page/8/",
+        "description": "A support thread for Unraid templates. This page explains how to move to the new Monica image.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2020-01-25",
+        "tags": [
+            "unraid",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

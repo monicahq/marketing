@@ -42,7 +42,7 @@ Jigsaw has no locale routing; it lives in `config.php` and the file tree.
 
 ### Copy
 
-All text is in `lang/<locale>.php`. **Never hard-code a user-visible string**; a new string goes in every `lang/` file. Read it with `$page->t('hero.title')` (dot path, strings or arrays), placeholders `:colon` style: `$page->t('nav.stars', [':count' => $page->starCount])`. `lang/en.php` is the canonical shape; a key missing elsewhere throws during the build. **Never read a whole `lang/` file** (about 150k tokens each): `scripts/lang/localize.php` lists what a locale is missing and merges translations back (the `translate` skill).
+All text is in `lang/<locale>.php`. **Never hard-code a user-visible string**; a new string goes in every `lang/` file. Read it with `$page->t('hero.title')` (dot path, strings or arrays), placeholders `:colon` style: `$page->t('nav.stars', [':count' => $page->starCount])`. `lang/en.php` is the canonical shape; a key missing elsewhere throws during the build. One exception, by the owner's decision: a description in the press catalogue is English until translated, marked `lang="en"` on the page. **Never read a whole `lang/` file** (about 150k tokens each): `scripts/lang/localize.php` lists what a locale is missing and merges translations back (the `translate` skill).
 
 ### URLs
 
@@ -91,6 +91,7 @@ Non-negotiable:
 - **Sentence case everywhere.** Uppercase only for 11 to 12px metadata labels, through the `uppercase` utility.
 - **No emoji, no exclamation marks, no gamification.**
 - **Hover is subtle and additive** (background, border or text colour), never movement, scale, glow or shadow, and never the only route to an action. Exceptions, by the owner's decision: the homepage award popovers pop open (`ease-pop`, off under `motion-reduce`, also on focus), and the features, resources and docs menus open on hover (`data-menu-hover` in `app.js`; click, tap and keyboard still work) with the same `ease-pop` through `starting:`. Nothing else gets that easing.
+- **One entrance effect**, by the owner's decision: the homepage's press section rises into place as it scrolls into view (`animate-appear` in `theme.css`, CSS only, off under reduced motion). No other section gets it.
 - **Radii**: 6 for a control, 8 for a surface, 4 for small marks. Fully round only for badges, chips and avatars; buttons are never pills.
 - **One font, the system stack.** `Inter-Variable.woff2` exists only for the social cards.
 - **Every `<img>` has `width` and `height`** (its file's pixels). `loading="lazy"` below the fold; `fetchpriority="high"` only on an LCP image (none today). The header mark is eager, the footer one lazy.
@@ -115,7 +116,7 @@ Stock palette, type scale, radii, fonts and shadows are reset in `theme.css`: **
 - Plain Blade with `@include`, never Blade components (Jigsaw would build `source/components/` into the output). Partials take data through the array: `@include('_partials.icon', ['name' => 'star', 'size' => 16])`. Underscore directories are never written to the build.
 - `source/_partials/icon.blade.php` holds the product's glyphs; seven (`chevron-left`, `code`, `download`, `globe`, `panel`, `phone`, `rss`) are drawn on the same grid until the product has its own. An unknown name fails the build. Never a third-party icon library.
 - **One script on every page**, `source/_assets/js/app.js`: instant.page, Turbo Drive and Alpine (pricing toggles, calculator and FAQ filters, copy buttons). It is everywhere because Turbo can only intercept a click from a page running it.
-- **Turbo swaps `<body>` only.** Links crossing languages carry `data-turbo="false"` (else French copy under `lang="en"`), as must any link or form Turbo has no business handling. Turbo's prefetch serves Turbo visits, instant.page the HTTP cache for full loads: keep both. No `turbo:load` hook re-initialising Alpine (its MutationObserver already sees the swap); the free tools are the exception (`rules/tools.md`).
+- **Turbo swaps `<body>` only.** Links crossing languages carry `data-turbo="false"` (else French copy under `lang="en"`), as must any link or form Turbo has no business handling. Turbo's prefetch serves Turbo visits, instant.page the HTTP cache for full loads: keep both. No `turbo:load` hook re-initialising Alpine (its MutationObserver already sees the swap); the free tools (`rules/tools.md`) and the press page's search, which uses no Alpine, are the exceptions.
 - The FAQ, the header menus and the language menu are native `<details>`; `app.js` adds Escape and click-outside to `<details data-menu>`. Ask before reaching for Alpine.
 - **Alpine state is server-rendered first** (`<span x-text="plans[period].price">$90</span>`), its copy from `lang/` through one `json_encode` into `x-data`. A control useless without JavaScript carries `js-only`, hidden by a `<noscript>` block in the base layout.
 - **The support address is never in the HTML as text**: `_partials/support/email.blade.php` prints `supportEmail` reversed and base64-encoded, `app.js` builds the `mailto:`. Never write it in a template, a `lang/` file or the JSON-LD.
@@ -134,6 +135,7 @@ Stock palette, type scale, radii, fonts and shadows are reset in `theme.css`: **
 | Header menus | features in `site-header.blade.php`, `resources-menu.blade.php`, `docs-menu.blade.php` |
 | Blog, handbook, guides | `rules/content.md` |
 | Free tools | `rules/tools.md` |
+| Press page and the homepage's press section | `_partials/press/`, `_partials/home/press.blade.php`; catalogue in `source/_press/`, read and checked by `scripts/press/catalogue.php` through `$page->press()` (`press-mentions` skill); search in `_assets/js/tools/press/` |
 | Copy | `lang/<locale>.php` |
 | Routes, helpers, links, locales, prices | `config.php`; production domain in `config.production.php` |
 | Hooks (star count, `_redirects`, locale drift, Markdown copies, link check) | `bootstrap.php` |

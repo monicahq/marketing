@@ -1,0 +1,344 @@
+[
+    {
+        "id": "lukas-rosenstock-2021-personal-crm-meetup",
+        "source_id": "lukas-rosenstock",
+        "title": "“What are the Personal CRM setups that different people use to make sense of their contacts?”",
+        "url": "https://lukasrosenstock.net/2021/02/13/what-are-the.html",
+        "authors": [
+            "Lukas Rosenstock"
+        ],
+        "description": "Notes from a meetup on personal CRMs where the author showed how he uses Monica. The post has no title, so its first sentence stands for it.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-02-13",
+        "tags": [
+            "meetup"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "will-webberley-2021-personal-relationships",
+        "source_id": "will-webberley",
+        "title": "Using Monica to Help Manage your Personal Relationships",
+        "url": "https://wilw.dev/blog/2021/02/07/monica-personal-crm/",
+        "authors": [
+            "Will Webberley"
+        ],
+        "description": "How he keeps track of birthdays, gifts and life events without Facebook, followed by notes on hosting Monica with Docker.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-02-07",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "marko-zivanovic-2021-host-it-myself",
+        "source_id": "marko-zivanovic",
+        "title": "Screw it, I’ll host it myself",
+        "url": "https://markozivanovic.com/screw-it-ill-host-it-myself/",
+        "alternate_urls": [
+            {
+                "url": "https://habr.com/en/companies/beeline/articles/563072/",
+                "kind": "translation",
+                "language": "ru"
+            }
+        ],
+        "authors": [
+            "Marko Zivanovic"
+        ],
+        "description": "A tour of the services he runs himself. In Monica he notes what he learns after meeting people and after long calls.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2021-04-07",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "benjamin-radan-2021-server",
+        "source_id": "benjamin-radan",
+        "url": "https://www.benjaminradan.de/was-laeuft-auf-meinen-servern-2021/",
+        "category": "personal-stories",
+        "language": "de",
+        "published_year": 2021,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "medevel-2021-monica",
+        "source_id": "medevel",
+        "title": "Monica is your own personal CRM solution",
+        "url": "https://medevel.com/monica-is-your-own-persona-crm-assistant-solution/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "An overview of Monica, its features and the people it is made for.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2021-11-17",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "peppe8o-2021-raspberry-pi",
+        "source_id": "peppe8o",
+        "title": "Track Contacts Relation with Monica CRM and Raspberry PI (Self Hosted)",
+        "url": "https://peppe8o.com/track-contacts-relation-with-monica-crm-and-raspberry-pi-self-hosted/",
+        "authors": [
+            "peppe8o"
+        ],
+        "description": "How to install Monica on a Raspberry Pi with Docker, then manage contacts in it.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2021-10-03",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "raspberry-pi"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "db-tech-2021-docker-guide",
+        "source_id": "db-tech",
+        "title": "Monica PRM (Personal Relationship Manager) on Docker",
+        "url": "https://dbtechreviews.com/2021/04/15/monica-prm-personal-relationship-manager-on-docker/",
+        "description": "The written guide that goes with the DB Tech video on running Monica with Docker.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2021-04-15",
+        "tags": [
+            "self-hosting",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "doit-software-2021-12-apps",
+        "source_id": "doit-software",
+        "title": "12 Best Personal CRM Apps in 2025",
+        "url": "https://doit.software/blog/personal-crm",
+        "authors": [
+            "Vitalii Makhov"
+        ],
+        "description": "Twelve personal CRMs with their strengths and limits. Monica is described as a help for overwhelmed people.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2021-11-16",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "medevel-2021-11-personal",
+        "source_id": "medevel",
+        "title": "11 Best free, open-source personal information organizer and Personal CRM systems.",
+        "url": "https://medevel.com/11-os-crm-pim/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "Eleven free tools for personal information. Monica is the first pick, as a complete CRM in miniature.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2021-12-20",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "themeselection-2021-php-projects",
+        "source_id": "themeselection",
+        "title": "10+The Best PHP Projects GitHub 2024",
+        "url": "https://dev.to/themeselection/10the-best-php-projects-github-2022-2o7m",
+        "authors": [
+            "ThemeSelection"
+        ],
+        "description": "A list of PHP projects for people who learn the language, Monica among them.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2021-11-08",
+        "tags": [
+            "php"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "pointer-2021-256",
+        "source_id": "pointer",
+        "title": "Issue #256",
+        "url": "https://pointerio.substack.com/p/issue-256",
+        "description": "An issue of a newsletter for engineering leaders, with Monica among its links.",
+        "category": "archives",
+        "language": "en",
+        "published_at": "2021-10-01",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "microsoft-community-hub-2021-volume-162",
+        "source_id": "microsoft-community-hub",
+        "title": "Azure Marketplace new offers – Volume 162",
+        "url": "https://techcommunity.microsoft.com/blog/marketplace-blog/azure-marketplace-new-offers-%E2%80%93-volume-162/2601059",
+        "authors": [
+            "YvonneMuench"
+        ],
+        "description": "Microsoft lists the offers that joined its cloud marketplace, one of them being Monica supported by Linnovate.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2021-08-31",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2021-ask-2021",
+        "source_id": "hacker-news",
+        "title": "Ask HN: How useful is a personal CRM?",
+        "url": "https://news.ycombinator.com/item?id=28566508",
+        "description": "A short thread that points to the discussion of 2017 on Monica.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2021-09-17",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "obsidian-forum-2021-from-monica",
+        "source_id": "obsidian-forum",
+        "title": "Obsidian Build/Plugin Bundle Implementation/Workflow Advice",
+        "url": "https://forum.obsidian.md/t/obsidian-build-plugin-bundle-implementation-workflow-advice/25973",
+        "description": "A person asks for advice on moving to Obsidian. One project in the thread is to bring over everything from Monica.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2021-10-21",
+        "tags": [
+            "obsidian"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "v2ex-2021-affordable-crm",
+        "source_id": "v2ex",
+        "title": "有没有便宜好用的个人 CRM 系统",
+        "url": "https://v2ex.com/t/818339",
+        "description": "A search for an affordable personal CRM, in Chinese. The author finds that Monica does little, and is awkward on a phone.",
+        "category": "community",
+        "language": "zh",
+        "published_at": "2021-11-27",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "home-assistant-community-2021-caldav",
+        "source_id": "home-assistant-community",
+        "title": "Caldav from monicaHQ -> HA",
+        "url": "https://community.home-assistant.io/t/caldav-from-monicahq-ha/355103",
+        "description": "How to show the birthdays kept in Monica in a home automation system.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2021-11-10",
+        "tags": [
+            "carddav",
+            "home-assistant"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jurnal-resti-2021-requirements",
+        "source_id": "jurnal-resti",
+        "title": "Analisis Dampak Perubahan Artefak Kebutuhan Berdasarkan Kedekatan Semantik Pada Pengembangan XP",
+        "url": "https://jurnal.iaii.or.id/index.php/RESTI/article/download/3281/459#page=5",
+        "authors": [
+            "Arrijal Nagara Yanottama",
+            "Siti Rochimah"
+        ],
+        "description": "A study, in Indonesian, of how a change in requirements reaches the code. Monica is one of the two applications tested.",
+        "category": "open-source",
+        "language": "id",
+        "published_at": "2021-08-20",
+        "country": "ID",
+        "country_source": "https://jurnal.iaii.or.id/index.php/RESTI/article/download/3281/459",
+        "tags": [
+            "research"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "jucs-2021-code-quality",
+        "source_id": "jucs",
+        "title": "Understanding the Impact of Development Efforts in Code Quality",
+        "url": "https://alarcos.esi.uclm.es/ALARNET2/FILES/Articulos/2021-JUCS-Perez-Castillo.pdf#page=12",
+        "authors": [
+            "Ricardo Pérez-Castillo",
+            "Mario Piattini"
+        ],
+        "description": "A study of how the work of developers affects the quality of code. Monica is one of the projects measured.",
+        "category": "open-source",
+        "language": "en",
+        "published_at": "2021-10-28",
+        "country": "ES",
+        "country_source": "https://alarcos.esi.uclm.es/ALARNET2/FILES/Articulos/2021-JUCS-Perez-Castillo.pdf",
+        "tags": [
+            "research"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "selfhost-cloud-2021-monicahq",
+        "source_id": "selfhost-cloud",
+        "title": "MonicaHQ",
+        "url": "https://selfhost.cloud/apps/monicahq/",
+        "description": "The entry for an old version of Monica in a catalogue of hosted applications.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2021-05-06",
+        "monica_version": "3.6.0",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "changelog-nightly-2021-trending",
+        "source_id": "changelog-nightly",
+        "title": "Changelog Nightly 2021-10-01",
+        "url": "https://nightly.changelog.com/2021/10/01/index.html",
+        "description": "An automatic list of the GitHub projects that stood out that day. Monica appeared in several issues.",
+        "category": "archives",
+        "language": "en",
+        "published_at": "2021-10-01",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

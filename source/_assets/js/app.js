@@ -226,6 +226,12 @@ document.addEventListener('turbo:load', async () => {
     }
 });
 
+/* The press page's search and filters, fetched only there. */
+document.addEventListener('turbo:load', async () => {
+    const press = document.querySelector('[data-press]');
+    if (press) (await import('./tools/press/controller')).pressPage(press);
+});
+
 Alpine.start();
 
 /* The features and docs menus in the header and the language menus in the header and the footer are

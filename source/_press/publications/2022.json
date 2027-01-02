@@ -1,0 +1,264 @@
+[
+    {
+        "id": "paolo-belcastro-2022-atomic-review",
+        "source_id": "paolo-belcastro",
+        "title": "Atomic Review: Monica Personal CRM",
+        "url": "https://paolo.blog/atomic-review-monica-personal-crm/",
+        "authors": [
+            "Paolo Belcastro"
+        ],
+        "description": "A one minute review of the design, the speed and the features. He decides not to use it, and to keep an eye on it.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2022-02-22",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "t3n-2022-crm-fuers-privatleben",
+        "source_id": "t3n",
+        "title": "CRM fürs Privatleben: Monica hilft euch, dass nichts untergeht",
+        "url": "https://t3n.de/news/crm-fuers-privatleben-monica-open-source-organisation-1513454/",
+        "authors": [
+            "Elisabeth Urban"
+        ],
+        "description": "A presentation of Monica, of its two founders in Montreal and of the version they were working on at the time.",
+        "category": "press",
+        "language": "de",
+        "published_at": "2022-11-23",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "its-foss-2022-monica",
+        "source_id": "its-foss",
+        "title": "Monica: An Open-Source App for Personal Relationship Management",
+        "url": "https://itsfoss.com/monica/",
+        "authors": [
+            "Ankush Das"
+        ],
+        "description": "An introduction for Linux and open source readers: what Monica records, and how to host it or subscribe.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2022-12-02",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "ubunlog-2022-monica",
+        "source_id": "ubunlog",
+        "title": "Monica: Un interesante CRM personal de código abierto",
+        "url": "https://ubunlog.com/monica/",
+        "alternate_urls": [
+            {
+                "url": "https://fr.ubunlog.com/monica/",
+                "kind": "translation",
+                "language": "fr"
+            },
+            {
+                "url": "https://ru.ubunlog.com/%D0%9C%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0/",
+                "kind": "translation",
+                "language": "ru"
+            }
+        ],
+        "authors": [
+            "Jose Albert"
+        ],
+        "description": "A presentation of Monica and ten of its features, for Spanish speaking readers of a site about Ubuntu.",
+        "category": "press",
+        "language": "es",
+        "published_at": "2022-12-12",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "digitalocean-2022-ubuntu-20-04",
+        "source_id": "digitalocean",
+        "title": "How to Set Up a Personal CRM with Monica on Ubuntu 20.04",
+        "url": "https://www.digitalocean.com/community/tutorials/how-to-set-up-a-personal-crm-with-monica-on-ubuntu-20-04",
+        "alternate_urls": [
+            {
+                "url": "https://www.progressiverobot.com/2021/08/22/how-to-set-up-a-personal-crm-with-monica-on-ubuntu-20-04/",
+                "kind": "page",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Tony Tran"
+        ],
+        "description": "A tutorial of the DigitalOcean community on installing Monica on an Ubuntu server.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2022-05-06",
+        "tags": [
+            "self-hosting",
+            "ubuntu"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ubuntu-server-com-2022-nginx",
+        "source_id": "ubuntu-server-com",
+        "title": "Installing Monica Personal CRM on Ubuntu Linux with Nginx",
+        "url": "https://www.ubuntu-server.com/tutorials/installing-monica-personal-crm-on-ubuntu-linux-with-nginx/",
+        "description": "How to install Monica on Ubuntu with the Nginx web server.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2022-10-18",
+        "tags": [
+            "self-hosting",
+            "ubuntu",
+            "nginx"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "darragh-oriordan-2022-dokku",
+        "source_id": "darragh-oriordan",
+        "title": "How to run Monica personal CRM on Dokku",
+        "url": "https://www.darraghoriordan.com/2022/08/28/monica-personal-crm-on-dokku",
+        "alternate_urls": [
+            {
+                "url": "https://dev.to/darraghor/how-to-run-monica-personal-crm-on-dokku-3c32",
+                "kind": "reprint",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Darragh O’Riordan"
+        ],
+        "description": "Having lived in several countries, he struggled to keep track of the people he met. He explains how he runs Monica on Dokku.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2022-08-28",
+        "tags": [
+            "self-hosting",
+            "dokku"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "david-buhlman-2022-take-three",
+        "source_id": "david-buhlman",
+        "title": "Monica - Take Three",
+        "url": "https://www.davidbuhlman.com/monica-take-three/",
+        "authors": [
+            "David Buhlman"
+        ],
+        "description": "The third attempt at installing Monica on a virtual machine, told step by step.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2022-08-02",
+        "tags": [
+            "self-hosting",
+            "ubuntu"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "david-buhlman-2022-backups",
+        "source_id": "david-buhlman",
+        "title": "Backups!, Part Two",
+        "url": "https://www.davidbuhlman.com/backups-part-two/",
+        "authors": [
+            "David Buhlman"
+        ],
+        "description": "He writes backup scripts for three applications he hosts. Monica is the third.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2022-08-29",
+        "tags": [
+            "self-hosting",
+            "backup"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "medevel-2022-17-journals",
+        "source_id": "medevel",
+        "title": "17 Best Open-source, Free Personal Journaling and Diary Apps",
+        "url": "https://medevel.com/17-os-journaling-system/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "Seventeen journaling applications. Monica is listed for the journal it includes.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2022-03-14",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "habr-2022-automating-communication",
+        "source_id": "habr",
+        "title": "Автоматизация общения",
+        "url": "https://habr.com/ru/companies/first/articles/664932/",
+        "description": "On the limits of human memory and the tools that help keep in touch, in Russian. Monica is one of them.",
+        "category": "press",
+        "language": "ru",
+        "published_at": "2022-05-18",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2022-relationship-manager",
+        "source_id": "hacker-news",
+        "title": "Monica: Open-source personal relationship manager",
+        "url": "https://news.ycombinator.com/item?id=33591970",
+        "description": "A discussion on the use of such a tool, where the author of Monica answers and announces a rewrite.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2022-11-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yunohost-forum-2022-carddav",
+        "source_id": "yunohost-forum",
+        "title": "Monica CRM - CardDAV & General discussion",
+        "url": "https://forum.yunohost.org/t/monica-crm-carddav-general-discussion/18378",
+        "description": "Users of YunoHost discuss Monica, and what synchronization with their phones still lacks.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2022-01-06",
+        "tags": [
+            "carddav"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-forum-2022-mobile",
+        "source_id": "cloudron-forum",
+        "title": "Enabling mobile app",
+        "url": "https://forum.cloudron.io/topic/7259/enabling-mobile-app/6",
+        "description": "A question about the former mobile application, which had been withdrawn.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2022-06-22",
+        "tags": [
+            "troubleshooting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

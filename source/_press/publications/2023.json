@@ -1,0 +1,257 @@
+[
+    {
+        "id": "spinach-forest-2023-monica",
+        "source_id": "spinach-forest",
+        "title": "Monica",
+        "url": "https://records.dodgson.org/2023/01/30/monica/",
+        "description": "A couple describes what they write down about some 140 people, mostly other parents and their children, and why they keep using Monica without recommending it to everyone.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2023-01-30",
+        "tags": [
+            "family"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "shapehost-2023-debian-11",
+        "source_id": "shapehost",
+        "title": "Monica Personal Relationship Manager Installation Guide: Debian 11 – Easy Setup",
+        "url": "https://shape.host/resources/monica-personal-relationship-manager-installation-guide-debian-11-easy-setup",
+        "authors": [
+            "Christian Wells"
+        ],
+        "description": "A guide to installing Monica on Debian 11, by a hosting company.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2023-11-20",
+        "tags": [
+            "self-hosting",
+            "debian",
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "david-buhlman-2023-upgrade",
+        "source_id": "david-buhlman",
+        "title": "Upgrade Monica to v4.0",
+        "url": "https://www.davidbuhlman.com/upgrade-monica-to-v4-0/",
+        "authors": [
+            "David Buhlman"
+        ],
+        "description": "What the move to version 4.0 asked of his server, starting with a newer PHP.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2023-02-08",
+        "monica_version": "4.0",
+        "tags": [
+            "self-hosting",
+            "upgrade"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudjiffy-2023-one-click",
+        "source_id": "cloudjiffy",
+        "title": "Simplify Your Life with Monica: The Open-Source Personal CRM",
+        "url": "https://cloudjiffy.com/blog/one-click-solutions/simplify-your-life-with-monica-the-open-source-personal-crm/",
+        "authors": [
+            "Abhishek Ambad"
+        ],
+        "description": "What Monica does and whom it helps, by a cloud host that offers it.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2023-06-13",
+        "tags": [
+            "hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "salesdorado-2023-10-apps",
+        "source_id": "salesdorado",
+        "title": "Top 10 Personal CRMs for Managing Your Network",
+        "url": "https://salesdorado.com/en/crm/personal-crm/",
+        "authors": [
+            "Maxime Ben Bouaziz"
+        ],
+        "description": "Ten personal CRMs compared. Monica is tenth, for people who want control over their data.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2023-02-07",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "spreadsimple-2023-networking",
+        "source_id": "spreadsimple",
+        "title": "Personal CRM – What Apps to Use in 2024?",
+        "url": "https://spreadsimple.com/blog/personal-crm-what-apps-to-use-in-2023/",
+        "authors": [
+            "Gayane Sargsyan"
+        ],
+        "description": "A review of several personal CRMs. Monica is suggested to individuals, families and groups of friends.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2023-11-03",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "management-org-2023-7-best",
+        "source_id": "management-org",
+        "title": "7 Best Personal CRM Software in 2027: Stay in Touch With Your Network",
+        "url": "https://management.org/software/best-personal-crm-software",
+        "authors": [
+            "Noah Zelvis"
+        ],
+        "description": "Seven personal CRMs compared. Monica is the choice for privacy and self-hosting, with slower development as a warning.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2023-04-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "techradar-2023-open-source-crm",
+        "source_id": "techradar",
+        "title": "Best open source CRM of 2026",
+        "url": "https://www.techradar.com/best/the-best-open-source-crm-of-year",
+        "authors": [
+            "Barclay Ballard"
+        ],
+        "description": "A selection of open source CRMs for businesses. Monica is mentioned for individuals and small teams.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2023-06-05",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "medevel-2023-12-crm",
+        "source_id": "medevel",
+        "title": "Top 12 Open-source Self-hosted CRM solutions for 2024",
+        "url": "https://medevel.com/12-crm-2024/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "Twelve CRMs to host yourself. Monica is there for its reminders, notes and activities.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2023-12-24",
+        "tags": [
+            "self-hosting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "medevel-2023-37-laravel",
+        "source_id": "medevel",
+        "title": "37 Top and Popular Open-source Laravel Projects (CMS, Helpdesk, CRM, eCommerce, and Accounting)",
+        "url": "https://medevel.com/37-os-laravel-projects-2023/",
+        "authors": [
+            "Hamza Musa"
+        ],
+        "description": "Thirty seven projects built with Laravel, Monica among them.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2023-10-18",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2023-chandler",
+        "source_id": "hacker-news",
+        "title": "New version of Monica, codename Chandler, is available in beta",
+        "url": "https://news.ycombinator.com/item?id=36240222",
+        "description": "Reactions to the beta of the version in progress at the time, praise and complaints included.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2023-06-08",
+        "relation": "team",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "privacy-guides-2023-contact-management",
+        "source_id": "privacy-guides",
+        "title": "Monica (Contact management)",
+        "url": "https://discuss.privacyguides.net/t/monica-contact-management/15776",
+        "description": "A member of a privacy forum asks what others think of Monica.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2023-12-23",
+        "tags": [
+            "privacy"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "ask-metafilter-2023-free-manager",
+        "source_id": "ask-metafilter",
+        "title": "A Free Personal Relationship Manager",
+        "url": "https://ask.metafilter.com/371140/A-Free-Personal-Relationship-Manager",
+        "description": "A question about free tools. One answer suggests Monica to those with the technical skills.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2023-03-11",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "yunohost-forum-2023-502",
+        "source_id": "yunohost-forum",
+        "title": "Monica 502 Bad Gateway",
+        "url": "https://forum.yunohost.org/t/monica-502-bad-gateway/25790",
+        "description": "A request for help with an installation that no longer opens.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2023-07-29",
+        "tags": [
+            "troubleshooting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unraid-forums-2023-reminders",
+        "source_id": "unraid-forums",
+        "title": "Monica CRM not sending email reminders",
+        "url": "https://forums.unraid.net/topic/141158-monica-crm-not-sending-email-reminders/",
+        "description": "Reminders by email that never arrive, and the solution found a year later.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2023-06-27",
+        "tags": [
+            "unraid",
+            "troubleshooting"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

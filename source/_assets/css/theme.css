@@ -374,6 +374,27 @@
   --ground-cream-rule: rgb(238 242 248 / 0.14);
 }
 
+/* Rises into place while it scrolls into view: the homepage's press section,
+   the one place the owner asked for it. Tied to scrolling, with no script, so
+   a browser without scroll timelines, or a reader who asked for less motion,
+   sees it standing still. */
+@utility animate-appear {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
 /* The award badges: their issuers' own colours on a light page, the same
    hues lightened on a dark one. */
 :root {

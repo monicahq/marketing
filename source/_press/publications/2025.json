@@ -1,0 +1,321 @@
+[
+    {
+        "id": "fluctlight-2025-monica-hq-chandler",
+        "source_id": "fluctlight",
+        "title": "Monica (HQ? Chandler?)",
+        "url": "https://fluctlight.net/monica",
+        "description": "A critical look at a project split at the time between two versions, which the author found too confusing to recommend.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-04-13",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "steven-glab-2025-foss-friday",
+        "source_id": "steven-glab",
+        "title": "FOSS Friday: Monica (Personal CRM)",
+        "url": "https://www.linkedin.com/pulse/foss-friday-monica-personal-crm-steven-glab-pajec",
+        "authors": [
+            "Steven Glab"
+        ],
+        "description": "Who needs a personal CRM and who does not, by somebody who struggles with birthdays and gifts. He also notes that development looked slow.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-11-22",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "devtrends-2025-monica",
+        "source_id": "devtrends",
+        "title": "Monica - Ваш личный CRM для жизни, чтобы ничего не забыть",
+        "url": "https://devtrends.ru/php/monicahq-monica",
+        "description": "A long presentation of Monica in a Russian catalogue of open source projects.",
+        "category": "directories",
+        "language": "ru",
+        "published_at": "2025-12-10",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "marius-hosting-2025-synology",
+        "source_id": "marius-hosting",
+        "title": "How to Install Monica on Your Synology NAS",
+        "url": "https://mariushosting.com/how-to-install-monica-on-your-synology-nas/",
+        "authors": [
+            "Marius Bogdan Lixandru"
+        ],
+        "description": "A step by step guide to installing Monica on a Synology NAS.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2025-01-12",
+        "tags": [
+            "self-hosting",
+            "synology"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "tech-decode-2025-homelab",
+        "source_id": "tech-decode",
+        "title": "Unlock Your Relationships: Self-Hosting Monica CRM in Your Homelab",
+        "url": "https://techdecode.online/decode/monica/",
+        "description": "Why host a personal CRM at home, and how to do it with Monica.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2025-05-29",
+        "tags": [
+            "self-hosting",
+            "homelab"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dorin-ai-2025-dorin-vs-monica",
+        "source_id": "dorin-ai",
+        "title": "Monica CRM vs Dorin AI: Which is better for you?",
+        "url": "https://www.linkedin.com/posts/dorin-ai_dorinai-monicacrm-aiproductivity-activity-7343173606316695552-mYGY",
+        "description": "A post by Dorin AI that compares its assistant with Monica.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-06-24",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "lemlist-2025-12-tools",
+        "source_id": "lemlist",
+        "title": "12 Best Personal CRM Tools in 2027: I Tested Dex, Monica, Clay (Now Mesh) and 9 More (Full Comparison)",
+        "url": "https://www.lemlist.com/blog/personal-crm",
+        "authors": [
+            "Ivona Mikulčić"
+        ],
+        "description": "Twelve personal CRMs compared. Monica is the choice for privacy and data ownership.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-11-27",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "crm-org-2025-best-personal-crm",
+        "source_id": "crm-org",
+        "title": "Best Personal CRM Software in 2026 to Manage Your Network",
+        "url": "https://crm.org/crmland/personal-crm",
+        "authors": [
+            "Michael Scheiner"
+        ],
+        "description": "The author entered contacts, birthdays and reminders within half an hour, and names Monica best free choice for privacy and simplicity.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-10-06",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "dex-2025-guide",
+        "source_id": "dex",
+        "title": "Finding the Right Personal CRM",
+        "url": "https://getdex.com/guides/best-personal-crm/",
+        "authors": [
+            "Kevin Sun"
+        ],
+        "description": "A guide to choosing a personal CRM, by the publisher of one of them. Monica is suggested for personal life and family.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-03-06",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "orvo-2025-10-tools",
+        "source_id": "orvo",
+        "title": "Best Personal CRM Software 2025: 10 Tools to Transform Your Professional Relationships",
+        "url": "https://thereachai.substack.com/p/best-personal-crm-software-2025-10",
+        "authors": [
+            "Sorin Ciornei"
+        ],
+        "description": "Ten tools for professional relationships, in a newsletter by the author of one of them. Monica is found too manual for that use.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-08-07",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "orvo-2025-consultants",
+        "source_id": "orvo",
+        "title": "Best Personal CRM for Consultants 2025: 8 Tools to Transform Client Relationships",
+        "url": "https://thereachai.substack.com/p/best-personal-crm-for-consultants",
+        "authors": [
+            "Sorin Ciornei"
+        ],
+        "description": "Eight tools for consultants, in the same newsletter. Monica is described as made for personal relationships.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-07-23",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "orvo-2025-entrepreneurs",
+        "source_id": "orvo",
+        "title": "Best Personal CRM for Entrepreneurs 2025: 8 Tools to Build Your Startup Network",
+        "url": "https://thereachai.substack.com/p/best-personal-crm-for-entrepreneurs",
+        "authors": [
+            "Sorin Ciornei"
+        ],
+        "description": "Eight tools for entrepreneurs, in the same newsletter. Monica might make sense to those who put privacy first.",
+        "category": "reviews",
+        "language": "en",
+        "published_at": "2025-07-28",
+        "relation": "competitor",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "nocobase-2025-4-crm",
+        "source_id": "nocobase",
+        "title": "Open Source CRM for Small Businesses: 4 Options Compared",
+        "url": "https://www.nocobase.com/blog/the-best-4-crm-software-for-small-businesses/",
+        "description": "Four open source CRMs for small businesses, by the publisher of one of them. Monica is the one for personal contacts.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2025-02-11",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "nocobase-2025-erp-crm",
+        "source_id": "nocobase",
+        "title": "Top 10 Most-Starred Open-Source ERP and CRM on GitHub",
+        "url": "https://www.nocobase.com/blog/top-10-most-starred-open-source-erp-and-crm-on-github/",
+        "alternate_urls": [
+            {
+                "url": "https://dev.to/nocobase/top-10-most-starred-open-source-erp-and-crm-on-github-1p61",
+                "kind": "reprint",
+                "language": "en"
+            },
+            {
+                "url": "https://www.linkedin.com/pulse/top-10-most-starred-open-source-erp-crm-github-nocobase-3og8c",
+                "kind": "reprint",
+                "language": "en"
+            },
+            {
+                "url": "https://damodev.csdn.net/6880ace4bb9d8e0ecec2b77c.html",
+                "kind": "translation",
+                "language": "zh"
+            }
+        ],
+        "description": "The ten open source business tools with the most GitHub stars. Monica is described as a niche of its own.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2025-05-01",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "nocobase-2025-ai-crm",
+        "source_id": "nocobase",
+        "title": "Top 10 Open-source AI CRM Projects with the Most GitHub Stars",
+        "url": "https://www.nocobase.com/blog/top-10-open-source-ai-crm-projects-with-the-most-github-stars/",
+        "alternate_urls": [
+            {
+                "url": "https://dev.to/nocobase/top-10-open-source-ai-crm-projects-with-the-most-github-stars-493m",
+                "kind": "reprint",
+                "language": "en"
+            },
+            {
+                "url": "https://www.linkedin.com/pulse/top-10-open-source-ai-crm-projects-most-github-stars-nocobase-wt4jc",
+                "kind": "reprint",
+                "language": "en"
+            }
+        ],
+        "description": "Ten open source CRMs and how they work with artificial intelligence. Monica does it through its API.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2025-12-21",
+        "tags": [
+            "api"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "nocobase-2025-11-crm",
+        "source_id": "nocobase",
+        "title": "⭐️ GitHub 上星星数量前 11 的开源 CRM 项目",
+        "url": "https://www.cnblogs.com/nocobase/p/18671134",
+        "description": "Eleven open source CRMs ranked by GitHub stars, in Chinese. Monica is third, for individuals and small teams.",
+        "category": "directories",
+        "language": "zh",
+        "published_at": "2025-01-14",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "sonu-goswami-2025-10-tools",
+        "source_id": "sonu-goswami",
+        "title": "10 Open-Source Tools That Replaced My Paid SaaS Stack (And Why They Actually Deserved To)",
+        "url": "https://dev.to/sonu_goswami/10-open-source-tools-that-replaced-my-paid-saas-stack-and-why-they-actually-deserved-to-39e6",
+        "authors": [
+            "Sonu Goswami"
+        ],
+        "description": "Ten open source tools used instead of paid services. Monica tracks relationships without feeling corporate.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2025-12-09",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "maivens-2025-summer-networking",
+        "source_id": "maivens",
+        "title": "🌻The Summer Networking + AI Playbook",
+        "url": "https://womenai.substack.com/p/the-summer-networking-ai-playbook",
+        "description": "Advice on building connections in a changing job market. Monica is suggested to those who value privacy.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2025-07-11",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "v2ex-2025-friends",
+        "source_id": "v2ex",
+        "title": "我想要一个记录朋友关系的 CRM，江湖行走大家都是这么维护关系的",
+        "url": "https://www.v2ex.com/t/1175193",
+        "description": "Would you keep a record of your friends? A discussion in Chinese, where two answers suggest Monica.",
+        "category": "community",
+        "language": "zh",
+        "published_at": "2025-11-26",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

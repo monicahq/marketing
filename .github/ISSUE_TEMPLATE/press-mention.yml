@@ -1,0 +1,30 @@
+name: Suggest a publication about Monica
+description: An article, a video, a talk or a discussion to add to the press page.
+title: "Press: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The team reads every suggestion and decides what the [press page](https://www.monicahq.com/en/press/) lists. Critical pieces are welcome too. This form is public.
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: The page of the original publication.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The publication, the blog, the channel or the podcast.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: As published, in its own language.
+  - type: input
+    id: language
+    attributes:
+      label: Language

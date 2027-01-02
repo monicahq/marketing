@@ -1,6 +1,6 @@
 # Monica SEO sheets for fr
 
-These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 183 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -114,6 +114,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-a-new-version-is-coming-fr.jpg?v=9dd2ada7 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Une nouvelle Monica arrive |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /fr/blog/birthdays-in-other-calendars/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/blog/birthdays-in-other-calendars/ |
+| Canonical | https://www.monicahq.com/fr/blog/birthdays-in-other-calendars/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Vous pouvez désormais écrire un anniversaire dans le calendrier chinois, coréen, hébraïque, islamique ou persan — le blog de Monica |
+| Meta description | Gardez un anniversaire ou une commémoration dans le calendrier où on la célèbre. Monica calcule chaque année le jour grégorien où elle tombe, et vous le rappelle ce jour-là. |
+| H1 | Vous pouvez désormais écrire un anniversaire dans le calendrier chinois, coréen, hébraïque, islamique ou persan |
+| OG title | Vous pouvez désormais écrire un anniversaire dans le calendrier chinois, coréen, hébraïque, islamique ou persan |
+| OG description | Gardez un anniversaire ou une commémoration dans le calendrier où on la célèbre. Monica calcule chaque année le jour grégorien où elle tombe, et vous le rappelle ce jour-là. |
+| OG image | https://www.monicahq.com/og/blog-birthdays-in-other-calendars-fr.jpg?v=b62845f7 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Vous pouvez désormais écrire un anniversaire dans le calendrier chinois, coréen, hébraïque, islamique ou persan |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -251,6 +270,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /fr/blog/docker-hub-rate-limit/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/blog/docker-hub-rate-limit/ |
+| Canonical | https://www.monicahq.com/fr/blog/docker-hub-rate-limit/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Building Monica : notre suite de tests s’est heurtée à la limite de pulls de Docker Hub — le blog de Monica |
+| Meta description | Notre CI s’est mise à échouer avant même qu’un seul test ne s’exécute, sur une erreur 429 de Docker Hub. Pourquoi cela arrive sur des runners partagés, et le petit changement que nous avons fait pour ne plus dépendre des pulls anonymes. |
+| H1 | Building Monica : notre suite de tests s’est heurtée à la limite de pulls de Docker Hub |
+| OG title | Building Monica : notre suite de tests s’est heurtée à la limite de pulls de Docker Hub |
+| OG description | Notre CI s’est mise à échouer avant même qu’un seul test ne s’exécute, sur une erreur 429 de Docker Hub. Pourquoi cela arrive sur des runners partagés, et le petit changement que nous avons fait pour ne plus dépendre des pulls anonymes. |
+| OG image | https://www.monicahq.com/og/blog-docker-hub-rate-limit-fr.jpg?v=36a46cda (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Building Monica : notre suite de tests s’est heurtée à la limite de pulls de Docker Hub |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /fr/blog/documentation-translations/
 
 | Field | Content |
@@ -304,6 +342,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-fr.jpg?v=9111228b (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Vous pouvez désormais afficher le Gravatar des contacts qui n’ont pas de photo |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /fr/blog/happy-new-year/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/blog/happy-new-year/ |
+| Canonical | https://www.monicahq.com/fr/blog/happy-new-year/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Bonne année de la part de l’équipe Monica — le blog de Monica |
+| Meta description | Un merci à la communauté Monica, un mot sur ce que nous construisons depuis août, et nos vœux pour 2027. Nous serons de retour à plein régime en janvier. |
+| H1 | Bonne année de la part de l’équipe Monica |
+| OG title | Bonne année de la part de l’équipe Monica |
+| OG description | Un merci à la communauté Monica, un mot sur ce que nous construisons depuis août, et nos vœux pour 2027. Nous serons de retour à plein régime en janvier. |
+| OG image | https://www.monicahq.com/og/blog-happy-new-year-fr.jpg?v=61d2b1fe (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Bonne année de la part de l’équipe Monica |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -612,6 +669,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /fr/blog/official-plugins/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/blog/official-plugins/ |
+| Canonical | https://www.monicahq.com/fr/blog/official-plugins/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica a désormais des plugins officiels pour ChatGPT et Claude — le blog de Monica |
+| Meta description | Monica est désormais dans les annuaires de plugins de ChatGPT et de Claude. Cliquez sur Se connecter, identifiez-vous, et votre assistant peut faire tout ce que vous pouvez faire dans Monica. |
+| H1 | Monica a désormais des plugins officiels pour ChatGPT et Claude |
+| OG title | Monica a désormais des plugins officiels pour ChatGPT et Claude |
+| OG description | Monica est désormais dans les annuaires de plugins de ChatGPT et de Claude. Cliquez sur Se connecter, identifiez-vous, et votre assistant peut faire tout ce que vous pouvez faire dans Monica. |
+| OG image | https://www.monicahq.com/og/blog-official-plugins-fr.jpg?v=5523bf08 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica a désormais des plugins officiels pour ChatGPT et Claude |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /fr/blog/open-to-everyone/
 
 | Field | Content |
@@ -703,6 +779,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-registration-is-closed-fr.jpg?v=454c11f6 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Les inscriptions sont actuellement fermées |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /fr/blog/smart-lists/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/blog/smart-lists/ |
+| Canonical | https://www.monicahq.com/fr/blog/smart-lists/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Vous pouvez désormais créer des listes intelligentes qui rassemblent les gens à votre place — le blog de Monica |
+| Meta description | Décrivez qui doit figurer dans une liste, comme les amis que vous n’avez pas vus depuis trois mois, et Monica la tient à jour au fil de l’évolution de vos contacts. Plus besoin d’ajouter les gens à la main. |
+| H1 | Vous pouvez désormais créer des listes intelligentes qui rassemblent les gens à votre place |
+| OG title | Vous pouvez désormais créer des listes intelligentes qui rassemblent les gens à votre place |
+| OG description | Décrivez qui doit figurer dans une liste, comme les amis que vous n’avez pas vus depuis trois mois, et Monica la tient à jour au fil de l’évolution de vos contacts. Plus besoin d’ajouter les gens à la main. |
+| OG image | https://www.monicahq.com/og/blog-smart-lists-fr.jpg?v=5398562b (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Vous pouvez désormais créer des listes intelligentes qui rassemblent les gens à votre place |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3307,6 +3402,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, WebApplication |
 | Primary keyword | visionneuse vCard |
 | Secondary keywords | ouvrir un fichier VCF en ligne, lire un fichier VCF |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/fr.php; retain the existing H1. |
+
+## /fr/presse/
+
+| Field | Content |
+| --- | --- |
+| Slug | /fr/presse/ |
+| Canonical | https://www.monicahq.com/fr/presse/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Presse et mentions : ce qu’on écrit sur Monica |
+| Meta description | Articles, avis, tutoriels, vidéos et conférences sur Monica depuis 2017, en plusieurs langues, avec un dossier de presse pour les journalistes. |
+| H1 | Monica dans le monde |
+| OG title | Monica dans le monde |
+| OG description | Ce qu’on a écrit et filmé sur Monica depuis 2017, et un dossier de presse. |
+| OG image | https://www.monicahq.com/og/press-fr.jpg?v=d51f77f2 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | presse Monica |
+| Secondary keywords | dossier de presse Monica, articles sur Monica, avis sur Monica |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/fr.php; retain the existing H1. |
 

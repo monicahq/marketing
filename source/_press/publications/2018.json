@@ -1,0 +1,221 @@
+[
+    {
+        "id": "merca20-2018-sitio-del-dia",
+        "source_id": "merca20",
+        "title": "Sitio del día: Un CRM para uso personal y con código abierto",
+        "url": "https://www.merca20.com/sitio-del-dia-un-crm-para-uso-personal-y-con-codigo-abierto/",
+        "authors": [
+            "Abrahami Jaramillo"
+        ],
+        "description": "The site of the day in a Mexican marketing magazine: birthdays, debts and anniversaries nobody should forget, hosted or on your own server.",
+        "category": "press",
+        "language": "es",
+        "published_at": "2018-07-25",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "synopsys-2018-rookies",
+        "source_id": "synopsys",
+        "url": "https://news.synopsys.com/2018-03-20-Synopsys-Announces-2018-Open-Source-Rookies-of-the-Year",
+        "category": "press",
+        "language": "en",
+        "published_year": 2018,
+        "status": "draft",
+        "verification_status": "unreachable"
+    },
+    {
+        "id": "linux-magazin-2018-rookies",
+        "source_id": "linux-magazin",
+        "title": "Synopsys kürt Open Source Rookies",
+        "url": "https://www.linux-magazin.de/news/synopsis-kuert-open-source-rookies/",
+        "authors": [
+            "Ulrich Bantle"
+        ],
+        "description": "News of the 2018 Open Source Rookies award, with Monica among the projects named.",
+        "category": "press",
+        "language": "de",
+        "published_at": "2018-04-10",
+        "tags": [
+            "award"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "tencent-cloud-2018-rookies",
+        "source_id": "tencent-cloud-developer",
+        "title": "Synopsys 选出 2018 年最具潜力与创新力开源项目",
+        "url": "https://developer.cloud.tencent.com/news/160134",
+        "authors": [
+            "开源中国"
+        ],
+        "description": "The 2018 Open Source Rookies in Chinese, from a text by OSChina. Monica is the sixth project.",
+        "category": "press",
+        "language": "zh",
+        "published_at": "2018-03-25",
+        "tags": [
+            "award"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "rolisz-2018-synology-and-docker",
+        "source_id": "rolisz",
+        "title": "Synology and Docker",
+        "url": "https://rolisz.ro/2018/synology-and-docker/",
+        "authors": [
+            "Roland Szabo"
+        ],
+        "description": "Monica was the first application he tried to run on his new NAS. He tells what went wrong on the way.",
+        "category": "tutorials",
+        "language": "en",
+        "published_at": "2018-04-26",
+        "tags": [
+            "self-hosting",
+            "docker",
+            "synology"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "kay-gosho-2018-laravel-projects",
+        "source_id": "kay-gosho",
+        "title": "Helpful Laravel open source projects",
+        "url": "https://dev.to/acro5piano/helpful-laravel-open-source-projects-2ilk",
+        "authors": [
+            "Kay Gosho"
+        ],
+        "description": "Projects he reads while developing with Laravel. He trusts the code of Monica because a paid service comes with it.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2018-04-25",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "issuehunt-2018-trending",
+        "source_id": "issuehunt",
+        "title": "Weekly Trending Repositories on GitHub (Nov.04 - Nov.10)",
+        "url": "https://dev.to/issuehunt/weekly-trending-repositories-on-github-nov04---nov10-31dd",
+        "description": "A weekly list of popular GitHub projects, by IssueHunt. Monica appears two weeks in a row.",
+        "category": "archives",
+        "language": "en",
+        "published_at": "2018-11-13",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2018-friends-and-family",
+        "source_id": "hacker-news",
+        "title": "Monica – Personal CRM, Remember everything about friends and family",
+        "url": "https://news.ycombinator.com/item?id=18318547",
+        "description": "Readers discuss what would make them use it, from automatic capture to links with other services.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2018-10-28",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "cloudron-forum-2018-request",
+        "source_id": "cloudron-forum",
+        "title": "Monica - a private CRM",
+        "url": "https://forum.cloudron.io/topic/1112/monica-a-private-crm",
+        "description": "The request to add Monica to Cloudron, by somebody who prefers to control such data.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2018-03-08",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "unraid-forums-2018-possible",
+        "source_id": "unraid-forums",
+        "title": "Is it possible to use this docker? \"Monica\" Relationships database/CRM.",
+        "url": "https://forums.unraid.net/topic/75292-is-it-possible-to-use-this-docker-monica-relationships-databasecrm/",
+        "description": "Somebody who found Monica through Hacker News asks how to run it on Unraid.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2018-10-31",
+        "tags": [
+            "unraid",
+            "docker"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "concordia-2018-laravel-performance",
+        "source_id": "concordia",
+        "title": "Replicating the paper “How not to structure your database-backed web applications: a study of performance bugs in the wild”",
+        "url": "https://cdn.poupa.net/uploads/2019/01/LaravelPerformanceStudyReport.pdf#page=8",
+        "authors": [
+            "Yann Kerichard",
+            "Yousef Saatchi",
+            "Gagandeep Kaur",
+            "Gagandeep Singh",
+            "Karanvir Singh Sidhu",
+            "Adrien Poupa"
+        ],
+        "description": "Students at Concordia University look for slow database access in three Laravel applications, Monica among them.",
+        "category": "open-source",
+        "language": "en",
+        "published_year": 2018,
+        "country": "CA",
+        "country_source": "https://cdn.poupa.net/uploads/2019/01/LaravelPerformanceStudyReport.pdf",
+        "tags": [
+            "research",
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "made-with-laravel-2018-monica",
+        "source_id": "made-with-laravel",
+        "title": "Monica",
+        "url": "https://madewithlaravel.com/monica",
+        "description": "Monica in a collection of projects built with Laravel.",
+        "category": "directories",
+        "language": "en",
+        "published_at": "2018-01-22",
+        "tags": [
+            "laravel"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "eejournal-2018-rookies",
+        "source_id": "eejournal",
+        "title": "Synopsys Announces 2018 Open Source Rookies of the Year",
+        "url": "https://www.eejournal.com/industry_news/synopsys-announces-2018-open-source-rookies-of-the-year/",
+        "description": "The announcement of the 2018 Open Source Rookies award by Synopsys, as published in an electronics journal. Monica is one of the projects.",
+        "category": "press",
+        "language": "en",
+        "published_at": "2018-03-20",
+        "tags": [
+            "award"
+        ],
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

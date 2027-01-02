@@ -1,0 +1,84 @@
+[
+    {
+        "id": "daniel-bachhuber-2019-better-friend",
+        "source_id": "daniel-bachhuber",
+        "title": "Monica, the CRM to make you a better friend",
+        "url": "https://danielbachhuber.com/monica-the-crm-to-make-you-a-better-friend/",
+        "authors": [
+            "Daniel Bachhuber"
+        ],
+        "description": "After a few weeks of use, the features he relies on, the ones he ignores, and ideas on how the project could support itself.",
+        "category": "personal-stories",
+        "language": "en",
+        "published_at": "2019-01-20",
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "fosdem-2019-monica",
+        "source_id": "fosdem",
+        "title": "Monica, a personal CRM",
+        "url": "https://archive.fosdem.org/2019/schedule/event/monica_crm/",
+        "alternate_urls": [
+            {
+                "url": "https://www.youtube.com/watch?v=NPRpb6xkNo8",
+                "kind": "recording",
+                "language": "en"
+            }
+        ],
+        "authors": [
+            "Alexis Saettler"
+        ],
+        "description": "A fifteen minute talk in Brussels on what Monica remembers about your friends and family.",
+        "category": "podcasts-talks",
+        "language": "en",
+        "published_at": "2019-02-03",
+        "relation": "team",
+        "tags": [
+            "talk"
+        ],
+        "status": "published",
+        "verification_status": "verified",
+        "last_verified_at": "2027-01-01"
+    },
+    {
+        "id": "hacker-news-2019-open-source-personal-crm",
+        "source_id": "hacker-news",
+        "title": "Monica: Open-source personal CRM",
+        "url": "https://news.ycombinator.com/item?id=21850155",
+        "description": "How people remember the names that matter, especially once children arrive.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-12-21",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "hacker-news-2019-ask-2019",
+        "source_id": "hacker-news",
+        "title": "Ask HN: What do you use as your personal CRM?",
+        "url": "https://news.ycombinator.com/item?id=19650368",
+        "description": "A question to all. One answer comes from somebody who pays for Monica and uses it heavily.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-04-13",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    },
+    {
+        "id": "mac-power-users-2019-personal-crm",
+        "source_id": "mac-power-users",
+        "title": "A personal CRM - can't find a good solution",
+        "url": "https://talk.macpowerusers.com/t/a-personal-crm-cant-find-a-good-solution/10519",
+        "description": "Somebody looks for a place to keep notes on friends and family, and finds the Monica of the time clunky.",
+        "category": "community",
+        "language": "en",
+        "published_at": "2019-01-15",
+        "status": "published",
+        "verification_status": "partial",
+        "last_verified_at": "2027-01-02"
+    }
+]

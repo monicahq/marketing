@@ -1,6 +1,6 @@
 # Monica SEO sheets for nl
 
-These 177 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
+These 183 sheets reflect the rendered pages in this branch. Regenerate them with `npm run seo:report` after building.
 
 Search targets are editorial choices without search-volume estimates. They are not meta keywords or a requirement to repeat every phrase. Article titles identify their specific topic. See [the editorial policy](README.md).
 
@@ -133,6 +133,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-a-new-version-is-coming-nl.jpg?v=93f0e72a (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Er komt een nieuwe Monica aan |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/birthdays-in-other-calendars/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/birthdays-in-other-calendars/ |
+| Canonical | https://www.monicahq.com/nl/blog/birthdays-in-other-calendars/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Je kunt nu verjaardagen opschrijven in de Chinese, Koreaanse, Hebreeuwse, islamitische of Perzische kalender — de blog van Monica |
+| Meta description | Bewaar een verjaardag of een jubileum in de kalender waarin je die viert. Monica rekent uit op welke gregoriaanse dag hij elk jaar valt en herinnert je op die dag. |
+| H1 | Je kunt nu verjaardagen opschrijven in de Chinese, Koreaanse, Hebreeuwse, islamitische of Perzische kalender |
+| OG title | Je kunt nu verjaardagen opschrijven in de Chinese, Koreaanse, Hebreeuwse, islamitische of Perzische kalender |
+| OG description | Bewaar een verjaardag of een jubileum in de kalender waarin je die viert. Monica rekent uit op welke gregoriaanse dag hij elk jaar valt en herinnert je op die dag. |
+| OG image | https://www.monicahq.com/og/blog-birthdays-in-other-calendars-nl.jpg?v=ce5d5725 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Je kunt nu verjaardagen opschrijven in de Chinese, Koreaanse, Hebreeuwse, islamitische of Perzische kalender |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -270,6 +289,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /nl/blog/docker-hub-rate-limit/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/docker-hub-rate-limit/ |
+| Canonical | https://www.monicahq.com/nl/blog/docker-hub-rate-limit/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Building Monica: onze testsuite liep tegen de pull-limiet van Docker Hub aan — de blog van Monica |
+| Meta description | Onze CI begon te falen voordat er ook maar één test draaide, door een 429 van Docker Hub. Waarom dat gebeurt op gedeelde runners, en de kleine wijziging die we maakten om niet meer van anonieme pulls af te hangen. |
+| H1 | Building Monica: onze testsuite liep tegen de pull-limiet van Docker Hub aan |
+| OG title | Building Monica: onze testsuite liep tegen de pull-limiet van Docker Hub aan |
+| OG description | Onze CI begon te falen voordat er ook maar één test draaide, door een 429 van Docker Hub. Waarom dat gebeurt op gedeelde runners, en de kleine wijziging die we maakten om niet meer van anonieme pulls af te hangen. |
+| OG image | https://www.monicahq.com/og/blog-docker-hub-rate-limit-nl.jpg?v=ac1ecaf2 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Building Monica: onze testsuite liep tegen de pull-limiet van Docker Hub aan |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/blog/documentation-translations/
 
 | Field | Content |
@@ -323,6 +361,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-gravatar-for-contacts-nl.jpg?v=d9248551 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Je kunt nu de Gravatar tonen van contacten zonder foto |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/happy-new-year/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/happy-new-year/ |
+| Canonical | https://www.monicahq.com/nl/blog/happy-new-year/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Gelukkig nieuwjaar van het Monica-team — de blog van Monica |
+| Meta description | Een dankwoord aan de Monica-gemeenschap, een woord over wat we sinds augustus hebben gebouwd en onze beste wensen voor 2027. In januari zijn we weer op volle snelheid terug. |
+| H1 | Gelukkig nieuwjaar van het Monica-team |
+| OG title | Gelukkig nieuwjaar van het Monica-team |
+| OG description | Een dankwoord aan de Monica-gemeenschap, een woord over wat we sinds augustus hebben gebouwd en onze beste wensen voor 2027. In januari zijn we weer op volle snelheid terug. |
+| OG image | https://www.monicahq.com/og/blog-happy-new-year-nl.jpg?v=24a2da04 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Gelukkig nieuwjaar van het Monica-team |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -631,6 +688,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
 
+## /nl/blog/official-plugins/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/official-plugins/ |
+| Canonical | https://www.monicahq.com/nl/blog/official-plugins/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Monica heeft nu officiële plugins voor ChatGPT en Claude — de blog van Monica |
+| Meta description | Monica staat nu in de plugindirectory’s van ChatGPT en Claude. Klik op Verbinden, log in, en je assistent kan alles doen wat jij in Monica kunt doen. |
+| H1 | Monica heeft nu officiële plugins voor ChatGPT en Claude |
+| OG title | Monica heeft nu officiële plugins voor ChatGPT en Claude |
+| OG description | Monica staat nu in de plugindirectory’s van ChatGPT en Claude. Klik op Verbinden, log in, en je assistent kan alles doen wat jij in Monica kunt doen. |
+| OG image | https://www.monicahq.com/og/blog-official-plugins-nl.jpg?v=a4dff191 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Monica heeft nu officiële plugins voor ChatGPT en Claude |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
 ## /nl/blog/open-to-everyone/
 
 | Field | Content |
@@ -722,6 +798,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | OG image | https://www.monicahq.com/og/blog-registration-is-closed-nl.jpg?v=d778c209 (1200 × 630, card for this page) |
 | Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
 | Primary keyword | Registreren is momenteel gesloten |
+| Secondary keywords | No additional target |
+| Supporting keywords | No additional target |
+| Copy decision | Retain the article title and summary; social previews use the editorial title. |
+
+## /nl/blog/smart-lists/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/blog/smart-lists/ |
+| Canonical | https://www.monicahq.com/nl/blog/smart-lists/ |
+| Search intent | Read about the specific subject of this article |
+| SEO title | Je kunt nu slimme lijsten maken die mensen voor je verzamelen — de blog van Monica |
+| Meta description | Beschrijf wie bij een lijst hoort, bijvoorbeeld vrienden die je al drie maanden niet hebt gezien, en Monica houdt de lijst actueel terwijl je contacten veranderen. Geen mensen meer met de hand toevoegen. |
+| H1 | Je kunt nu slimme lijsten maken die mensen voor je verzamelen |
+| OG title | Je kunt nu slimme lijsten maken die mensen voor je verzamelen |
+| OG description | Beschrijf wie bij een lijst hoort, bijvoorbeeld vrienden die je al drie maanden niet hebt gezien, en Monica houdt de lijst actueel terwijl je contacten veranderen. Geen mensen meer met de hand toevoegen. |
+| OG image | https://www.monicahq.com/og/blog-smart-lists-nl.jpg?v=2c377a64 (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, WebPage, BreadcrumbList, BlogPosting |
+| Primary keyword | Je kunt nu slimme lijsten maken die mensen voor je verzamelen |
 | Secondary keywords | No additional target |
 | Supporting keywords | No additional target |
 | Copy decision | Retain the article title and summary; social previews use the editorial title. |
@@ -3079,6 +3174,25 @@ Search targets are editorial choices without search-volume estimates. They are n
 | Schema | Organization, WebSite, AboutPage, BreadcrumbList |
 | Primary keyword | over Monica |
 | Secondary keywords | open source project Monica, onafhankelijk CRM |
+| Supporting keywords | No additional target |
+| Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
+
+## /nl/pers/
+
+| Field | Content |
+| --- | --- |
+| Slug | /nl/pers/ |
+| Canonical | https://www.monicahq.com/nl/pers/ |
+| Search intent | Learn about the people and project behind Monica |
+| SEO title | Pers en vermeldingen: wat mensen over Monica schrijven |
+| Meta description | Artikelen, reviews, tutorials, video’s en lezingen over Monica sinds 2017, in meerdere talen, met een persmap voor journalisten. |
+| H1 | Monica over de hele wereld |
+| OG title | Monica over de hele wereld |
+| OG description | Wat mensen sinds 2017 over Monica hebben geschreven en gefilmd, en een persmap. |
+| OG image | https://www.monicahq.com/og/press-nl.jpg?v=c3f29d3d (1200 × 630, card for this page) |
+| Schema | Organization, WebSite, CollectionPage, BreadcrumbList |
+| Primary keyword | Monica pers |
+| Secondary keywords | perskit van Monica, artikelen over Monica, ervaringen met Monica |
 | Supporting keywords | No additional target |
 | Copy decision | Use the localized search and sharing copy in lang/nl.php; retain the existing H1. |
 
